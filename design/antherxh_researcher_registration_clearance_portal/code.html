@@ -1,0 +1,592 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        "colors": {
+          "primary-fixed-dim": "#72d2fa",
+          "error": "#ba1a1a",
+          "tertiary": "#006b5f",
+          "on-secondary-fixed-variant": "#36485e",
+          "inverse-primary": "#72d2fa",
+          "on-primary-fixed-variant": "#004d63",
+          "secondary-fixed-dim": "#b5c8e3",
+          "secondary-container": "#cee1fc",
+          "primary-container": "#4fb3d9",
+          "inverse-surface": "#2d3133",
+          "inverse-on-surface": "#eff1f3",
+          "on-secondary-fixed": "#081d30",
+          "outline": "#6e797e",
+          "background": "#f8f9fb",
+          "on-tertiary-fixed-variant": "#005047",
+          "secondary-fixed": "#d1e4ff",
+          "surface": "#f8f9fb",
+          "surface-container-low": "#f2f4f6",
+          "surface-variant": "#e0e3e5",
+          "on-background": "#191c1e",
+          "on-surface-variant": "#3e484d",
+          "on-surface": "#191c1e",
+          "on-error-container": "#93000a",
+          "secondary": "#4e6077",
+          "surface-container-lowest": "#ffffff",
+          "on-primary": "#ffffff",
+          "tertiary-container": "#00bca8",
+          "primary-fixed": "#bce9ff",
+          "surface-bright": "#f8f9fb",
+          "surface-container": "#eceef0",
+          "outline-variant": "#bec8ce",
+          "on-tertiary": "#ffffff",
+          "on-tertiary-fixed": "#00201c",
+          "on-primary-container": "#004256",
+          "tertiary-fixed-dim": "#3cddc7",
+          "on-error": "#ffffff",
+          "surface-tint": "#006783",
+          "on-primary-fixed": "#001f29",
+          "surface-container-high": "#e6e8ea",
+          "tertiary-fixed": "#62fae3",
+          "on-tertiary-container": "#00453d",
+          "surface-container-highest": "#e0e3e5",
+          "error-container": "#ffdad6",
+          "on-secondary": "#ffffff",
+          "on-secondary-container": "#52647b",
+          "primary": "#006783",
+          "surface-dim": "#d8dadc"
+        },
+        "borderRadius": {
+          "DEFAULT": "0.125rem",
+          "lg": "0.25rem",
+          "xl": "0.5rem",
+          "full": "0.75rem"
+        },
+        "spacing": {
+          "margin-tablet": "2rem",
+          "space-sm": "0.5rem",
+          "gutter": "1.5rem",
+          "space-xs": "0.25rem",
+          "margin": "3rem",
+          "space-lg": "1.5rem",
+          "margin-mobile": "1rem",
+          "space-md": "1rem",
+          "gutter-mobile": "1rem",
+          "space-xl": "2.5rem"
+        },
+        "fontFamily": {
+          "headline-lg-mobile": ["Newsreader"],
+          "headline-md": ["Newsreader"],
+          "headline-lg": ["Newsreader"],
+          "label-sm": ["Inter"],
+          "headline-sm": ["Newsreader"],
+          "data-tabular": ["Inter"],
+          "label-lg": ["Inter"],
+          "body-sm": ["Inter"],
+          "display-xl": ["Newsreader"],
+          "label-md": ["Inter"],
+          "body-lg": ["Inter"],
+          "display-xl-mobile": ["Newsreader"],
+          "body-md": ["Inter"]
+        },
+        "fontSize": {
+          "headline-lg-mobile": ["30px", {"lineHeight": "38px", "letterSpacing": "-0.01em", "fontWeight": "500"}],
+          "headline-md": ["28px", {"lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "500"}],
+          "headline-lg": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.015em", "fontWeight": "500"}],
+          "label-sm": ["10px", {"lineHeight": "14px", "letterSpacing": "0.08em", "fontWeight": "600"}],
+          "headline-sm": ["22px", {"lineHeight": "30px", "fontWeight": "600"}],
+          "data-tabular": ["13px", {"lineHeight": "18px", "letterSpacing": "-0.005em", "fontWeight": "500"}],
+          "label-lg": ["14px", {"lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600"}],
+          "body-sm": ["13px", {"lineHeight": "20px", "fontWeight": "400"}],
+          "display-xl": ["56px", {"lineHeight": "64px", "letterSpacing": "-0.02em", "fontWeight": "400"}],
+          "label-md": ["12px", {"lineHeight": "16px", "letterSpacing": "0.04em", "fontWeight": "500"}],
+          "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+          "display-xl-mobile": ["38px", {"lineHeight": "46px", "letterSpacing": "-0.01em", "fontWeight": "400"}],
+          "body-md": ["15px", {"lineHeight": "24px", "fontWeight": "400"}]
+        }
+      }
+    }
+  }</script><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&family=Newsreader:wght@100..900&display=swap" rel="stylesheet"/></head><body class="bg-background font-body-md text-body-md text-on-surface antialiased min-h-screen flex flex-col justify-between"><header class="fixed top-0 left-0 right-0 z-50 bg-surface/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="bg-on-secondary-fixed text-surface-container-lowest px-margin flex items-center justify-between h-7 overflow-x-auto whitespace-nowrap"><div class="flex items-center gap-space-lg text-label-sm font-label-sm tracking-wider uppercase"><div class="flex items-center gap-space-xs"><span class="w-1.5 h-1.5 rounded-full bg-tertiary-container animate-pulse"></span><span class="font-label-lg text-label-sm text-surface-container-low">Telemetry Live</span></div><span class="text-outline-variant">|</span><div class="flex items-center gap-space-sm"><span class="text-primary-fixed">BHARATI</span><span class="text-data-tabular font-data-tabular text-surface-variant">69°24'S 76°11'E</span><span class="text-tertiary-fixed-dim font-data-tabular text-data-tabular">-14.2°C</span></div><span class="text-outline-variant">•</span><div class="flex items-center gap-space-sm"><span class="text-primary-fixed">MAITRI</span><span class="text-data-tabular font-data-tabular text-surface-variant">70°46'S 11°44'E</span><span class="text-tertiary-fixed-dim font-data-tabular text-data-tabular">-09.8°C</span></div><span class="text-outline-variant">•</span><div class="flex items-center gap-space-sm"><span class="text-primary-fixed">HIMADRI</span><span class="text-data-tabular font-data-tabular text-surface-variant">78°55'N 11°56'E</span><span class="text-tertiary-fixed-dim font-data-tabular text-data-tabular">-02.1°C</span></div></div><div class="flex items-center gap-space-sm text-label-sm font-label-sm text-surface-variant"><span class="bg-primary text-on-primary px-space-xs py-0.5 rounded-DEFAULT text-label-sm font-label-sm uppercase tracking-wider">NIC/MeitY Tier-IV</span><span class="text-surface-dim hidden md:inline">Antarctic Treaty Art. III Compliant</span></div></div><div class="h-16 px-margin flex items-center justify-between gap-space-md"><div class="flex items-center gap-space-md"><div class="flex items-center gap-space-sm"><div class="w-9 h-9 bg-primary flex items-center justify-center rounded-DEFAULT text-on-primary font-headline-sm text-headline-sm font-bold">AX</div><div class="flex flex-col"><div class="flex items-center gap-space-xs"><span class="font-headline-sm text-headline-sm text-on-surface font-semibold tracking-tight">AntherXH</span><span class="text-label-sm font-label-sm uppercase bg-surface-container-high text-on-surface-variant px-space-xs py-0.5 rounded-DEFAULT">Auth Portal</span></div><span class="text-label-sm font-label-sm text-secondary uppercase tracking-wider">NCPOR • Ministry of Earth Sciences • Govt of India</span></div></div></div><nav class="hidden md:flex items-center gap-space-lg text-label-lg font-label-lg" data-active-classes="text-primary font-semibold"><a aria-current="page" class="transition-colors text-primary font-semibold" data-path="researcher-authentication" href="#">Researcher Access</a><a class="text-on-surface-variant hover:text-on-surface transition-colors" data-path="expedition-registry" href="#">Expeditions</a><a class="text-on-surface-variant hover:text-on-surface transition-colors" data-path="polar-data-repository" href="#">Polar Repository</a><a class="text-on-surface-variant hover:text-on-surface transition-colors" data-path="compliance-and-treaty" href="#">Compliance</a><a class="text-on-surface-variant hover:text-on-surface transition-colors" data-path="station-documentation" href="#">Documentation</a></nav><div class="flex items-center gap-space-md"><a class="hidden sm:flex items-center gap-space-xs text-label-md font-label-md text-on-surface-variant hover:text-primary transition-colors" data-path="station-documentation" href="#"><span class="material-symbols-outlined text-label-lg font-label-lg">help</span><span>Help Desk</span></a><div class="h-4 w-px bg-outline-variant hidden sm:block"></div><img alt="Profile" class="w-8 h-8 rounded-full object-cover ring-1 ring-outline-variant" src="https://lh3.googleusercontent.com/aida/AEtjO1Wh52Wh6y_hcxJWdVAeEsmHIi0Opu9OC-SmD5DfJpqHxCQM7r50gnPTYVBBTZeqnGoZvsolzWb7t2C6w-yUqYG2ixOSGTqR54H37twmXCT1EbHqlZWdWPaaYiu27n9aDSbSriFfwUdZ0ris5Jk0jlwB-MSIG4xTEeSu9mbMMwzDjZcLb9uYeYmaOh_M4QWtjs1IOptETR3auinzEMoajCGeYuO-OQI6TgRJ7HAt7cxTFQo1reJWoFE02Wg"/></div></div></header><main class="w-full pt-23 bg-background flex-1 flex flex-col"><div class="flex flex-col w-full">
+<div class="w-full max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8 py-8 lg:py-12">
+<!-- Top Breadcrumb & Archival Identifier Bar -->
+<div class="flex flex-wrap items-center justify-between gap-4 mb-8 bg-surface-container-low px-5 py-3 rounded-xl shadow-sm">
+<div class="flex items-center gap-2 text-label-md font-label-md text-on-surface-variant">
+<span class="material-symbols-outlined text-primary text-base">verified_user</span>
+<span class="text-on-surface font-medium">NCPOR Credentialing Node</span>
+<span class="text-outline-variant">/</span>
+<span class="text-secondary font-data-tabular">REG-PROT-2024.08A</span>
+<span class="text-outline-variant">/</span>
+<span class="text-primary font-semibold">Tier Clearance Onboarding</span>
+</div>
+<div class="flex items-center gap-4 text-label-sm font-label-sm">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 bg-surface-container-highest text-on-surface rounded-md">
+<span class="w-2 h-2 rounded-full bg-tertiary-container animate-pulse"></span>
+          ICSAC Protocol Rev. 4.2
+        </span>
+<span class="hidden sm:inline-flex items-center gap-1 text-secondary font-data-tabular">
+<span class="material-symbols-outlined text-sm">lock</span>
+          256-Bit HSM Key Enrollment
+        </span>
+</div>
+</div>
+<!-- Main Asymmetric Dual-Panel Structure -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+<!-- ================= LEFT / SIDE PANEL (Polar Science & Clearance Framework) ================= -->
+<aside class="lg:col-span-5 flex flex-col gap-6">
+<!-- Visual Hero Photo Card with Antarctic Research Laboratory -->
+<div class="relative rounded-xl overflow-hidden bg-on-secondary-fixed shadow-md text-on-primary">
+<div class="h-72 sm:h-80 w-full bg-cover bg-center" data-alt="Two polar scientists in high-visibility polar parkas examining a glowing cylindrical ice core specimen on an illuminated analytical light table inside a scientific container laboratory in Antarctica. Surrounding them are analytical instruments, microscopes, laptops showing real-time telemetry graphs, and frost-rimmed porthole windows looking out into the white Antarctic terrain. Professional editorial scientific photography with deep cyan and amber reflections." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCQwWVAOepFofVc9miRMWhojYX0R-9jqyTJKwEWtlxJ7vwI7Nwrvpf2q_yCEkfwvJoY0fFAtn-FLPXqaGXhtxYk4Qwuwx5Asc0ipeqCyv_svnRu_RuBNzkh7iM9jdPJgy3ELCuu3nb4S1nBx5o-C8jS3CkcIlY2gUT2s7kpAsKx2IulBtYAzBdqOURIbDZscy3z-K_ig6UHvXwpZmvEIHWPSdFQGeVAzxILVKEBPNaKm9_3PDQpmnrq')">
+<!-- Atmospheric Dark Glacier Overlay -->
+<div class="absolute inset-0 bg-gradient-to-t from-on-secondary-fixed via-on-secondary-fixed/70 to-transparent"></div>
+</div>
+<!-- Overlay Text & Editorial Hook -->
+<div class="relative -mt-24 p-6 flex flex-col gap-3">
+<div class="flex items-center gap-2">
+<span class="px-2 py-0.5 rounded text-label-sm font-label-sm uppercase tracking-wider bg-primary text-on-primary font-semibold">
+                MoES • NCPOR Registry
+              </span>
+<span class="text-surface-container-high text-label-sm font-label-sm font-data-tabular">
+                Est. Antarctic Treaty 1959
+              </span>
+</div>
+<h1 class="font-headline-md text-headline-md font-bold tracking-tight text-surface-container-lowest leading-tight">
+              Join the Global Polar Science Community
+            </h1>
+<p class="font-body-sm text-body-sm text-surface-container-high leading-relaxed">
+              AntherXH mediates authenticated scientific passage into deep ice-core stratigraphy, synchronized benthic sensor networks, and polar satellite observational streams across Maitri, Bharati, and Himadri stations.
+            </p>
+</div>
+</div>
+<!-- Live Station & Cryo-Vault Cold Chain Status Widget -->
+<div class="bg-surface-container-lowest p-5 rounded-xl shadow-sm flex flex-col gap-3">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-xl">ac_unit</span>
+<span class="font-label-lg text-label-lg text-on-surface">National Ice Core Preservation Facility</span>
+</div>
+<span class="inline-flex items-center gap-1.5 px-2 py-0.5 rounded-full bg-tertiary/10 text-tertiary text-label-sm font-label-sm font-semibold">
+<span class="w-1.5 h-1.5 rounded-full bg-tertiary"></span>
+              Vault Intact
+            </span>
+</div>
+<div class="grid grid-cols-2 gap-3 pt-2">
+<div class="bg-surface-container-low p-3 rounded-lg">
+<span class="text-label-sm font-label-sm text-secondary block">Archive Inventory</span>
+<span class="font-data-tabular text-headline-sm text-primary font-bold">4,800<span class="text-label-md font-label-md text-secondary ml-1">meters</span></span>
+<span class="text-label-sm font-label-sm text-on-surface-variant block mt-0.5">Central Cryo-Vault, Goa</span>
+</div>
+<div class="bg-surface-container-low p-3 rounded-lg">
+<span class="text-label-sm font-label-sm text-secondary block">Thermal Baseline</span>
+<span class="font-data-tabular text-headline-sm text-tertiary font-bold">-20.4<span class="text-label-md font-label-md text-secondary ml-1">°C</span></span>
+<span class="text-label-sm font-label-sm text-on-surface-variant block mt-0.5">±0.2°C Continuous PID</span>
+</div>
+</div>
+</div>
+<!-- Clearance Tier Breakdown Card -->
+<div class="bg-surface-container-lowest p-6 rounded-xl shadow-sm flex flex-col gap-4">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">shield_with_heart</span>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Institutional Clearance Tiers</h2>
+</div>
+<span class="text-label-sm font-label-sm text-secondary uppercase font-semibold">Governance</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Data and specimen privileges are calibrated against institutional accreditation, research intent, and statutory oversight.
+          </p>
+<div class="space-y-3 pt-2">
+<!-- Tier 1 -->
+<div class="p-3.5 rounded-lg bg-surface-container-low hover:bg-surface-container transition-colors">
+<div class="flex items-center justify-between mb-1">
+<span class="font-label-lg text-label-lg font-semibold text-on-surface">Tier 1 • Open Public Access</span>
+<span class="text-label-sm font-label-sm px-2 py-0.5 bg-surface-container-high rounded text-secondary font-medium">Instant</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                Peer-reviewed monographs, public seasonal bulletins, and open educational datasets.
+              </p>
+</div>
+<!-- Tier 2 -->
+<div class="p-3.5 rounded-lg bg-surface-container-low hover:bg-surface-container transition-colors">
+<div class="flex items-center justify-between mb-1">
+<span class="font-label-lg text-label-lg font-semibold text-on-surface">Tier 2 • Academic & Research</span>
+<span class="text-label-sm font-label-sm px-2 py-0.5 bg-secondary-container text-on-secondary-fixed font-semibold rounded">Domain Verified</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                Level-2 NetCDF atmospheric matrices, calibrated AWS telemetry arrays, and continuous flow analysis (CFA) summaries.
+              </p>
+</div>
+<!-- Tier 3 -->
+<div class="p-3.5 rounded-lg bg-primary/5 hover:bg-primary/10 transition-colors">
+<div class="flex items-center justify-between mb-1">
+<span class="font-label-lg text-label-lg font-semibold text-primary">Tier 3 • Principal Investigator / Co-PI</span>
+<span class="text-label-sm font-label-sm px-2 py-0.5 bg-primary text-on-primary font-semibold rounded">ORCID + MoES</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                Raw 1-second instrumentation sensor streams, high-resolution GIS boundary shapefiles, and drone-based multispectral LIDAR rasters.
+              </p>
+</div>
+<!-- Tier 4 -->
+<div class="p-3.5 rounded-lg bg-surface-container-low hover:bg-surface-container transition-colors">
+<div class="flex items-center justify-between mb-1">
+<span class="font-label-lg text-label-lg font-semibold text-on-surface">Tier 4 • Physical Specimen Aliquots</span>
+<span class="text-label-sm font-label-sm px-2 py-0.5 bg-surface-container-highest text-tertiary font-bold rounded">ICSAC Board</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                Destructive & non-destructive sub-sampling of ice cores (-20°C Vault) and benthic sediments. Requires formal council protocol sign-off.
+              </p>
+</div>
+</div>
+<!-- Bottom Treaty Quote -->
+<div class="p-4 rounded-lg bg-surface-container text-on-surface-variant text-label-sm font-label-sm flex items-start gap-2.5">
+<span class="material-symbols-outlined text-primary text-lg shrink-0 mt-0.5">policy</span>
+<span>
+<strong>Antarctic Treaty (1959, Art. III.1.c):</strong> Scientific observations and results from Antarctica shall be exchanged and made freely available to the international scientific community.
+            </span>
+</div>
+</div>
+</aside>
+<!-- ================= RIGHT PANEL (Multi-Step Institutional Registration Form) ================= -->
+<section class="lg:col-span-7 flex flex-col gap-6">
+<!-- Progress Indicator Stepper -->
+<div class="bg-surface-container-lowest p-6 rounded-xl shadow-sm">
+<div class="flex items-center justify-between relative">
+<div class="absolute left-6 right-6 top-4 h-0.5 bg-surface-container -z-0"></div>
+<!-- Step 1: Researcher Identity (Completed) -->
+<div class="flex flex-col items-center relative z-10">
+<div class="w-8 h-8 rounded-full bg-tertiary text-on-tertiary flex items-center justify-center font-label-md font-label-md font-bold shadow-sm">
+<span class="material-symbols-outlined text-sm">check</span>
+</div>
+<span class="font-label-md text-label-md font-semibold text-on-surface mt-2">Identity Verified</span>
+<span class="font-label-sm text-label-sm text-secondary">Step 1</span>
+</div>
+<!-- Step 2: Role & Affiliation (ACTIVE) -->
+<div class="flex flex-col items-center relative z-10">
+<div class="w-8 h-8 rounded-full bg-primary text-on-primary flex items-center justify-center font-label-md font-label-md font-bold shadow-sm ring-4 ring-primary/20">
+                2
+              </div>
+<span class="font-label-md text-label-md font-bold text-primary mt-2">Role & Clearance</span>
+<span class="font-label-sm text-label-sm text-primary font-semibold">Active Application</span>
+</div>
+<!-- Step 3: Security & MFA (Upcoming) -->
+<div class="flex flex-col items-center relative z-10">
+<div class="w-8 h-8 rounded-full bg-surface-container-high text-on-surface-variant flex items-center justify-center font-label-md font-label-md font-bold">
+                3
+              </div>
+<span class="font-label-md text-label-md font-medium text-secondary mt-2">Security & MFA</span>
+<span class="font-label-sm text-label-sm text-secondary">Pending</span>
+</div>
+</div>
+</div>
+<!-- Form Card Container -->
+<div class="bg-surface-container-lowest p-6 sm:p-8 rounded-xl shadow-sm flex flex-col gap-8">
+<!-- Header Area -->
+<div class="flex flex-col gap-1.5 pb-2">
+<span class="text-label-sm font-label-sm uppercase tracking-wider text-primary font-bold">
+              Credential Registry • Form NCPOR-CR-02
+            </span>
+<h2 class="font-headline-lg text-headline-lg font-bold text-on-surface tracking-tight">
+              Researcher Credential Application
+            </h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+              Submit your institutional credentials, verified ORCID records, and research scope to establish accredited Tier 1 through Tier 4 clearances.
+            </p>
+</div>
+<form class="flex flex-col gap-8" onsubmit="event.preventDefault();">
+<!-- SECTION 1: Interactive Role Selection Matrix -->
+<div class="flex flex-col gap-3">
+<div class="flex items-center justify-between">
+<label class="font-label-lg text-label-lg text-on-surface font-semibold">
+                  1. Institutional Role Classification <span class="text-error">*</span>
+</label>
+<span class="text-label-sm font-label-sm text-secondary">Select primary appointment</span>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-3" id="roleSelectionGroup">
+<!-- Role 1: PI (Selected) -->
+<label class="relative flex flex-col p-4 rounded-xl cursor-pointer bg-primary/5 transition-all">
+<div class="flex items-start justify-between">
+<div class="flex items-center gap-2.5">
+<input checked="" class="w-4 h-4 text-primary focus:ring-primary accent-primary" name="institutional_role" type="radio" value="pi"/>
+<span class="font-label-lg text-label-lg font-bold text-primary">Principal Investigator (PI)</span>
+</div>
+<span class="px-2 py-0.5 rounded text-label-sm font-label-sm bg-primary text-on-primary font-semibold">Tier 3/4</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-2 pl-6">
+                    Lead Scientist or Co-PI on MoES, SCAR, or endorsed international polar campaigns. Full data & raw sensor access.
+                  </p>
+</label>
+<!-- Role 2: Expedition Scientist -->
+<label class="relative flex flex-col p-4 rounded-xl cursor-pointer bg-surface-container-low hover:bg-surface-container transition-all">
+<div class="flex items-start justify-between">
+<div class="flex items-center gap-2.5">
+<input class="w-4 h-4 text-primary focus:ring-primary accent-primary" name="institutional_role" type="radio" value="expedition_scientist"/>
+<span class="font-label-lg text-label-lg font-semibold text-on-surface">Expedition Scientist / Postdoc</span>
+</div>
+<span class="px-2 py-0.5 rounded text-label-sm font-label-sm bg-surface-container-high text-secondary font-medium">Tier 2/3</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-2 pl-6">
+                    Field deployment member on Indian Arctic, Antarctic (Bharati/Maitri), or Southern Ocean expeditions.
+                  </p>
+</label>
+<!-- Role 3: Academic Faculty -->
+<label class="relative flex flex-col p-4 rounded-xl cursor-pointer bg-surface-container-low hover:bg-surface-container transition-all">
+<div class="flex items-start justify-between">
+<div class="flex items-center gap-2.5">
+<input class="w-4 h-4 text-primary focus:ring-primary accent-primary" name="institutional_role" type="radio" value="educator"/>
+<span class="font-label-lg text-label-lg font-semibold text-on-surface">Educator / Academic Faculty</span>
+</div>
+<span class="px-2 py-0.5 rounded text-label-sm font-label-sm bg-surface-container-high text-secondary font-medium">Tier 2</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-2 pl-6">
+                    University professor, department head, or accredited curriculum coordinator requiring aggregated datasets.
+                  </p>
+</label>
+<!-- Role 4: Science Journalist / Independent Scholar -->
+<label class="relative flex flex-col p-4 rounded-xl cursor-pointer bg-surface-container-low hover:bg-surface-container transition-all">
+<div class="flex items-start justify-between">
+<div class="flex items-center gap-2.5">
+<input class="w-4 h-4 text-primary focus:ring-primary accent-primary" name="institutional_role" type="radio" value="journalist"/>
+<span class="font-label-lg text-label-lg font-semibold text-on-surface">Scholar / Science Journalist</span>
+</div>
+<span class="px-2 py-0.5 rounded text-label-sm font-label-sm bg-surface-container-high text-secondary font-medium">Tier 1/2</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-2 pl-6">
+                    Accredited international science writer or non-affiliated researcher accessing open archival repositories.
+                  </p>
+</label>
+</div>
+</div>
+<!-- SECTION 2: Verified Identity & Academic Affiliation Inputs -->
+<div class="flex flex-col gap-4">
+<span class="font-label-lg text-label-lg text-on-surface font-semibold">
+                2. Academic Affiliation & Verified Identifiers
+              </span>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+<!-- Full Name -->
+<div class="flex flex-col gap-1.5">
+<label class="font-label-md text-label-md text-on-surface font-medium flex items-center justify-between">
+<span>Full Name & Academic Title</span>
+<span class="text-tertiary flex items-center gap-1 text-label-sm font-label-sm">
+<span class="material-symbols-outlined text-xs">check_circle</span> Verified Identity
+                    </span>
+</label>
+<div class="relative">
+<input class="w-full bg-surface-container-low text-on-surface rounded-lg px-3.5 py-2.5 font-body-md text-body-md focus:bg-surface-container-lowest focus:outline-none" type="text" value="Dr. Elena V. Rostova"/>
+</div>
+</div>
+<!-- Institutional Email -->
+<div class="flex flex-col gap-1.5">
+<label class="font-label-md text-label-md text-on-surface font-medium flex items-center justify-between">
+<span>Institutional Email Address</span>
+<span class="text-tertiary flex items-center gap-1 text-label-sm font-label-sm">
+<span class="material-symbols-outlined text-xs">verified</span> Domain Match
+                    </span>
+</label>
+<input class="w-full bg-surface-container-low text-on-surface rounded-lg px-3.5 py-2.5 font-body-md text-body-md focus:bg-surface-container-lowest focus:outline-none" type="email" value="elena.rostova@awi.de"/>
+</div>
+<!-- Institutional Affiliation & Department (Full Width) -->
+<div class="sm:col-span-2 flex flex-col gap-1.5">
+<label class="font-label-md text-label-md text-on-surface font-medium">
+                    Institutional Affiliation & Research Department
+                  </label>
+<input class="w-full bg-surface-container-low text-on-surface rounded-lg px-3.5 py-2.5 font-body-md text-body-md focus:bg-surface-container-lowest focus:outline-none" type="text" value="Alfred Wegener Institute, Helmholtz Centre for Polar and Marine Research (AWI) — Glaciology Div."/>
+</div>
+<!-- ORCID Identifier -->
+<div class="flex flex-col gap-1.5">
+<label class="font-label-md text-label-md text-on-surface font-medium flex items-center justify-between">
+<span>ORCID iD</span>
+<span class="px-2 py-0.5 rounded text-label-sm font-label-sm bg-tertiary/10 text-tertiary font-semibold">
+                      API Verified
+                    </span>
+</label>
+<div class="relative flex items-center">
+<span class="absolute left-3 text-secondary font-data-tabular text-sm">orcid.org/</span>
+<input class="w-full bg-surface-container-low text-on-surface rounded-lg pl-24 pr-3.5 py-2.5 font-data-tabular text-data-tabular focus:bg-surface-container-lowest focus:outline-none" type="text" value="0000-0002-1825-0097"/>
+</div>
+</div>
+<!-- MoES / Expedition Proposal Reference (WITH ERROR/WARNING STATE) -->
+<div class="flex flex-col gap-1.5">
+<label class="font-label-md text-label-md text-on-surface font-medium flex items-center justify-between">
+<span>Active Expedition or Project Reference ID</span>
+<span class="text-error flex items-center gap-1 text-label-sm font-label-sm font-semibold">
+<span class="material-symbols-outlined text-xs">warning</span> Action Required
+                    </span>
+</label>
+<div class="relative">
+<input class="w-full bg-error-container/20 text-on-surface rounded-lg px-3.5 py-2.5 font-data-tabular text-data-tabular focus:outline-none" type="text" value="EXP-44-ISEA-PROP-PENDING"/>
+</div>
+</div>
+<!-- Dynamic Warning Banner Attached to the Input -->
+<div class="sm:col-span-2 p-3.5 rounded-lg bg-surface-container-low flex items-start gap-3">
+<span class="material-symbols-outlined text-secondary shrink-0 text-lg mt-0.5">info</span>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md font-semibold text-on-surface">Provisional Clearance Status</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">
+                      Notice: Pending expedition proposal <span class="font-data-tabular text-primary font-semibold">EXP-44-ISEA-PROP-PENDING</span> will be provisionally provisioned for Tier 2 access. Full Tier 3 raw sensor telemetry and Tier 4 specimen aliquots will unlock automatically once formal MoES expedition endorsement is transmitted via the Goa Coordination Council.
+                    </span>
+</div>
+</div>
+</div>
+</div>
+<!-- SECTION 3: Specimen & Vault Access Intent Checkboxes -->
+<div class="flex flex-col gap-3">
+<label class="font-label-lg text-label-lg text-on-surface font-semibold">
+                3. Requested Data Domains & Specimen Access Intent
+              </label>
+<span class="text-body-sm font-body-sm text-on-surface-variant -mt-1">
+                Select archives relevant to your current project charter to populate pre-cleared access tokens:
+              </span>
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-1">
+<!-- Checkbox 1 (Checked) -->
+<label class="flex items-start gap-3 p-3.5 rounded-lg bg-surface-container-low hover:bg-surface-container cursor-pointer transition-colors">
+<input checked="" class="mt-1 w-4 h-4 text-primary rounded accent-primary" type="checkbox"/>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md font-bold text-on-surface">Cryospheric Strata</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant text-xs">Ice core depth logs, δ18O isotopes, dust trace matrices</span>
+</div>
+</label>
+<!-- Checkbox 2 (Checked) -->
+<label class="flex items-start gap-3 p-3.5 rounded-lg bg-surface-container-low hover:bg-surface-container cursor-pointer transition-colors">
+<input checked="" class="mt-1 w-4 h-4 text-primary rounded accent-primary" type="checkbox"/>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md font-bold text-on-surface">Oceanic Moorings</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant text-xs">IndARC Arctic CTD profiling & Kongsfjorden acoustic arrays</span>
+</div>
+</label>
+<!-- Checkbox 3 (Unchecked) -->
+<label class="flex items-start gap-3 p-3.5 rounded-lg bg-surface-container-low hover:bg-surface-container cursor-pointer transition-colors">
+<input class="mt-1 w-4 h-4 text-primary rounded accent-primary" type="checkbox"/>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md font-bold text-on-surface">Extremophile Bio</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant text-xs">Psychrophilic genomic libraries & lake subglacial water</span>
+</div>
+</label>
+</div>
+</div>
+<!-- SECTION 4: Security Password & Strength Meter -->
+<div class="flex flex-col gap-3">
+<label class="font-label-lg text-label-lg text-on-surface font-semibold">
+                4. Primary Node Passphrase
+              </label>
+<div class="flex flex-col sm:flex-row gap-4">
+<div class="flex-1 flex flex-col gap-1.5">
+<input class="w-full bg-surface-container-low text-on-surface rounded-lg px-3.5 py-2.5 font-data-tabular text-data-tabular focus:bg-surface-container-lowest focus:outline-none" type="password" value="PolarIsotopes#2024!AWI"/>
+</div>
+<!-- Password Strength Visual Indicator -->
+<div class="sm:w-64 flex flex-col justify-center gap-1.5 bg-surface-container-low p-3 rounded-lg">
+<div class="flex items-center justify-between text-label-sm font-label-sm">
+<span class="text-secondary font-medium">Entropy Strength:</span>
+<span class="font-bold text-tertiary">Strong (96-Bit HSM)</span>
+</div>
+<!-- 4 segments -->
+<div class="grid grid-cols-4 gap-1.5 h-1.5 w-full">
+<div class="bg-tertiary rounded-full"></div>
+<div class="bg-tertiary rounded-full"></div>
+<div class="bg-tertiary rounded-full"></div>
+<div class="bg-tertiary rounded-full"></div>
+</div>
+<span class="text-label-sm font-label-sm text-on-surface-variant text-[11px]">
+                    16 chars • Capital, Special, Monospace compliant
+                  </span>
+</div>
+</div>
+</div>
+<!-- SECTION 5: Legal & Scientific Treaty Accord -->
+<div class="p-4 rounded-xl bg-surface-container-low flex items-start gap-3">
+<input checked="" class="mt-1 w-4 h-4 text-primary rounded accent-primary cursor-pointer shrink-0" id="treaty_accord" type="checkbox"/>
+<label class="font-body-sm text-body-sm text-on-surface cursor-pointer leading-relaxed" for="treaty_accord">
+                I hereby declare that all primary datasets, aliquot subsamples, and calibrated sensor readings granted under this AntherXH Researcher Credential will be cataloged and preserved in accordance with the <strong>Antarctic Treaty Article III</strong> transparency protocol, the <strong>SCAR Data Policy</strong>, and the <strong>NCPOR Polar Science Ethics Charter</strong>.
+              </label>
+</div>
+<!-- CTA Action Buttons -->
+<div class="flex flex-col sm:flex-row items-center justify-between gap-4 pt-4">
+<button class="w-full sm:w-auto px-6 py-3 rounded-lg bg-surface-container-high hover:bg-surface-container-highest text-on-surface font-label-lg text-label-lg font-semibold flex items-center justify-center gap-2 transition-colors" type="button">
+<span class="material-symbols-outlined text-base">arrow_back</span>
+                Back to Step 1
+              </button>
+<div class="w-full sm:w-auto flex flex-col sm:flex-row items-center gap-3">
+<button class="w-full sm:w-auto px-8 py-3.5 rounded-lg bg-primary hover:bg-on-primary-fixed-variant text-on-primary font-label-lg text-label-lg font-bold flex items-center justify-center gap-2 shadow-md transition-all" type="submit">
+<span>Submit Application & Configure MFA</span>
+<span class="material-symbols-outlined text-lg">arrow_forward</span>
+</button>
+</div>
+</div>
+<!-- Footnote / Sign-In Link -->
+<div class="flex items-center justify-center gap-2 pt-2">
+<span class="font-body-sm text-body-sm text-on-surface-variant">Already hold an AntherXH Researcher ID?</span>
+<a class="font-label-lg text-label-lg text-primary hover:underline font-semibold" href="#">Sign in to Node →</a>
+</div>
+</form>
+</div>
+</section>
+</div>
+<!-- Supplementary Scientific Telemetry Strip (Station Environmental Monitoring) -->
+<div class="mt-12 bg-on-secondary-fixed text-surface-container-lowest p-6 rounded-xl shadow-md">
+<div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-4 pb-4">
+<div class="flex items-center gap-3">
+<span class="w-2.5 h-2.5 rounded-full bg-tertiary-container animate-ping"></span>
+<div>
+<h3 class="font-headline-sm text-headline-sm font-semibold text-surface-container-lowest">Live Active Field Nodes</h3>
+<span class="font-label-sm text-label-sm text-surface-dim uppercase tracking-wider">Synchronized via INSAT-4CR & Iridium Certus</span>
+</div>
+</div>
+<div class="flex items-center gap-2">
+<span class="px-2.5 py-1 rounded bg-surface-container-highest/10 text-primary-fixed font-data-tabular text-label-sm font-label-sm">
+            NTP Offset: +0.002s
+          </span>
+<span class="px-2.5 py-1 rounded bg-tertiary/20 text-tertiary-fixed font-data-tabular text-label-sm font-label-sm">
+            Packet Loss: 0.00%
+          </span>
+</div>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 pt-4">
+<!-- Station 1: Bharati -->
+<div class="bg-surface-container-highest/5 p-4 rounded-lg flex flex-col gap-1">
+<div class="flex items-center justify-between">
+<span class="font-label-lg text-label-lg font-bold text-surface-container-lowest">BHARATI</span>
+<span class="font-data-tabular text-tertiary-fixed-dim text-label-sm font-label-sm font-semibold">ONLINE</span>
+</div>
+<span class="font-data-tabular text-label-sm font-label-sm text-surface-dim">Larsemann Hills • 69°24'S 76°11'E</span>
+<div class="flex items-baseline justify-between mt-2 pt-2">
+<span class="text-headline-sm font-data-tabular text-surface-container-lowest font-bold">-14.2°C</span>
+<span class="font-data-tabular text-label-sm font-label-sm text-surface-dim">Wind: 24 kts ESE</span>
+</div>
+</div>
+<!-- Station 2: Maitri -->
+<div class="bg-surface-container-highest/5 p-4 rounded-lg flex flex-col gap-1">
+<div class="flex items-center justify-between">
+<span class="font-label-lg text-label-lg font-bold text-surface-container-lowest">MAITRI</span>
+<span class="font-data-tabular text-tertiary-fixed-dim text-label-sm font-label-sm font-semibold">ONLINE</span>
+</div>
+<span class="font-data-tabular text-label-sm font-label-sm text-surface-dim">Schirmacher Oasis • 70°46'S 11°44'E</span>
+<div class="flex items-baseline justify-between mt-2 pt-2">
+<span class="text-headline-sm font-data-tabular text-surface-container-lowest font-bold">-09.8°C</span>
+<span class="font-data-tabular text-label-sm font-label-sm text-surface-dim">Wind: 18 kts SSE</span>
+</div>
+</div>
+<!-- Station 3: Himadri -->
+<div class="bg-surface-container-highest/5 p-4 rounded-lg flex flex-col gap-1">
+<div class="flex items-center justify-between">
+<span class="font-label-lg text-label-lg font-bold text-surface-container-lowest">HIMADRI</span>
+<span class="font-data-tabular text-tertiary-fixed-dim text-label-sm font-label-sm font-semibold">ONLINE</span>
+</div>
+<span class="font-data-tabular text-label-sm font-label-sm text-surface-dim">Ny-Ålesund, Svalbard • 78°55'N 11°56'E</span>
+<div class="flex items-baseline justify-between mt-2 pt-2">
+<span class="text-headline-sm font-data-tabular text-surface-container-lowest font-bold">-02.1°C</span>
+<span class="font-data-tabular text-label-sm font-label-sm text-surface-dim">Wind: 11 kts NW</span>
+</div>
+</div>
+<!-- Station 4: IndARC Mooring -->
+<div class="bg-surface-container-highest/5 p-4 rounded-lg flex flex-col gap-1">
+<div class="flex items-center justify-between">
+<span class="font-label-lg text-label-lg font-bold text-surface-container-lowest">IndARC</span>
+<span class="font-data-tabular text-tertiary-fixed-dim text-label-sm font-label-sm font-semibold">SUBMERGED</span>
+</div>
+<span class="font-data-tabular text-label-sm font-label-sm text-surface-dim">Kongsfjorden Fjord • 192m Depth</span>
+<div class="flex items-baseline justify-between mt-2 pt-2">
+<span class="text-headline-sm font-data-tabular text-surface-container-lowest font-bold">+01.4°C</span>
+<span class="font-data-tabular text-label-sm font-label-sm text-surface-dim">Salinity: 34.8 PSU</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div></main><footer class="w-full bg-surface-container-low text-on-surface-variant mt-auto shadow-[0_-1px_6px_rgba(0,0,0,0.02)]"><div class="px-margin py-space-lg flex flex-col md:flex-row items-center justify-between gap-space-md"><div class="flex flex-col sm:flex-row items-center gap-space-md text-label-md font-label-md"><span class="font-label-md text-label-md text-on-surface">National Centre for Polar and Ocean Research (NCPOR)</span><span class="text-outline-variant hidden sm:inline">•</span><span class="text-secondary text-label-sm font-label-sm">© 2024 Ministry of Earth Sciences, Govt. of India. All rights reserved.</span></div><div class="flex flex-wrap items-center justify-center gap-space-lg text-label-md font-label-md"><a class="hover:text-primary transition-colors" data-path="compliance-and-treaty" href="#">Data Privacy & Treaty Protocol</a><a class="hover:text-primary transition-colors" data-path="station-documentation" href="#">NIC Infrastructure Access</a><a class="flex items-center gap-space-xs text-tertiary hover:text-on-tertiary-container transition-colors" data-path="station-documentation" href="#"><span class="w-2 h-2 rounded-full bg-tertiary"></span><span>Emergency Station Comms Link</span></a></div></div></footer></body></html>

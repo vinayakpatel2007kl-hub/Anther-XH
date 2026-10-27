@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_tab" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&amp;family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{width:100vw;margin:0;padding:0;}body{overscroll-behavior:none;-webkit-tap-highlight-color:transparent;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: 'class', theme: { extend: { colors: { 'on-primary-container': '#004256', 'on-surface-variant': '#3e484d', 'on-secondary-fixed-variant': '#36485e', 'surface-container-high': '#e6e8ea', 'on-secondary-container': '#52647b', 'surface-dim': '#d8dadc', 'on-background': '#191c1e', 'tertiary-fixed-dim': '#3cddc7', 'surface-variant': '#e0e3e5', 'secondary-fixed': '#d1e4ff', 'background': '#f8f9fb', 'error': '#ba1a1a', 'on-secondary-fixed': '#081d30', 'on-tertiary-container': '#00453d', 'outline': '#6e797e', 'surface-container': '#eceef0', 'on-error': '#ffffff', 'outline-variant': '#bec8ce', 'tertiary-container': '#00bca8', 'surface-container-highest': '#e0e3e5', 'surface-bright': '#f8f9fb', 'primary': '#006783', 'on-tertiary-fixed': '#00201c', 'on-surface': '#191c1e', 'surface': '#f8f9fb', 'on-secondary': '#ffffff', 'tertiary': '#006b5f', 'inverse-primary': '#72d2fa', 'tertiary-fixed': '#62fae3', 'on-primary-fixed-variant': '#004d63', 'surface-container-low': '#f2f4f6', 'surface-tint': '#006783', 'primary-fixed': '#bce9ff', 'on-tertiary': '#ffffff', 'secondary': '#4e6077', 'primary-fixed-dim': '#72d2fa', 'inverse-surface': '#2d3133', 'on-tertiary-fixed-variant': '#005047', 'secondary-container': '#cee1fc', 'surface-container-lowest': '#ffffff', 'secondary-fixed-dim': '#b5c8e3', 'inverse-on-surface': '#eff1f3', 'on-primary-fixed': '#001f29', 'error-container': '#ffdad6', 'on-error-container': '#93000a', 'on-primary': '#ffffff', 'primary-container': '#4fb3d9' }, borderRadius: { 'DEFAULT': '0.125rem', 'lg': '0.25rem', 'xl': '0.5rem', 'full': '0.75rem' }, spacing: { 'gutter': '1.5rem', 'space-xs': '0.25rem', 'margin': '3rem', 'gutter-mobile': '1rem', 'margin-mobile': '1rem', 'space-lg': '1.5rem', 'margin-tablet': '2rem', 'space-md': '1rem', 'space-sm': '0.5rem', 'space-xl': '2.5rem' }, fontFamily: { 'headline-lg-mobile': ['Newsreader'], 'headline-sm': ['Newsreader'], 'label-lg': ['Inter'], 'body-md': ['Inter'], 'body-sm': ['Inter'], 'body-lg': ['Inter'], 'headline-lg': ['Newsreader'], 'label-md': ['Inter'], 'data-tabular': ['Inter'], 'display-xl': ['Newsreader'], 'headline-md': ['Newsreader'], 'display-xl-mobile': ['Newsreader'], 'label-sm': ['Inter'] }, fontSize: { 'headline-lg-mobile': ['30px', { lineHeight: '38px', letterSpacing: '-0.01em', fontWeight: '500' }], 'headline-sm': ['22px', { lineHeight: '30px', fontWeight: '600' }], 'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.01em', fontWeight: '600' }], 'body-md': ['15px', { lineHeight: '24px', fontWeight: '400' }], 'body-sm': ['13px', { lineHeight: '20px', fontWeight: '400' }], 'body-lg': ['18px', { lineHeight: '28px', fontWeight: '400' }], 'headline-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.015em', fontWeight: '500' }], 'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.04em', fontWeight: '500' }], 'data-tabular': ['13px', { lineHeight: '18px', letterSpacing: '-0.005em', fontWeight: '500' }], 'display-xl': ['56px', { lineHeight: '64px', letterSpacing: '-0.02em', fontWeight: '400' }], 'headline-md': ['28px', { lineHeight: '36px', letterSpacing: '-0.01em', fontWeight: '500' }], 'display-xl-mobile': ['38px', { lineHeight: '46px', letterSpacing: '-0.01em', fontWeight: '400' }], 'label-sm': ['10px', { lineHeight: '14px', letterSpacing: '0.08em', fontWeight: '600' }] } } } };</script><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface text-on-surface font-body-md text-body-md min-h-screen flex flex-col antialiased selection:bg-primary-container selection:text-on-primary-container"><header class="fixed top-0 w-full z-50 pt-safe bg-surface/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-20 px-gutter-mobile flex flex-col justify-center"><div class="flex items-center justify-between gap-space-sm"><div class="flex items-center gap-space-sm min-w-0"><div class="flex flex-col min-w-0"><div class="flex items-center gap-space-xs"><span class="font-label-sm text-label-sm uppercase tracking-widest text-primary font-bold">NCPOR • MoES</span><span class="inline-block w-1 h-1 rounded-full bg-tertiary-container"></span><span class="font-label-sm text-label-sm text-on-surface-variant font-medium">AntherXH</span></div><h1 class="font-headline-sm text-headline-sm text-on-surface truncate tracking-tight">Archive</h1></div></div><div class="flex items-center gap-space-xs shrink-0"><button aria-label="Telemetry Notifications" class="w-11 h-11 flex items-center justify-center rounded-xl text-on-surface-variant hover:text-on-surface active:bg-surface-container transition-colors"><span class="material-symbols-outlined text-[22px]">notifications</span></button><img alt="Profile" class="w-8 h-8 rounded-full object-cover shrink-0" src="https://lh3.googleusercontent.com/aida/AEtjO1W8BKoQP4gckIReVEn7MKn4KwFFk0Y_RrEB6gP1xj_DTduO_zMt7_Jo4JizRSHhmaP1g9AJBGx7mNr9iIGM6PIZQ0YvOLD9OzPoBLdLHOsYNGB5UReq9YuOlosOa5NvoyXdijc7J0e3L62RNbJ7HhSWOogB4N-PIKUe_DGM-ojFHggFz8iPb94tdERKm6oDYkZkBFTawb3C5scQq7BK_GfMQyRilUfyRgy_kLBIF4hwr50Ua2Ge7b7cXfo"/></div></div><div class="flex items-center gap-space-xs mt-0.5 overflow-hidden text-ellipsis whitespace-nowrap"><span class="inline-flex items-center gap-1 px-1.5 py-0.5 rounded-DEFAULT bg-surface-container-high font-data-tabular text-data-tabular text-on-surface-variant"><span class="w-1.5 h-1.5 rounded-full bg-tertiary-container animate-pulse"></span>BHARATI 69°24'S</span><span class="text-outline-variant font-label-sm text-label-sm">•</span><span class="inline-flex items-center gap-1 px-1.5 py-0.5 rounded-DEFAULT bg-surface-container-high font-data-tabular text-data-tabular text-on-surface-variant"><span class="w-1.5 h-1.5 rounded-full bg-primary-container"></span>MAITRI 70°46'S</span></div></div></header><main class="flex flex-col relative w-full pt-20 pb-24 bg-surface min-h-screen"><div class="flex flex-col w-full">
+<!-- Specimen Context & Hero Overview Card -->
+<section class="p-gutter-mobile flex flex-col gap-space-md">
+<!-- Primary Specimen Header Bento -->
+<div class="bg-surface-container-lowest rounded-full p-space-md shadow-sm flex flex-col gap-space-sm">
+<div class="flex items-center justify-between gap-space-xs">
+<div class="flex items-center gap-space-xs">
+<span class="bg-on-background text-surface font-label-sm text-label-sm uppercase tracking-wider px-2 py-0.5 rounded-DEFAULT">PALEOCLIMATE MONOGRAPH</span>
+<span class="bg-primary-container text-on-primary-container font-label-sm text-label-sm px-2 py-0.5 rounded-DEFAULT font-semibold">ANT-2023-STRATA</span>
+</div>
+<div class="flex items-center gap-1 text-on-surface-variant font-data-tabular text-data-tabular">
+<span class="w-2 h-2 rounded-full bg-tertiary-container animate-pulse"></span>
+<span>CURATED VAULT</span>
+</div>
+</div>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-primary font-bold">CYLINDER SPECIMEN REGISTRY</span>
+<h2 class="font-headline-md text-headline-md text-on-surface tracking-tight">Core ID: IND-BH-2023-C04</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">
+          Larsemann Hills Continental Margin Ice Cap, Prydz Bay Sector, East Antarctica. Continuous hollow-spindle electro-mechanical drill extraction.
+        </p>
+</div>
+<!-- Key Metadata Matrix Strip -->
+<div class="grid grid-cols-2 gap-space-xs pt-space-xs">
+<div class="bg-surface-container-low rounded-lg p-2.5 flex flex-col justify-between">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">Drill Coordinates</span>
+<span class="font-data-tabular text-data-tabular text-on-surface font-semibold mt-1">69°24.6'S, 76°11.4'E</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Elev: 128 m a.s.l.</span>
+</div>
+<div class="bg-surface-container-low rounded-lg p-2.5 flex flex-col justify-between">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">Total Depth Extracted</span>
+<span class="font-data-tabular text-data-tabular text-on-surface font-semibold mt-1">284.60 m</span>
+<span class="font-label-sm text-label-sm text-primary font-medium">99.4% Core Recovery</span>
+</div>
+<div class="bg-surface-container-low rounded-lg p-2.5 flex flex-col justify-between">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">Chronological Span</span>
+<span class="font-data-tabular text-data-tabular text-on-surface font-semibold mt-1">~8,400 BP – Present</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Holocene Optimum Base</span>
+</div>
+<div class="bg-surface-container-low rounded-lg p-2.5 flex flex-col justify-between">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">Physical Diameter</span>
+<span class="font-data-tabular text-data-tabular text-on-surface font-semibold mt-1">98.0 mm</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Type IV Lexan Encased</span>
+</div>
+</div>
+</div>
+<!-- Repository Cold Chain Telemetry Monitor -->
+<div class="bg-surface-container rounded-full p-space-md shadow-sm flex flex-col gap-space-xs">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-primary text-[20px]">ac_unit</span>
+<span class="font-label-md text-label-md uppercase tracking-wider text-on-surface font-semibold">National Ice Core Repository (NICR)</span>
+</div>
+<span class="bg-secondary-container text-on-secondary-container font-label-sm text-label-sm px-2 py-0.5 rounded-DEFAULT font-medium">Headland Sada, Goa</span>
+</div>
+<div class="grid grid-cols-3 gap-2 mt-1">
+<div class="bg-surface-container-lowest rounded-lg p-2 flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Archival Vault</span>
+<span class="font-data-tabular text-data-tabular font-bold text-on-surface mt-0.5">-20.4°C</span>
+<span class="font-label-sm text-label-sm text-tertiary">STABLE ±0.2°</span>
+</div>
+<div class="bg-surface-container-lowest rounded-lg p-2 flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Relative Hum.</span>
+<span class="font-data-tabular text-data-tabular font-bold text-on-surface mt-0.5">45.2%</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Desiccant Active</span>
+</div>
+<div class="bg-surface-container-lowest rounded-lg p-2 flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Bay Position</span>
+<span class="font-data-tabular text-data-tabular font-bold text-on-surface mt-0.5">BAY-04 / R09</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Tranche 1-285</span>
+</div>
+</div>
+</div>
+<!-- Editorial Lead Note -->
+<div class="bg-surface-container-low rounded-xl p-space-md flex items-start gap-space-sm">
+<span class="material-symbols-outlined text-primary text-[22px] shrink-0 mt-0.5">biotech</span>
+<div class="flex flex-col min-w-0">
+<span class="font-label-sm text-label-sm uppercase font-bold text-primary tracking-wider">Scientific Advisory</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5 leading-relaxed">
+          IND-BH-2023-C04 represents the highest resolution coastal paleoceanographic baseline recovered from East Antarctica by NCPOR. Micro-Raman spectrometry and high-resolution continuous flow analysis (CFA) reveal uncompromised atmospheric gas bubbles suitable for trace GHG reconstruction.
+        </p>
+</div>
+</div>
+<!-- Section Heading: Interactive Stratigraphy Visualizer -->
+<div class="flex items-center justify-between pt-space-xs">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-primary font-bold">Empirical Stratum Profile</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Borehole Stratigraphy</h3>
+</div>
+<div class="flex items-center gap-1 text-on-surface-variant font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[16px]">touch_app</span>
+<span>Tap layer for log</span>
+</div>
+</div>
+<!-- Dynamic Stratigraphic Column Stack -->
+<div class="flex flex-col gap-space-sm" id="strata-container">
+<!-- Strata Segment 1: 0 - 45m -->
+<div class="bg-surface-container-lowest rounded-full p-space-md shadow-sm transition-all duration-200 cursor-pointer strata-card" data-layer="1" onclick="toggleStrata(1)">
+<div class="flex items-start justify-between gap-space-sm">
+<div class="flex items-center gap-space-sm">
+<!-- Strata visual graphic preview -->
+<div class="w-12 h-20 rounded-lg overflow-hidden shrink-0 relative bg-surface-container-high flex flex-col justify-between p-1">
+<div class="w-full h-1 bg-surface-variant rounded-DEFAULT"></div>
+<div class="w-full flex justify-between gap-0.5">
+<span class="w-1.5 h-1.5 rounded-full bg-outline-variant"></span>
+<span class="w-1.5 h-1.5 rounded-full bg-outline-variant"></span>
+<span class="w-1.5 h-1.5 rounded-full bg-primary-container"></span>
+</div>
+<div class="w-full h-2 bg-secondary-container rounded-DEFAULT opacity-60"></div>
+<span class="font-data-tabular text-[9px] text-on-surface-variant text-center font-bold">0-45m</span>
+</div>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-space-xs">
+<span class="bg-secondary-container text-on-secondary-container font-data-tabular text-label-sm px-1.5 py-0.2 rounded-DEFAULT font-semibold">0.0 – 45.0 m</span>
+<span class="bg-primary text-on-primary font-label-sm text-[10px] px-1.5 py-0.2 rounded-DEFAULT uppercase">Firn Zone</span>
+</div>
+<h4 class="font-headline-sm text-[18px] text-on-surface mt-1 font-semibold leading-tight">Firn-Ice Transition Horizon</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-1 mt-0.5">Porous open-pore network with modern industrial tracers and maritime sea-spray aerosols.</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant transition-transform duration-200" id="icon-layer-1">expand_more</span>
+</div>
+<!-- Collapsible Details Layer 1 -->
+<div class="hidden flex-col gap-space-sm pt-space-md mt-space-md bg-surface-container-low rounded-lg p-3" id="details-layer-1">
+<div class="grid grid-cols-2 gap-2 font-data-tabular text-data-tabular">
+<div class="flex flex-col">
+<span class="text-on-surface-variant text-label-sm uppercase">Density Range</span>
+<span class="text-on-surface font-semibold mt-0.5">0.38 – 0.81 g/cm³</span>
+</div>
+<div class="flex flex-col">
+<span class="text-on-surface-variant text-label-sm uppercase">Mean δ18O Value</span>
+<span class="text-on-surface font-semibold mt-0.5">-28.4‰ VSMOW</span>
+</div>
+<div class="flex flex-col">
+<span class="text-on-surface-variant text-label-sm uppercase">Pore Close-off Depth</span>
+<span class="text-on-surface font-semibold mt-0.5">41.8 m (Bubble entrapment)</span>
+</div>
+<div class="flex flex-col">
+<span class="text-on-surface-variant text-label-sm uppercase">Estimated Age</span>
+<span class="text-on-surface font-semibold mt-0.5">1880 CE – Present</span>
+</div>
+</div>
+<!-- Micro Specimen Section Image -->
+<div class="rounded-lg overflow-hidden bg-surface-container relative">
+<img class="w-full h-32 object-cover" data-alt="Microscopic thin section polarising microscopy of glacial firn ice crystals with trapped micro air bubbles and delicate ice grain boundaries in pale glacier blue and pure white tone, highly scientific high resolution laboratory imagery." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDeWgrXqRAUQut7O91NqGT6selfYRuJUxQD7_yJnDYr5iF4sNY-bAw0_Jdyy_LkD0h6mc4nyghN9HiImxT-s_PNFMhzH_UDbVK9NHuSO1InnZWotIvDV-AEJMeDHI-sgEkSMJUFVVXMrTyorIf4nB60nBer3W_Z_hI-1bALYpAqphCAHVApBdX5YgZkhNEiVMEyIzGBhTHY3-9_vfwa03Yq1Vfu1EsMvGvwgiMvH2tx-RUposxrIXd2"/>
+<div class="absolute bottom-2 left-2 bg-on-background/80 backdrop-blur-sm text-surface font-data-tabular text-[10px] px-2 py-0.5 rounded-DEFAULT">
+              THIN SECTION TS-41.2M • CROSSED POLARS
+            </div>
+</div>
+<div class="flex items-center justify-between text-on-surface-variant text-body-sm pt-1">
+<span class="font-label-sm text-label-sm">Primary Chemical Signature:</span>
+<span class="font-data-tabular text-data-tabular font-medium text-primary">Anthropogenic Pb, SO4(2-), MSA</span>
+</div>
+</div>
+</div>
+<!-- Strata Segment 2: 46 - 120m (LIA Layer) -->
+<div class="bg-surface-container-lowest rounded-full p-space-md shadow-sm transition-all duration-200 cursor-pointer strata-card" data-layer="2" onclick="toggleStrata(2)">
+<div class="flex items-start justify-between gap-space-sm">
+<div class="flex items-center gap-space-sm">
+<div class="w-12 h-20 rounded-lg overflow-hidden shrink-0 relative bg-surface-container-high flex flex-col justify-between p-1">
+<div class="w-full h-3 bg-primary-container rounded-DEFAULT opacity-80"></div>
+<div class="w-full h-1 bg-error rounded-DEFAULT opacity-70"></div>
+<div class="w-full h-4 bg-secondary-fixed rounded-DEFAULT opacity-50"></div>
+<span class="font-data-tabular text-[9px] text-on-surface-variant text-center font-bold">46-120m</span>
+</div>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-space-xs">
+<span class="bg-secondary-container text-on-secondary-container font-data-tabular text-label-sm px-1.5 py-0.2 rounded-DEFAULT font-semibold">46.0 – 120.0 m</span>
+<span class="bg-tertiary text-on-tertiary font-label-sm text-[10px] px-1.5 py-0.2 rounded-DEFAULT uppercase">Major Epoch</span>
+</div>
+<h4 class="font-headline-sm text-[18px] text-on-surface mt-1 font-semibold leading-tight">Little Ice Age (LIA) Stratum</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-1 mt-0.5">1450–1850 CE paleocooling facies, pronounced volcanic sulfate horizons.</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant transition-transform duration-200" id="icon-layer-2">expand_more</span>
+</div>
+<!-- Collapsible Details Layer 2 -->
+<div class="hidden flex-col gap-space-sm pt-space-md mt-space-md bg-surface-container-low rounded-lg p-3" id="details-layer-2">
+<!-- Analytical Sparkline / SVG Trend -->
+<div class="bg-surface-container-lowest p-2.5 rounded-lg flex flex-col gap-1">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm uppercase text-on-surface-variant">Continuous Volcanic Sulfate Flux (ppb)</span>
+<span class="font-data-tabular text-data-tabular font-bold text-error">1815 Tambora Marker</span>
+</div>
+<svg class="w-full h-12 text-primary" fill="none" stroke="currentColor" viewbox="0 0 320 48">
+<path d="M0,38 L30,36 L60,39 L90,37 L110,38 L120,4 L125,42 L150,37 L180,36 L195,12 L202,39 L240,38 L280,37 L320,38" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75"></path>
+<circle class="fill-error stroke-surface-container-lowest" cx="120" cy="4" r="3" stroke-width="1.5"></circle>
+<circle class="fill-tertiary-container stroke-surface-container-lowest" cx="195" cy="12" r="2.5" stroke-width="1"></circle>
+</svg>
+<div class="flex justify-between font-data-tabular text-[10px] text-on-surface-variant">
+<span>Depth: 46m (~1880 CE)</span>
+<span>Kuwae (1453 CE) @ 114.2m</span>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-2 font-data-tabular text-data-tabular">
+<div class="flex flex-col">
+<span class="text-on-surface-variant text-label-sm uppercase">Isotopic Shift δ18O</span>
+<span class="text-on-surface font-semibold mt-0.5">-34.2‰ (Cooling anomaly)</span>
+</div>
+<div class="flex flex-col">
+<span class="text-on-surface-variant text-label-sm uppercase">Crystalline Clust.</span>
+<span class="text-on-surface font-semibold mt-0.5">Polygonal granoblastic</span>
+</div>
+</div>
+<div class="rounded-lg overflow-hidden bg-surface-container relative">
+<img class="w-full h-32 object-cover" data-alt="Laboratory photograph of an Antarctic ice core cylinder under oblique optical illumination highlighting milky volcanic tephra dust bands and clear micro-bubbles in deep blue translucent glacier ice." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCYt07yndwr19_JGgwUz8MNXE3yoTP9maqpuFsPi-QVYMN0kEcUQDbzIDKLrFHnyTH0yCAuT2CSV7Cd4bVlO63BSK6w-917YxePezMKybgjxjYHK11zwOOg9GFhPDiWnqGHuY9afAcuLmTnIUa42kFgaYSOIKacoUDEE_dDi6uXhSQebT-dsyY-MaEAMhQJ7QBCi6loyGKceS4VggaKxvPSMj1MKF853wN2kSsax0EG-cmd0szOoK7D"/>
+<div class="absolute bottom-2 left-2 bg-on-background/80 backdrop-blur-sm text-surface font-data-tabular text-[10px] px-2 py-0.5 rounded-DEFAULT">
+              ARCHIVE SLICE SEC-84B • DEPTH 78.4M
+            </div>
+</div>
+</div>
+</div>
+<!-- Strata Segment 3: 121 - 220m (MCA Layer) -->
+<div class="bg-surface-container-lowest rounded-full p-space-md shadow-sm transition-all duration-200 cursor-pointer strata-card" data-layer="3" onclick="toggleStrata(3)">
+<div class="flex items-start justify-between gap-space-sm">
+<div class="flex items-center gap-space-sm">
+<div class="w-12 h-20 rounded-lg overflow-hidden shrink-0 relative bg-surface-container-high flex flex-col justify-between p-1">
+<div class="w-full h-2 bg-primary rounded-DEFAULT"></div>
+<div class="w-full h-6 bg-tertiary-fixed-dim rounded-DEFAULT opacity-40"></div>
+<div class="w-full h-2 bg-secondary-fixed rounded-DEFAULT"></div>
+<span class="font-data-tabular text-[9px] text-on-surface-variant text-center font-bold">121-220m</span>
+</div>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-space-xs">
+<span class="bg-secondary-container text-on-secondary-container font-data-tabular text-label-sm px-1.5 py-0.2 rounded-DEFAULT font-semibold">121.0 – 220.0 m</span>
+<span class="bg-secondary text-on-secondary font-label-sm text-[10px] px-1.5 py-0.2 rounded-DEFAULT uppercase">Thermal Anomaly</span>
+</div>
+<h4 class="font-headline-sm text-[18px] text-on-surface mt-1 font-semibold leading-tight">Medieval Climate Anomaly (MCA)</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-1 mt-0.5">900–1300 CE warm facies; dense clathrate hydrates, methane gas pockets.</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant transition-transform duration-200" id="icon-layer-3">expand_more</span>
+</div>
+<!-- Collapsible Details Layer 3 -->
+<div class="hidden flex-col gap-space-sm pt-space-md mt-space-md bg-surface-container-low rounded-lg p-3" id="details-layer-3">
+<div class="grid grid-cols-2 gap-2 font-data-tabular text-data-tabular">
+<div class="flex flex-col">
+<span class="text-on-surface-variant text-label-sm uppercase">CH4 Gas Mixing Ratio</span>
+<span class="text-on-surface font-semibold mt-0.5">694 ± 12 ppb</span>
+</div>
+<div class="flex flex-col">
+<span class="text-on-surface-variant text-label-sm uppercase">CO2 Mole Fraction</span>
+<span class="text-on-surface font-semibold mt-0.5">281.3 ppm</span>
+</div>
+<div class="flex flex-col">
+<span class="text-on-surface-variant text-label-sm uppercase">Deuterium Excess (d)</span>
+<span class="text-on-surface font-semibold mt-0.5">+14.6‰</span>
+</div>
+<div class="flex flex-col">
+<span class="text-on-surface-variant text-label-sm uppercase">Grain Size (Dmax)</span>
+<span class="text-on-surface font-semibold mt-0.5">4.8 mm diameter</span>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-2.5 rounded-lg flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-tertiary text-[20px]">bubble_chart</span>
+<span class="font-label-sm text-label-sm text-on-surface">Clathrate hydrate transition zone confirmed at 178m depth</span>
+</div>
+<span class="font-data-tabular text-[11px] text-primary font-bold">STABLE</span>
+</div>
+</div>
+</div>
+<!-- Strata Segment 4: 221 - 284.6m (Basal Ice) -->
+<div class="bg-surface-container-lowest rounded-full p-space-md shadow-sm transition-all duration-200 cursor-pointer strata-card" data-layer="4" onclick="toggleStrata(4)">
+<div class="flex items-start justify-between gap-space-sm">
+<div class="flex items-center gap-space-sm">
+<div class="w-12 h-20 rounded-lg overflow-hidden shrink-0 relative bg-surface-container-high flex flex-col justify-between p-1">
+<div class="w-full h-3 bg-secondary rounded-DEFAULT"></div>
+<div class="w-full h-4 bg-on-surface-variant rounded-DEFAULT opacity-80"></div>
+<div class="w-full h-3 bg-on-background rounded-DEFAULT"></div>
+<span class="font-data-tabular text-[9px] text-on-surface-variant text-center font-bold">221-285m</span>
+</div>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-space-xs">
+<span class="bg-secondary-container text-on-secondary-container font-data-tabular text-label-sm px-1.5 py-0.2 rounded-DEFAULT font-semibold">221.0 – 284.6 m</span>
+<span class="bg-on-background text-surface font-label-sm text-[10px] px-1.5 py-0.2 rounded-DEFAULT uppercase">Bedrock Interface</span>
+</div>
+<h4 class="font-headline-sm text-[18px] text-on-surface mt-1 font-semibold leading-tight">Basal Facies &amp; Subglacial Interface</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-1 mt-0.5">Laminated debris inclusion, sheared silty ice, sub-ice bed contact.</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant transition-transform duration-200" id="icon-layer-4">expand_more</span>
+</div>
+<!-- Collapsible Details Layer 4 -->
+<div class="hidden flex-col gap-space-sm pt-space-md mt-space-md bg-surface-container-low rounded-lg p-3" id="details-layer-4">
+<div class="grid grid-cols-2 gap-2 font-data-tabular text-data-tabular">
+<div class="flex flex-col">
+<span class="text-on-surface-variant text-label-sm uppercase">Debris Content</span>
+<span class="text-on-surface font-semibold mt-0.5">14.2% vol (Granulite silts)</span>
+</div>
+<div class="flex flex-col">
+<span class="text-on-surface-variant text-label-sm uppercase">Basal Temperature</span>
+<span class="text-on-surface font-semibold mt-0.5">-8.6°C (Non-temperate)</span>
+</div>
+<div class="flex flex-col">
+<span class="text-on-surface-variant text-label-sm uppercase">Estimated Chronology</span>
+<span class="text-on-surface font-semibold mt-0.5">8,400 ± 320 yr BP</span>
+</div>
+<div class="flex flex-col">
+<span class="text-on-surface-variant text-label-sm uppercase">Microbial Biomass</span>
+<span class="text-on-surface font-semibold mt-0.5">2.4 × 10³ cells/mL</span>
+</div>
+</div>
+<div class="rounded-lg overflow-hidden bg-surface-container relative">
+<img class="w-full h-32 object-cover" data-alt="High magnification macro photograph of subglacial basal ice core sediment rich interface showing dark mineral grains frozen in crystal clear ice matrix, intense geological contrast in cold studio lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBYcOeOPFd6etNyNljCQ2cCwuX7czF6NmmUGdfVs8_ISkJRgW3MypG40_-LY9Yx5YUmxHwTnVcF97pr92FMyl9fINQpsoGv0BpyW4RSPknq3H2ip3CehBC1zUGGW-OruC7blu5zGbrwWhP9FpQu78em-_QziMgSYTYVB9xp_xzlBEefCTLB-0cnsMZfch5Twmbp56rOtfbSCiIJtyPYOAq1QhRetPShuLYI6RqLyzLHi8L_zU-OzIO1"/>
+<div class="absolute bottom-2 left-2 bg-on-background/80 backdrop-blur-sm text-surface font-data-tabular text-[10px] px-2 py-0.5 rounded-DEFAULT">
+              BASAL CONTACT BC-284.4M • MINERAL SILT INTERCALATION
+            </div>
+</div>
+</div>
+</div>
+</div>
+<!-- Continuous Isotopic Spectrogram Strip -->
+<div class="bg-surface-container-lowest rounded-full p-space-md shadow-sm flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-primary text-[20px]">multiline_chart</span>
+<span class="font-label-md text-label-md text-on-surface font-bold uppercase tracking-wider">δ18O &amp; Electrical Conductivity (ECM)</span>
+</div>
+<span class="font-data-tabular text-label-sm text-on-surface-variant">284.6m Profile</span>
+</div>
+<!-- Integrated multi-curve visualization -->
+<div class="w-full bg-surface-container-low rounded-lg p-3 flex flex-col gap-2">
+<div class="h-24 w-full flex items-end gap-1 px-1 relative">
+<!-- Baseline Guides -->
+<div class="absolute inset-x-0 top-1/4 h-[1px] bg-outline-variant opacity-40"></div>
+<div class="absolute inset-x-0 top-2/4 h-[1px] bg-outline-variant opacity-40"></div>
+<div class="absolute inset-x-0 top-3/4 h-[1px] bg-outline-variant opacity-40"></div>
+<!-- Synthetic Stratigraphic Trace Bars -->
+<div class="flex-1 bg-primary/40 hover:bg-primary h-[82%] rounded-t-DEFAULT transition-all" title="0-20m: -28.2‰"></div>
+<div class="flex-1 bg-primary/45 hover:bg-primary h-[78%] rounded-t-DEFAULT transition-all" title="20-40m: -29.1‰"></div>
+<div class="flex-1 bg-primary/50 hover:bg-primary h-[71%] rounded-t-DEFAULT transition-all" title="40-60m: -31.4‰"></div>
+<div class="flex-1 bg-primary/60 hover:bg-primary h-[60%] rounded-t-DEFAULT transition-all" title="60-80m: -34.2‰ LIA"></div>
+<div class="flex-1 bg-primary/55 hover:bg-primary h-[64%] rounded-t-DEFAULT transition-all" title="80-100m: -33.1‰"></div>
+<div class="flex-1 bg-primary/40 hover:bg-primary h-[74%] rounded-t-DEFAULT transition-all" title="100-120m: -30.0‰"></div>
+<div class="flex-1 bg-tertiary-container hover:bg-tertiary h-[89%] rounded-t-DEFAULT transition-all" title="120-140m: -26.5‰ MCA Peak"></div>
+<div class="flex-1 bg-tertiary-container hover:bg-tertiary h-[86%] rounded-t-DEFAULT transition-all" title="140-160m: -27.1‰"></div>
+<div class="flex-1 bg-primary/50 hover:bg-primary h-[72%] rounded-t-DEFAULT transition-all" title="160-180m: -30.8‰"></div>
+<div class="flex-1 bg-primary/55 hover:bg-primary h-[68%] rounded-t-DEFAULT transition-all" title="180-200m: -31.9‰"></div>
+<div class="flex-1 bg-primary/60 hover:bg-primary h-[62%] rounded-t-DEFAULT transition-all" title="200-220m: -33.4‰"></div>
+<div class="flex-1 bg-secondary hover:bg-on-background h-[54%] rounded-t-DEFAULT transition-all" title="220-240m: -35.2‰ Basal"></div>
+<div class="flex-1 bg-secondary hover:bg-on-background h-[48%] rounded-t-DEFAULT transition-all" title="240-260m: -36.8‰"></div>
+<div class="flex-1 bg-on-background hover:bg-error h-[38%] rounded-t-DEFAULT transition-all" title="260-285m: -38.4‰ Glacial Bed"></div>
+</div>
+<div class="flex justify-between font-data-tabular text-[10px] text-on-surface-variant px-1">
+<span>0m (Surface)</span>
+<span>100m</span>
+<span>200m</span>
+<span>284.6m (Basal)</span>
+</div>
+</div>
+</div>
+<!-- Institutional Allocation & Aliquot Request Protocol -->
+<div class="bg-surface-container-lowest rounded-full p-space-md shadow-sm flex flex-col gap-space-md">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-primary text-[22px]">assignment_turned_in</span>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm uppercase font-bold text-primary tracking-wider">MoES Scientific Directive</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Sub-Sampling &amp; Allocation</h3>
+</div>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+        Access to destructive sub-sampling, thin-section wafer cuts, and hermetic gas-headspace extraction for IND-BH-2023-C04 is governed by the NCPOR Ice Core Sample Allocation Committee (ICSAC) Guidelines (Rev. 2023-B).
+      </p>
+<div class="flex flex-col gap-2">
+<div class="flex items-center gap-2 text-on-surface-variant text-body-sm">
+<span class="material-symbols-outlined text-tertiary text-[18px]">check_circle</span>
+<span>Formal peer-reviewed proposal submission required</span>
+</div>
+<div class="flex items-center gap-2 text-on-surface-variant text-body-sm">
+<span class="material-symbols-outlined text-tertiary text-[18px]">check_circle</span>
+<span>Maximum single aliquot cut: 50 mm longitudinal slab</span>
+</div>
+<div class="flex items-center gap-2 text-on-surface-variant text-body-sm">
+<span class="material-symbols-outlined text-tertiary text-[18px]">check_circle</span>
+<span>Cold-chain transit verified by NIST traceable loggers</span>
+</div>
+</div>
+<!-- Action Button Group -->
+<div class="flex flex-col gap-2.5 pt-space-xs">
+<button class="w-full bg-primary text-on-primary font-label-lg text-label-lg py-3 px-space-md rounded-lg flex items-center justify-center gap-2 shadow-sm active:opacity-90 transition-all" id="requestBtn" onclick="handleAliquotRequest()">
+<span class="material-symbols-outlined text-[20px]">science</span>
+<span>Request Core Aliquot / Thin Section</span>
+</button>
+<button class="w-full bg-surface-container text-on-surface font-label-lg text-label-lg py-2.5 px-space-md rounded-lg flex items-center justify-center gap-2 active:bg-surface-container-high transition-colors" id="exportBtn" onclick="handleExportCsv()">
+<span class="material-symbols-outlined text-primary text-[20px]">download</span>
+<span>Export Isotopic Logbook (.CSV, 4.2 MB)</span>
+</button>
+</div>
+<!-- Live Feedback Notification Toast Container (Inline) -->
+<div class="hidden rounded-lg p-3 bg-surface-container-high text-on-surface flex items-center justify-between text-body-sm transition-all duration-300" id="actionFeedback">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-tertiary-container text-[20px]">check</span>
+<span class="font-medium" id="feedbackText">Directing to institutional portal...</span>
+</div>
+<button class="text-on-surface-variant hover:text-on-surface" onclick="dismissFeedback()">
+<span class="material-symbols-outlined text-[18px]">close</span>
+</button>
+</div>
+</div>
+<!-- Institutional Footer Attribution Monograph -->
+<div class="p-space-sm flex flex-col items-center justify-center text-center gap-1 opacity-80 pb-space-sm">
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-on-surface-variant font-semibold">National Centre for Polar and Ocean Research</span>
+<span class="font-data-tabular text-[11px] text-on-surface-variant">Ministry of Earth Sciences • Government of India • Headland Sada, Vasco-da-Gama, Goa</span>
+<span class="font-data-tabular text-[10px] text-outline-variant mt-1">CURATORIAL ARCHIVE DIGEST • REVISION ID: NC-ICE-2023-C04-V4</span>
+</div>
+</section>
+</div>
+<script>
+  function toggleStrata(layerId) {
+    const details = document.getElementById('details-layer-' + layerId);
+    const icon = document.getElementById('icon-layer-' + layerId);
+    if (!details) return;
+
+    const isHidden = details.classList.contains('hidden');
+    if (isHidden) {
+      details.classList.remove('hidden');
+      details.classList.add('flex');
+      if (icon) icon.style.transform = 'rotate(180deg)';
+    } else {
+      details.classList.add('hidden');
+      details.classList.remove('flex');
+      if (icon) icon.style.transform = 'rotate(0deg)';
+    }
+  }
+
+  function handleAliquotRequest() {
+    const feedback = document.getElementById('actionFeedback');
+    const text = document.getElementById('feedbackText');
+    if (feedback && text) {
+      text.innerText = "ICSAC Formal Application initiated for Core IND-BH-2023-C04. Opening docket...";
+      feedback.classList.remove('hidden');
+      setTimeout(() => {
+        text.innerText = "Application Docket #ICSAC-2024-089 queued in Research Vault.";
+      }, 1600);
+    }
+  }
+
+  function handleExportCsv() {
+    const feedback = document.getElementById('actionFeedback');
+    const text = document.getElementById('feedbackText');
+    if (feedback && text) {
+      text.innerText = "Compiling 284.6m continuous isotopic measurements (δ18O, δD, SO4, MSA)...";
+      feedback.classList.remove('hidden');
+      setTimeout(() => {
+        text.innerText = "Download Ready: IND-BH-2023-C04_CFA_ISOTOPES.csv (4.2 MB)";
+      }, 1400);
+    }
+  }
+
+  function dismissFeedback() {
+    const feedback = document.getElementById('actionFeedback');
+    if (feedback) {
+      feedback.classList.add('hidden');
+    }
+  }
+</script></main><nav class="fixed bottom-0 w-full z-50 pb-safe bg-surface-container-lowest/90 backdrop-blur-xl shadow-[0_-2px_12px_rgba(0,0,0,0.05)]" data-active-classes="text-primary font-semibold"><div class="h-16 px-gutter-mobile grid grid-cols-4 items-center"><a class="flex flex-col items-center justify-center h-full min-h-[44px] gap-0.5 text-on-surface-variant hover:text-on-surface transition-colors" data-path="dispatch" href="#"><span class="material-symbols-outlined text-[22px]">newspaper</span><span class="font-label-sm text-label-sm">Dispatch</span></a><a class="flex flex-col items-center justify-center h-full min-h-[44px] gap-0.5 text-on-surface-variant hover:text-on-surface transition-colors" data-path="expeditions" href="#"><span class="material-symbols-outlined text-[22px]">explore</span><span class="font-label-sm text-label-sm">Expeditions</span></a><a class="flex flex-col items-center justify-center h-full min-h-[44px] gap-0.5 text-on-surface-variant hover:text-on-surface transition-colors" data-path="data-hub" href="#"><span class="material-symbols-outlined text-[22px]">monitoring</span><span class="font-label-sm text-label-sm">Data Hub</span></a><a aria-current="page" class="flex flex-col items-center justify-center h-full min-h-[44px] gap-0.5 transition-colors text-primary font-semibold" data-path="archive" href="#"><span class="material-symbols-outlined text-[22px]">inventory_2</span><span class="font-label-sm text-label-sm">Archive</span></a></div></nav></body></html>

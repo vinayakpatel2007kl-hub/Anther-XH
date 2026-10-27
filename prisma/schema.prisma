@@ -1,0 +1,715 @@
+datasource db {
+  provider   = "postgresql"
+  url        = env("DATABASE_URL")
+  extensions = [vector]
+}
+
+generator client {
+  provider        = "prisma-client-js"
+  previewFeatures = ["postgresqlExtensions"]
+}
+
+// --------------------------------------------------------
+// ENUMS
+// --------------------------------------------------------
+
+enum UserRole {
+  PUBLIC
+  RESEARCHER
+  EDUCATOR
+  CURATOR
+  ADMIN
+}
+
+enum ClearanceTier {
+  TIER_1 // Open Public SCAR Access
+  TIER_2 // Academic & Research (CFA summaries, AWS meteorology)
+  TIER_3 // Principal Investigator (Raw 1s sensor streams, LIDAR rasters)
+  TIER_4 // Physical Specimen Aliquots (Destructive/non-destructive -20°C vault ice core sampling)
+}
+
+enum ApprovalStatus {
+  PENDING
+  APPROVED
+  REJECTED
+}
+
+enum PolarRegion {
+  ANTARCTICA
+  ARCTIC
+  SOUTHERN_OCEAN
+  HIMALAYAS
+}
+
+enum ResourceType {
+  DATASET
+  REPORT
+  PUBLICATION
+  PHOTO
+  VIDEO
+  ACTIVITY
+}
+
+enum DatasetCategory {
+  ICE_CORES
+  METEOROLOGY
+  OCEANOGRAPHY
+  GLACIOLOGY
+  MICROBIAL_GENOMICS
+  SATELLITE_ALBEDO
+}
+
+enum DatasetStatus {
+  DRAFT
+  IN_REVIEW
+  PUBLISHED
+  ARCHIVED
+}
+
+enum AliquotStatus {
+  AVAILABLE
+  REQUESTED
+  ALLOCATED
+  EXHAUSTED
+}
+
+enum SamplingType {
+  DESTRUCTIVE
+  NON_DESTRUCTIVE
+}
+
+enum IcsacStatus {
+  SUBMITTED
+  UNDER_ICSAC_REVIEW
+  APPROVED
+  REJECTED
+  DISPATCHED
+}
+
+enum SatelliteUplinkType {
+  INSAT_4CR
+  IRIDIUM_CERTUS
+  INMARSAT_FLEET
+}
+
+enum UplinkHealth {
+  NOMINAL
+  DEGRADED
+  OFFLINE
+}
+
+enum AiChatMode {
+  TECHNICAL_RIGOR
+  SIMPLE_PUBLIC
+}
+
+enum MessageRole {
+  USER
+  ASSISTANT
+  SYSTEM
+}
+
+enum LintStatus {
+  PENDING
+  VALID
+  WARNINGS
+  INVALID
+}
+
+enum ContentPlatform {
+  TWITTER
+  INSTAGRAM
+  LINKEDIN
+  FACEBOOK
+  BLOG
+  NEWSLETTER
+}
+
+enum ContentStatus {
+  DRAFT
+  IN_REVIEW
+  APPROVED
+  PUBLISHED
+  REJECTED
+}
+
+// --------------------------------------------------------
+// AUTHENTICATION & RESEARCHER CREDENTIALS
+// --------------------------------------------------------
+
+model User {
+  id                    String            @id @default(cuid())
+  name                  String?
+  email                 String            @unique // e.g. curator@antherxh.demo
+  emailVerified         DateTime?
+  passwordHash          String?
+  image                 String?
+  role                  UserRole          @default(PUBLIC)
+  clearanceTier         ClearanceTier     @default(TIER_1)
+  
+  // Institutional Credentials
+  institution           String?
+  designation           String?
+  department            String?
+  orcidId               String?           @unique
+  parichayId            String?           @unique
+  moesGrantRef          String?
+  approvalStatus        ApprovalStatus    @default(APPROVED)
+  
+  // Relations
+  accounts              Account[]
+  sessions              Session[]
+  aliquotRequests       AliquotRequest[]
+  quizAttempts          QuizAttempt[]
+  chatSessions          AiChatSession[]
+  uploadedBatches       IngestionBatch[]
+  curatedDatasets       Dataset[]         @relation("CuratorDatasets")
+  contentDrafts         ContentDraft[]
+  auditActions          TreatyAuditEntry[]
+  clearanceRequests     ClearanceRequest[]
+
+  createdAt             DateTime          @default(now())
+  updatedAt             DateTime          @updatedAt
+
+  @@index([role, clearanceTier])
+}
+
+model Account {
+  id                 String  @id @default(cuid())
+  userId             String
+  type               String
+  provider           String
+  providerAccountId  String
+  refresh_token      String? @db.Text
+  access_token       String? @db.Text
+  expires_at         Int?
+  token_type         String?
+  scope              String?
+  id_token           String? @db.Text
+  session_state      String?
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([provider, providerAccountId])
+}
+
+model Session {
+  id           String   @id @default(cuid())
+  sessionToken String   @unique
+  userId       String
+  expires      DateTime
+  user         User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+}
+
+model VerificationToken {
+  identifier String
+  token      String   @unique
+  expires    DateTime
+
+  @@unique([identifier, token])
+}
+
+// --------------------------------------------------------
+// POLAR STATIONS & SATELLITE TELEMETRY
+// --------------------------------------------------------
+
+model PolarStation {
+  id                  String             @id @default(cuid())
+  name                String             @unique // Bharati, Maitri, Himadri, IndARC Mooring
+  slug                String             @unique
+  region              PolarRegion
+  latitude            Float
+  longitude           Float
+  elevationMeters     Float
+  establishedYear     Int
+  description         String             @db.Text
+  isOperational       Boolean            @default(true)
+  dataDisclaimer      String             @default("Simulated demo data")
+  
+  telemetryReadings   TelemetryReading[]
+  datasets            Dataset[]
+
+  createdAt           DateTime           @default(now())
+  updatedAt           DateTime           @updatedAt
+}
+
+model TelemetryReading {
+  id                  String             @id @default(cuid())
+  stationId           String
+  station             PolarStation       @relation(fields: [stationId], references: [id], onDelete: Cascade)
+  timestamp           DateTime           @default(now())
+  
+  temperatureCelsius  Float
+  windSpeedKnots      Float
+  windDirection       String
+  relativeHumidity    Float?
+  pressureHpa         Float?
+  solarRadiationWm2   Float?
+  
+  uplinkPipe          SatelliteUplinkType @default(INSAT_4CR)
+  uplinkHealth        UplinkHealth        @default(NOMINAL)
+  isSimulated         Boolean             @default(true)
+  disclaimerNote      String              @default("Simulated demo data")
+  rawTelemetryJson    Json?
+
+  @@index([stationId, timestamp(sort: Desc)])
+}
+
+// --------------------------------------------------------
+// EXPEDITIONS & TRAVERSES
+// --------------------------------------------------------
+
+model Expedition {
+  id                  String             @id @default(cuid())
+  code                String             @unique // "43-ISEA", "42-ISEA", "INDARC-10"
+  title               String
+  season              String
+  region              PolarRegion
+  leadScientist       String
+  leadOrcid           String?
+  vesselName          String             // "R/V Vasily Golovnin"
+  departurePort       String
+  arrivalPort         String
+  departureDate       DateTime
+  returnDate          DateTime?
+  isCompleted         Boolean            @default(false)
+  
+  recoveredCoresCount Int                @default(0)
+  dataPayloadGb       Float              @default(0.0)
+  waypointsJson       Json
+  summary             String             @db.Text
+  dataDisclaimer      String             @default("Sample content for demonstration")
+  
+  datasets            Dataset[]
+  dispatches          MediaDispatch[]
+
+  createdAt           DateTime           @default(now())
+  updatedAt           DateTime           @updatedAt
+}
+
+// --------------------------------------------------------
+// DATASETS, RESOURCES, STRATIGRAPHY & CHUNKS (PGVECTOR)
+// --------------------------------------------------------
+
+model Dataset {
+  id                     String             @id @default(cuid())
+  resourceType           ResourceType       @default(DATASET)
+  title                  String
+  slug                   String             @unique
+  doi                    String             @unique // e.g. 10.5065/ncpor.c04.2023
+  archivalCode           String             @unique // e.g. NCPOR-ICR-2023/C04
+  category               DatasetCategory
+  region                 PolarRegion
+  clearanceTier          ClearanceTier      @default(TIER_1)
+  status                 DatasetStatus      @default(PUBLISHED)
+  dataDisclaimer         String             @default("Sample content for demonstration")
+  
+  stationId              String?
+  station                PolarStation?      @relation(fields: [stationId], references: [id])
+  expeditionId           String?
+  expedition             Expedition?        @relation(fields: [expeditionId], references: [id])
+  curatorId              String?
+  curator                User?              @relation("CuratorDatasets", fields: [curatorId], references: [id])
+
+  // Multilingual & Technical Abstracts
+  technicalAbstract      String             @db.Text // LaTeX supported (d18O, CH4)
+  publicSummary          String             @db.Text // Plain-language narrative
+  hindiSummary           String?            @db.Text // Rajbhasha translation
+  
+  // Geospatial & Temporal Bounds
+  latitude               Float
+  longitude              Float
+  elevationDepth         Float
+  temporalStartBp        Int?
+  temporalEndBp          Int?
+  dateCollected          DateTime
+  publishedDate          DateTime           @default(now())
+  
+  // Conventions & Payload Metadata
+  cfConvention           String             @default("CF-1.8")
+  fileFormat             String             // "NetCDF-4", "HDF5", "FASTA", "CSV", "PDF", "MP4"
+  fileSizeMb             Float
+  downloadUrl            String
+  
+  // Compliance Seals
+  fairCompliant          Boolean            @default(true)
+  scarCompliant          Boolean            @default(true)
+  treatyArticle3Seal     String?
+  citationCount          Int                @default(0)
+  downloadCount          Int                @default(0)
+  tags                   String[]
+  
+  // pgvector Semantic Embedding (768 dimensions for Gemini text-embedding-004)
+  embedding              Unsupported("vector(768)")?
+  
+  // Specialized Structures
+  boreholeProfile        IceCoreBorehole?
+  aliquots               SpecimenAliquot[]
+  resourceChunks         ResourceChunk[]
+  contentDrafts          ContentDraft[]
+  
+  createdAt              DateTime           @default(now())
+  updatedAt              DateTime           @updatedAt
+
+  @@index([resourceType, category, region, clearanceTier])
+  @@index([status, publishedDate(sort: Desc)])
+}
+
+model ResourceChunk {
+  id                     String             @id @default(cuid())
+  resourceId             String
+  resource               Dataset            @relation(fields: [resourceId], references: [id], onDelete: Cascade)
+  chunkIndex             Int
+  content                String             @db.Text
+  metadataJson           Json?
+  
+  // Vector embedding for hybrid search
+  embedding              Unsupported("vector(768)")?
+
+  createdAt              DateTime           @default(now())
+
+  @@index([resourceId, chunkIndex])
+}
+
+model IceCoreBorehole {
+  id                     String             @id @default(cuid())
+  datasetId              String             @unique
+  dataset                Dataset            @relation(fields: [datasetId], references: [id], onDelete: Cascade)
+  
+  coreCode               String             @unique // "IND-BH-2023-C04"
+  totalDepthMeters       Float              // 284.6
+  temporalSpanCalYrBp    Int                // 8400
+  storageVaultLocation   String             @default("NCPOR Goa Cryo-Vault Bay-04")
+  storageTempCelsius     Float              @default(-20.4)
+  picarroCrdsModel       String             @default("L2130-i Cavity Ring-Down Laser")
+  ecmProfileAvailable    Boolean            @default(true)
+  strataLayersJson       Json
+
+  createdAt              DateTime           @default(now())
+  updatedAt              DateTime           @updatedAt
+}
+
+model SpecimenAliquot {
+  id                     String             @id @default(cuid())
+  datasetId              String
+  dataset                Dataset            @relation(fields: [datasetId], references: [id], onDelete: Cascade)
+  
+  aliquotCode            String             @unique // "IND-BH-2023-C04-S14"
+  depthStartMeters       Float
+  depthEndMeters         Float
+  massGrams              Float
+  storageTemperature     Float              @default(-20.4)
+  condition              String             @default("Pristine Cryo-Preserved")
+  status                 AliquotStatus      @default(AVAILABLE)
+  
+  requests               AliquotRequest[]
+
+  createdAt              DateTime           @default(now())
+  updatedAt              DateTime           @updatedAt
+
+  @@index([datasetId, status])
+}
+
+model AliquotRequest {
+  id                     String             @id @default(cuid())
+  userId                 String
+  user                   User               @relation(fields: [userId], references: [id], onDelete: Cascade)
+  aliquotId              String
+  aliquot                SpecimenAliquot    @relation(fields: [aliquotId], references: [id], onDelete: Cascade)
+  
+  researchProjectTitle   String
+  moesGrantRef           String
+  samplingType           SamplingType       @default(NON_DESTRUCTIVE)
+  requestedVolumeCm3     Float
+  scientificRationale    String             @db.Text
+  status                 IcsacStatus        @default(SUBMITTED)
+  icsacReviewNotes       String?            @db.Text
+  reviewedAt             DateTime?
+
+  createdAt              DateTime           @default(now())
+  updatedAt              DateTime           @updatedAt
+
+  @@index([userId, status])
+}
+
+// --------------------------------------------------------
+// CONTENT ENGINE DRAFTS (Multi-platform AI Dissemination)
+// --------------------------------------------------------
+
+model ContentDraft {
+  id                     String             @id @default(cuid())
+  platform               ContentPlatform
+  status                 ContentStatus      @default(DRAFT)
+  title                  String
+  content                String             @db.Text
+  language               String             @default("en") // "en", "hi"
+  tone                   String             @default("Scientific & Authoritative")
+  targetAudience         String             @default("General Public")
+  scheduledAt            DateTime?
+  comments               String?            @db.Text
+  
+  sourceResourceId       String?
+  sourceResource         Dataset?           @relation(fields: [sourceResourceId], references: [id], onDelete: SetNull)
+  
+  authorId               String?
+  author                 User?              @relation(fields: [authorId], references: [id], onDelete: SetNull)
+  
+  publishedSlug          String?            // Links to /media/[slug] if published as BLOG
+  dataDisclaimer         String             @default("Sample content for demonstration")
+
+  createdAt              DateTime           @default(now())
+  updatedAt              DateTime           @updatedAt
+
+  @@index([status, platform])
+  @@index([sourceResourceId])
+}
+
+// --------------------------------------------------------
+// MEDIA HUB & FIELD DISPATCHES
+// --------------------------------------------------------
+
+model MediaDispatch {
+  id                     String             @id @default(cuid())
+  title                  String
+  slug                   String             @unique
+  excerpt                String             @db.Text
+  contentMarkdown        String             @db.Text
+  category               String             // "EXPEDITIONS", "STATION_LIFE", "GLACIOLOGY", "MARINE_BIOLOGY"
+  coverImageUrl          String
+  authorName             String
+  authorTitle            String
+  authorOrcid            String?
+  publishedAt            DateTime           @default(now())
+  readingTimeMin         Int                @default(6)
+  isFeatured             Boolean            @default(false)
+  viewsCount             Int                @default(0)
+  tags                   String[]
+  dataDisclaimer         String             @default("Sample content for demonstration")
+  
+  expeditionId           String?
+  expedition             Expedition?        @relation(fields: [expeditionId], references: [id])
+
+  createdAt              DateTime           @default(now())
+  updatedAt              DateTime           @updatedAt
+
+  @@index([isFeatured, publishedAt(sort: Desc)])
+}
+
+// --------------------------------------------------------
+// SMART POLAR EDUCATION & CRYOSPHERE ASSESSMENTS
+// --------------------------------------------------------
+
+model EducationLesson {
+  id                     String             @id @default(cuid())
+  title                  String
+  slug                   String             @unique
+  track                  String             // "SECONDARY_K12", "UNDERGRADUATE", "PUBLIC"
+  moduleNumber           Int
+  summary                String             @db.Text
+  contentMarkdown        String             @db.Text
+  simulationType         String?            // "ice_core_co2_slider"
+  estimatedMinutes       Int                @default(15)
+  orderIndex             Int                @default(1)
+  dataDisclaimer         String             @default("Sample content for demonstration")
+
+  createdAt              DateTime           @default(now())
+  updatedAt              DateTime           @updatedAt
+}
+
+model CryosphereQuiz {
+  id                     String             @id @default(cuid())
+  title                  String
+  slug                   String             @unique
+  description            String             @db.Text
+  passingScorePercent    Int                @default(75)
+  dataDisclaimer         String             @default("Sample content for demonstration")
+  
+  questions              QuizQuestion[]
+  attempts               QuizAttempt[]
+
+  createdAt              DateTime           @default(now())
+  updatedAt              DateTime           @updatedAt
+}
+
+model QuizQuestion {
+  id                     String             @id @default(cuid())
+  quizId                 String
+  quiz                   CryosphereQuiz     @relation(fields: [quizId], references: [id], onDelete: Cascade)
+  questionText           String             @db.Text
+  explanation            String             @db.Text
+  optionsJson            Json
+  correctOptionIndex     Int
+  orderIndex             Int
+
+  createdAt              DateTime           @default(now())
+}
+
+model QuizAttempt {
+  id                     String             @id @default(cuid())
+  userId                 String?
+  user                   User?              @relation(fields: [userId], references: [id], onDelete: SetNull)
+  quizId                 String
+  quiz                   CryosphereQuiz     @relation(fields: [quizId], references: [id], onDelete: Cascade)
+  candidateName          String
+  scorePercent           Float
+  totalQuestions         Int
+  passed                 Boolean
+  certificateCode        String             @unique // "NCPOR-CERT-2024-8841"
+  answersJson            Json
+
+  completedAt            DateTime           @default(now())
+
+  @@index([certificateCode])
+}
+
+// --------------------------------------------------------
+// "ASK ANTHERXH" AI ASSISTANT & CITATION RAG
+// --------------------------------------------------------
+
+model AiChatSession {
+  id                     String             @id @default(cuid())
+  userId                 String?
+  user                   User?              @relation(fields: [userId], references: [id], onDelete: Cascade)
+  guestToken             String?
+  title                  String
+  mode                   AiChatMode         @default(TECHNICAL_RIGOR)
+  
+  messages               AiChatMessage[]
+
+  createdAt              DateTime           @default(now())
+  updatedAt              DateTime           @updatedAt
+
+  @@index([userId, updatedAt(sort: Desc)])
+  @@index([guestToken, updatedAt(sort: Desc)])
+}
+
+model AiChatMessage {
+  id                     String             @id @default(cuid())
+  sessionId              String
+  session                AiChatSession      @relation(fields: [sessionId], references: [id], onDelete: Cascade)
+  role                   MessageRole        @default(USER)
+  content                String             @db.Text
+  
+  citationsJson          Json?
+  confidenceScore        Float?
+  promptTokens           Int?
+  completionTokens       Int?
+  feedback               String?            // "UP" | "DOWN"
+
+  createdAt              DateTime           @default(now())
+}
+
+// --------------------------------------------------------
+// POLAR EDUCATION: GLOSSARY & TEACHER RESOURCES
+// --------------------------------------------------------
+
+model PolarGlossaryTerm {
+  id                     String             @id @default(cuid())
+  term                   String             @unique
+  slug                   String             @unique
+  category               String             // "Paleoclimatology", "Cryosphere", "Oceanography", "Atmosphere", "Treaty & Policy"
+  definition             String             @db.Text
+  formulaSymbol          String?            // e.g. "δ¹⁸O", "CH₄", "λ"
+  datasetSlug            String?
+  dataDisclaimer         String             @default("Sample content for demonstration")
+  orderIndex             Int                @default(0)
+
+  createdAt              DateTime           @default(now())
+}
+
+model TeacherResource {
+  id                     String             @id @default(cuid())
+  title                  String
+  curriculumCode         String             // "CBSE-XII-GEO", "ICSE-ENV-10", "WCRP-POLAR"
+  gradeLevel             String             // "Grade 11–12", "Undergraduate", "Secondary"
+  resourceType           String             // "Lesson Plan", "Practicum Lab Sheet", "Data Exercise"
+  fileFormat             String             // "PDF", "CSV", "NetCDF Lab"
+  fileSizeMb             Float              @default(2.4)
+  downloadUrl            String             @default("#")
+  description            String             @db.Text
+  dataDisclaimer         String             @default("Sample content for demonstration")
+
+  createdAt              DateTime           @default(now())
+}
+
+// --------------------------------------------------------
+// INGESTION BATCH PIPELINE & TREATY AUDITING
+// --------------------------------------------------------
+
+model IngestionBatch {
+  id                     String             @id @default(cuid())
+  uploaderId             String
+  uploader               User               @relation(fields: [uploaderId], references: [id])
+  batchCode              String             @unique
+  filename               String
+  fileSizeMb             Float
+  fileFormat             String
+  dataDisclaimer         String             @default("Sample content for demonstration")
+  
+  cfLintStatus           LintStatus         @default(PENDING)
+  cfLintReportJson       Json?
+  
+  aiExtractionStatus     String             @default("PENDING")
+  extractedMetadataJson  Json?
+  
+  status                 String             @default("UPLOADED")
+  mintedDoi              String?
+  treatySealHash         String?
+  
+  createdAt              DateTime           @default(now())
+  updatedAt              DateTime           @updatedAt
+
+  @@index([status])
+}
+
+model CryoVaultSensorLog {
+  id                     String             @id @default(cuid())
+  timestamp              DateTime           @default(now())
+  vaultBay               String             @default("Bay-04 Goa")
+  temperatureCelsius     Float              @default(-20.4)
+  humidityPercent        Float              @default(32.1)
+  compressorStatus       String             @default("ONLINE_100%")
+  powerSource            String             @default("Grid + Solar Hybrid Backup")
+  intactCoreMeters       Float              @default(4821.9)
+  isSimulated            Boolean            @default(true)
+  disclaimerNote         String             @default("Simulated demo data")
+  alarmsJson             Json?
+}
+
+model TreatyAuditEntry {
+  id                     String             @id @default(cuid())
+  timestamp              DateTime           @default(now())
+  actorId                String?
+  actor                  User?              @relation(fields: [actorId], references: [id])
+  actionType             String
+  targetEntity           String
+  targetEntityId         String
+  sha256Seal             String
+  disclaimerNote         String             @default("Sample content for demonstration")
+  detailsJson            Json?
+
+  @@index([timestamp(sort: Desc)])
+}
+
+model ClearanceRequest {
+  id                  String         @id @default(cuid())
+  userId              String
+  user                User           @relation(fields: [userId], references: [id], onDelete: Cascade)
+  requestedTier       ClearanceTier
+  currentTier         ClearanceTier  @default(TIER_1)
+  status              ApprovalStatus @default(PENDING)
+  projectTitle        String
+  grantNumber         String
+  fundingAgency       String         @default("MoES / NCPOR")
+  justification       String         @db.Text
+  documentName        String?
+  documentUrl         String?
+  reviewerNote        String?        @db.Text
+  reviewedAt          DateTime?
+  reviewedByUserId    String?
+  disclaimerNote      String         @default("Sample content for demonstration")
+  createdAt           DateTime       @default(now())
+  updatedAt           DateTime       @updatedAt
+
+  @@index([status, createdAt(sort: Desc)])
+}

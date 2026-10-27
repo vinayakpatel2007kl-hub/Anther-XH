@@ -1,0 +1,619 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><title>AntherXH - Polar Science Knowledge Portal</title><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{"colors":{"secondary":"#4e6077","on-error":"#ffffff","inverse-surface":"#2d3133","on-surface":"#191c1e","on-secondary-fixed-variant":"#36485e","surface-container-lowest":"#ffffff","secondary-container":"#cee1fc","surface-container-low":"#f2f4f6","surface-variant":"#e0e3e5","tertiary-container":"#00bca8","secondary-fixed-dim":"#b5c8e3","on-error-container":"#93000a","primary-fixed-dim":"#72d2fa","on-tertiary-fixed":"#00201c","tertiary-fixed-dim":"#3cddc7","on-primary-fixed":"#001f29","surface-dim":"#d8dadc","secondary-fixed":"#d1e4ff","on-background":"#191c1e","on-tertiary-container":"#00453d","surface-container-highest":"#e0e3e5","tertiary":"#006b5f","on-primary-fixed-variant":"#004d63","primary":"#006783","tertiary-fixed":"#62fae3","on-primary-container":"#004256","on-tertiary-fixed-variant":"#005047","on-tertiary":"#ffffff","error-container":"#ffdad6","surface":"#f8f9fb","primary-fixed":"#bce9ff","inverse-on-surface":"#eff1f3","surface-bright":"#f8f9fb","background":"#f8f9fb","outline-variant":"#bec8ce","error":"#ba1a1a","on-surface-variant":"#3e484d","on-primary":"#ffffff","surface-container-high":"#e6e8ea","surface-container":"#eceef0","primary-container":"#4fb3d9","on-secondary":"#ffffff","surface-tint":"#006783","inverse-primary":"#72d2fa","outline":"#6e797e","on-secondary-container":"#52647b","on-secondary-fixed":"#081d30"},"borderRadius":{"DEFAULT":"0.125rem","lg":"0.25rem","xl":"0.5rem","full":"0.75rem"},"spacing":{"space-lg":"1.5rem","space-sm":"0.5rem","margin":"3rem","gutter-mobile":"1rem","gutter":"1.5rem","space-xl":"2.5rem","space-xs":"0.25rem","margin-tablet":"2rem","space-md":"1rem","margin-mobile":"1rem"},"fontFamily":{"body-sm":["Inter"],"display-xl":["Newsreader"],"label-lg":["Inter"],"display-xl-mobile":["Newsreader"],"headline-lg":["Newsreader"],"data-tabular":["Inter"],"body-md":["Inter"],"label-md":["Inter"],"body-lg":["Inter"],"label-sm":["Inter"],"headline-lg-mobile":["Newsreader"],"headline-md":["Newsreader"],"headline-sm":["Newsreader"]},"fontSize":{"body-sm":["13px",{"lineHeight":"20px","fontWeight":"400"}],"display-xl":["56px",{"lineHeight":"64px","letterSpacing":"-0.02em","fontWeight":"400"}],"label-lg":["14px",{"lineHeight":"20px","letterSpacing":"0.01em","fontWeight":"600"}],"display-xl-mobile":["38px",{"lineHeight":"46px","letterSpacing":"-0.01em","fontWeight":"400"}],"headline-lg":["40px",{"lineHeight":"48px","letterSpacing":"-0.015em","fontWeight":"500"}],"data-tabular":["13px",{"lineHeight":"18px","letterSpacing":"-0.005em","fontWeight":"500"}],"body-md":["15px",{"lineHeight":"24px","fontWeight":"400"}],"label-md":["12px",{"lineHeight":"16px","letterSpacing":"0.04em","fontWeight":"500"}],"body-lg":["18px",{"lineHeight":"28px","fontWeight":"400"}],"label-sm":["10px",{"lineHeight":"14px","letterSpacing":"0.08em","fontWeight":"600"}],"headline-lg-mobile":["30px",{"lineHeight":"38px","letterSpacing":"-0.01em","fontWeight":"500"}],"headline-md":["28px",{"lineHeight":"36px","letterSpacing":"-0.01em","fontWeight":"500"}],"headline-sm":["22px",{"lineHeight":"30px","fontWeight":"600"}]}}};</script></head><body class="bg-surface font-body-md text-on-surface antialiased"><header class="fixed top-0 left-0 right-0 z-50 bg-surface/90 backdrop-blur-md shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="w-full bg-inverse-surface text-inverse-on-surface"><div class="max-w-7xl mx-auto px-6 h-8 flex items-center justify-between font-data-tabular text-data-tabular"><div class="flex items-center gap-space-lg overflow-x-auto py-1"><div class="flex items-center gap-space-xs text-primary-fixed-dim"><span class="w-1.5 h-1.5 rounded-full bg-tertiary-fixed animate-pulse"></span><span class="font-label-sm text-label-sm uppercase tracking-wider text-surface-container-high">Live Telemetry</span></div><div class="flex items-center gap-space-xs"><span class="font-label-sm text-label-sm text-surface-dim uppercase">Bharati [69°24′S]</span><span class="text-surface-container-lowest font-medium">-14.2°C</span><span class="text-outline-variant font-body-sm text-body-sm">24kt ENE</span></div><div class="flex items-center gap-space-xs"><span class="font-label-sm text-label-sm text-surface-dim uppercase">Maitri [70°46′S]</span><span class="text-surface-container-lowest font-medium">-18.6°C</span><span class="text-outline-variant font-body-sm text-body-sm">18kt SE</span></div><div class="flex items-center gap-space-xs"><span class="font-label-sm text-label-sm text-surface-dim uppercase">Himadri [78°55′N]</span><span class="text-surface-container-lowest font-medium">-3.4°C</span><span class="text-outline-variant font-body-sm text-body-sm">12kt WNW</span></div><div class="flex items-center gap-space-xs hidden xl:flex"><span class="font-label-sm text-label-sm text-surface-dim uppercase">IndARC Mooring</span><span class="text-surface-container-lowest font-medium">192m Obs</span><span class="text-tertiary-fixed font-body-sm text-body-sm">Nominal</span></div></div><div class="hidden md:flex items-center gap-space-sm font-label-sm text-label-sm text-surface-dim uppercase"><span class="w-1 h-1 rounded-full bg-outline-variant"></span><span>NCPOR Polar Network Node 04</span><span class="w-1 h-1 rounded-full bg-outline-variant"></span><span>UTC 08:44:12</span></div></div></div><div class="h-16 max-w-7xl mx-auto px-6 flex items-center justify-between gap-space-md"><div class="flex items-center gap-space-md shrink-0"><div class="flex flex-col"><div class="flex items-baseline gap-space-xs"><span class="font-headline-sm text-headline-sm tracking-tight text-primary font-bold">Anther<span class="text-secondary">XH</span></span><span class="font-label-sm text-label-sm uppercase px-1.5 py-0.5 rounded bg-surface-container-highest text-on-surface-variant font-semibold tracking-wider">NCPOR</span></div><span class="font-label-sm text-label-sm text-on-surface-variant tracking-normal hidden sm:block">Ministry of Earth Sciences · Govt. of India</span></div></div><nav class="hidden lg:flex items-center gap-1 font-label-lg text-label-lg" data-active-classes="bg-primary-container text-on-primary-container font-semibold rounded-lg"><a class="px-3 py-1.5 text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors" data-path="explore" href="#">Explore</a><a class="px-3 py-1.5 text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors" data-path="repository" href="#">Repository</a><a class="px-3 py-1.5 text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors" data-path="expeditions" href="#">Expeditions</a><a class="px-3 py-1.5 text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors" data-path="stations" href="#">Stations</a><a class="px-3 py-1.5 text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors" data-path="cryo-data-hub" href="#">Cryo Data Hub</a><a aria-current="page" class="px-3 py-1.5 transition-colors bg-primary-container text-on-primary-container font-semibold rounded-lg" data-path="learn" href="#">Learn</a><a class="px-3 py-1.5 text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors" data-path="ask-antherxh-ai" href="#">Ask AntherXH AI</a></nav><div class="flex items-center gap-space-sm shrink-0"><button aria-label="Search Scientific Archive" class="p-2 text-on-surface-variant hover:text-on-surface hover:bg-surface-container rounded-lg transition-colors flex items-center justify-center" type="button"><span class="material-symbols-outlined text-[20px]">search</span></button><button aria-label="Telemetry Notifications" class="p-2 text-on-surface-variant hover:text-on-surface hover:bg-surface-container rounded-lg transition-colors relative flex items-center justify-center" type="button"><span class="material-symbols-outlined text-[20px]">notifications</span><span class="absolute top-1.5 right-1.5 w-2 h-2 rounded-full bg-tertiary"></span></button><a class="hidden sm:inline-flex items-center gap-space-xs px-3 py-1.5 rounded-lg bg-surface-container-high hover:bg-surface-variant text-on-surface font-label-md text-label-md transition-colors" data-path="researcher-portal-login" href="#"><span class="material-symbols-outlined text-[16px]">lock_open</span><span>Researcher Portal</span></a><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="w-full pt-24 bg-surface min-h-[calc(100vh-24rem)]"><div class="flex flex-col w-full">
+<!-- Top Visual Banner with Field Photography Scrim -->
+<section class="relative w-full overflow-hidden bg-inverse-surface text-inverse-on-surface">
+<div class="absolute inset-0 z-0 opacity-40 mix-blend-luminosity bg-cover bg-center" data-alt="Expedition deep ice-coring drill rig operating on the vast Antarctic ice sheet during late polar twilight. Red and orange operational shelters stand clustered around the central steel drilling mast with snowcat tractors parked nearby in the sweeping sastrugi snow plains. Warm golden low-angle sun casting long crisp shadows over the frozen plateau." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuA2bf8-K6Kc--aI9XEmpa_aMaOvBgAlPfNRYYq7N4kwmRjhX83sR-iGuVVUR_iwTtT01_vXrYnqWNv4AvG9TDBPse50B-YueDMtRZaCddvoXJzgaCUzE5-S-iWe8vl6r1O7BFfsPRCL6yATnoK-C9sT4oWsF2pIBIR7opmzmphwTmLvocBlkqImVG1vuuD6jq2mWTr0HpKKaWYvlcoF9in1OyPzfIwTNKtDKc98o-5nETZAx3xRZg9o')"></div>
+<div class="absolute inset-0 z-0 bg-gradient-to-r from-inverse-surface via-inverse-surface/85 to-transparent"></div>
+<div class="relative z-10 max-w-7xl mx-auto px-6 py-12 lg:py-16 flex flex-col gap-space-lg">
+<!-- Breadcrumb Hierarchy -->
+<nav aria-label="Breadcrumb" class="flex flex-wrap items-center gap-space-xs font-label-md text-label-md text-surface-container-high">
+<a class="hover:text-primary-fixed-dim transition-colors" href="#">Home</a>
+<span class="text-outline-variant">/</span>
+<a class="hover:text-primary-fixed-dim transition-colors" href="#">Learn</a>
+<span class="text-outline-variant">/</span>
+<a class="hover:text-primary-fixed-dim transition-colors" href="#">Ice Core Paleoclimatology</a>
+<span class="text-outline-variant">/</span>
+<span class="text-primary-fixed-dim font-semibold">Module 02: Trapped Atmosphere &amp; Isotopic Thermometers</span>
+</nav>
+<!-- Module Identifier Strip -->
+<div class="flex flex-wrap items-center justify-between gap-space-md">
+<div class="flex flex-wrap items-center gap-space-sm">
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded bg-secondary/30 text-primary-fixed font-label-sm text-label-sm uppercase tracking-wider backdrop-blur-sm">
+<span class="w-1.5 h-1.5 rounded-full bg-tertiary-fixed"></span>
+            Module 2 of 6 • Intermediate Glaciology
+          </span>
+<span class="inline-flex items-center gap-1 text-surface-container font-label-md text-label-md">
+<span class="material-symbols-outlined text-[16px]">schedule</span>
+            18 min study session
+          </span>
+<span class="inline-flex items-center gap-1 text-surface-container font-label-md text-label-md">
+<span class="material-symbols-outlined text-[16px]">fingerprint</span>
+            Larsemann Hills Core • IND-BH-2023
+          </span>
+</div>
+<!-- Audio Dispatch Widget -->
+<button class="inline-flex items-center gap-space-xs px-3.5 py-1.5 rounded bg-surface-container-lowest/10 hover:bg-surface-container-lowest/20 backdrop-blur-md text-surface-container-lowest font-label-md text-label-md transition-all shadow-sm" id="audio-toggle-btn">
+<span class="material-symbols-outlined text-[18px] text-tertiary-fixed" id="audio-icon">volume_up</span>
+<span id="audio-text">Audio Narration (Dr. Arvind Saxena, Bharati)</span>
+<span class="font-data-tabular text-data-tabular px-1.5 py-0.5 rounded bg-inverse-surface/80 text-surface-dim">07:24</span>
+</button>
+</div>
+<!-- Editorial Title -->
+<div class="max-w-4xl space-y-space-sm">
+<h1 class="font-headline-lg text-headline-lg lg:font-display-xl lg:text-display-xl tracking-tight text-surface-container-lowest leading-tight">
+          Trapped Bubbles &amp; Isotopic Thermometers: Decoding Earth’s Atmosphere from Ice Cylinders
+        </h1>
+<p class="font-body-lg text-body-lg text-surface-container-high max-w-3xl leading-relaxed">
+          How microscopic air pockets preserved between hexagonal ice crystals record pre-industrial greenhouse gases and provide a high-resolution chronicle of Southern Ocean paleotemperatures.
+        </p>
+</div>
+</div>
+</section>
+<!-- Key Facts Strip -->
+<section class="w-full bg-surface-container-low">
+<div class="max-w-7xl mx-auto px-6 py-6">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
+<!-- Fact 1 -->
+<div class="bg-surface-container-lowest p-5 rounded-lg shadow-sm flex flex-col justify-between gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary font-semibold">Pore Closure</span>
+<span class="material-symbols-outlined text-primary text-[20px]">compress</span>
+</div>
+<div>
+<div class="font-headline-sm text-headline-sm text-on-surface font-semibold mb-1">60 – 80 m</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Firn sintering seals pore channels hermetically into non-diffusive air capsules.</p>
+</div>
+</div>
+<!-- Fact 2 -->
+<div class="bg-surface-container-lowest p-5 rounded-lg shadow-sm flex flex-col justify-between gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary font-semibold">δ18O Thermometer</span>
+<span class="material-symbols-outlined text-primary text-[20px]">thermostat</span>
+</div>
+<div>
+<div class="font-headline-sm text-headline-sm text-on-surface font-semibold mb-1">±0.12‰ / °C</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Rayleigh fractionation depletes heavier oxygen-18 in polar vapor as air masses chill.</p>
+</div>
+</div>
+<!-- Fact 3 -->
+<div class="bg-surface-container-lowest p-5 rounded-lg shadow-sm flex flex-col justify-between gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary font-semibold">Temporal Reach</span>
+<span class="material-symbols-outlined text-primary text-[20px]">history_toggle_off</span>
+</div>
+<div>
+<div class="font-headline-sm text-headline-sm text-on-surface font-semibold mb-1">8,400 Years</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Captured along 284m core section IND-BH-2023-C04 at Princess Elizabeth Land.</p>
+</div>
+</div>
+<!-- Fact 4 -->
+<div class="bg-surface-container-lowest p-5 rounded-lg shadow-sm flex flex-col justify-between gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary font-semibold">Atmospheric Offset</span>
+<span class="material-symbols-outlined text-primary text-[20px]">co2</span>
+</div>
+<div>
+<div class="font-headline-sm text-headline-sm text-on-surface font-semibold mb-1">280 → 424 ppm</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Conclusive proof of unprecedented industrial atmospheric greenhouse forcing.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Main Instructional Workspace -->
+<main class="w-full max-w-7xl mx-auto px-6 py-12 lg:py-16">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-10">
+<!-- Left Column: Sticky Scientific Index -->
+<aside class="lg:col-span-3">
+<div class="sticky top-28 bg-surface-container-low p-5 rounded-lg shadow-sm flex flex-col gap-space-md">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-secondary font-bold">Contents</span>
+<span class="px-2 py-0.5 rounded bg-surface-container-high text-primary font-data-tabular text-data-tabular">IND-BH-02</span>
+</div>
+<nav class="flex flex-col gap-1 font-body-sm text-body-sm">
+<a class="flex items-start gap-2.5 p-2 rounded bg-surface-container-lowest text-primary font-medium shadow-xs" href="#sintering-process">
+<span class="font-data-tabular text-data-tabular text-secondary mt-0.5">01</span>
+<span>The Sintering Process &amp; Pore Close-Off</span>
+</a>
+<a class="flex items-start gap-2.5 p-2 rounded text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors" href="#stratigraphy-diagram">
+<span class="font-data-tabular text-data-tabular text-outline mt-0.5">02</span>
+<span>Transition Horizon Stratigraphy</span>
+</a>
+<a class="flex items-start gap-2.5 p-2 rounded text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors" href="#fractionation-laser">
+<span class="font-data-tabular text-data-tabular text-outline mt-0.5">03</span>
+<span>Oxygen Isotope Rayleigh Fractionation</span>
+</a>
+<a class="flex items-start gap-2.5 p-2 rounded text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors" href="#interactive-simulator">
+<span class="font-data-tabular text-data-tabular text-outline mt-0.5">04</span>
+<span>Laser Spectroscopy Model</span>
+</a>
+<a class="flex items-start gap-2.5 p-2 rounded text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors" href="#field-dispatch">
+<span class="font-data-tabular text-data-tabular text-outline mt-0.5">05</span>
+<span>Bharati Field Extraction Dispatch</span>
+</a>
+<a class="flex items-start gap-2.5 p-2 rounded text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors" href="#knowledge-assessment">
+<span class="font-data-tabular text-data-tabular text-outline mt-0.5">06</span>
+<span>Module Assessment</span>
+</a>
+</nav>
+<!-- Core Metrology Card -->
+<div class="bg-surface-container p-3.5 rounded flex flex-col gap-2">
+<div class="flex items-center gap-1.5 text-primary">
+<span class="material-symbols-outlined text-[16px]">science</span>
+<span class="font-label-sm text-label-sm uppercase tracking-wide font-semibold">Active Specimen</span>
+</div>
+<div class="font-body-sm text-body-sm text-on-surface leading-tight">
+              Core ID: <strong>BH-23-C4</strong>
+</div>
+<div class="font-data-tabular text-data-tabular text-secondary">
+              Larsemann Blue Ice Trench<br/>
+              Coord: 69°24′28″S, 76°11′14″E<br/>
+              Depth: 284.18 meters
+            </div>
+</div>
+</div>
+</aside>
+<!-- Right Column: Interactive Scientific Lesson Content -->
+<div class="lg:col-span-9 flex flex-col gap-12">
+<!-- Section 1: The Sintering Process -->
+<article class="flex flex-col gap-5" id="sintering-process">
+<div class="flex items-center gap-2">
+<span class="font-label-sm text-label-sm uppercase px-2 py-0.5 rounded bg-primary-fixed text-on-primary-fixed-variant font-bold">Section 01</span>
+<span class="text-outline-variant font-data-tabular text-data-tabular">•</span>
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-wider">Densification Dynamics</span>
+</div>
+<h2 class="font-headline-md text-headline-md text-on-surface font-semibold tracking-tight">
+            The Sintering Process: From Surface Sastrugi to Impermeable Glacial Matrix
+          </h2>
+<div class="prose max-w-none text-on-surface-variant space-y-4 font-body-md text-body-md leading-relaxed">
+<p>
+              When precipitation falls over the high Antarctic Polar Plateau, it accumulates not as solid mineral blocks, but as fragile, dendritic snowflakes packed with ambient air. Under the relentless force of katabatic winds, these flakes fracture into rounded granules known as <em>sastrugi</em> and loose drifted snow, characterized by an initial density of merely <strong class="text-on-surface font-data-tabular">0.30 to 0.35 g/cm³</strong>.
+            </p>
+<p>
+              As successive annual storms bury these deposits, overburden pressure initiates <strong>firn compaction</strong>. Between 10 and 50 meters below the ice surface, recrystallization and grain boundary migration narrow the open interconnecting vents into labyrinthine capillary pathways. Ambient air still freely circulates through this open firn column, diffusing downward with atmospheric pressure fluctuations.
+            </p>
+<p>
+              The decisive transition occurs at the <strong>Lock-in Depth</strong> (typically between 60m and 80m below the surface, corresponding to an ice density of exactly <strong class="text-on-surface font-data-tabular">0.830 g/cm³</strong>). Here, plastic deformation under lithostatic pressure pinches closed the last pore necks. Air is sealed into isolated bubbles under tension, permanently arresting all molecular exchange with the modern atmosphere.
+            </p>
+</div>
+</article>
+<!-- Technical Cross-Section Diagram: Firn Stratigraphy -->
+<div class="bg-surface-container-lowest p-6 rounded-lg shadow-sm flex flex-col gap-6" id="stratigraphy-diagram">
+<div class="flex flex-col md:flex-row md:items-center justify-between gap-2 pb-4">
+<div>
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary font-semibold">Technical Profile</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Firn-to-Ice Horizon Densification Model</h3>
+</div>
+<div class="flex items-center gap-2">
+<span class="inline-flex items-center gap-1 font-label-sm text-label-sm px-2 py-1 bg-surface-container-high rounded text-on-surface-variant font-medium">
+<span class="w-2 h-2 rounded-full bg-primary-container"></span>
+                Gas-Age / Ice-Age Delta: Δage ≈ 240 yrs
+              </span>
+</div>
+</div>
+<!-- Stratigraphy Graphic -->
+<div class="relative w-full bg-surface-container-low rounded-lg p-6 overflow-hidden">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-4 relative z-10">
+<!-- Stage 1 -->
+<div class="bg-surface-container-lowest/90 p-4 rounded flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between font-label-sm text-label-sm text-secondary font-semibold mb-1">
+<span>SURFACE SNOW</span>
+<span class="font-data-tabular text-data-tabular">0 – 15 m</span>
+</div>
+<div class="font-data-tabular text-data-tabular font-bold text-primary mb-2">ρ = 0.35 g/cm³</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Open interconnected macro-pores. Continuous atmospheric ventilation.</p>
+</div>
+<!-- Visual pores SVG -->
+<div class="mt-4 h-16 w-full flex items-center justify-around bg-surface-container-high/40 rounded p-1">
+<span class="w-4 h-4 rounded-full bg-primary-container/40 animate-ping"></span>
+<span class="w-5 h-5 rounded-full bg-primary-container/60"></span>
+<span class="w-3 h-3 rounded-full bg-primary-container/30"></span>
+</div>
+</div>
+<!-- Stage 2 -->
+<div class="bg-surface-container-lowest/90 p-4 rounded flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between font-label-sm text-label-sm text-secondary font-semibold mb-1">
+<span>DIFFUSIVE FIRN</span>
+<span class="font-data-tabular text-data-tabular">15 – 65 m</span>
+</div>
+<div class="font-data-tabular text-data-tabular font-bold text-primary mb-2">ρ = 0.55 – 0.80 g/cm³</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Capillary narrowing. Gravitational and thermal gas settling without bulk flow.</p>
+</div>
+<div class="mt-4 h-16 w-full flex items-center justify-around bg-surface-container-high/40 rounded p-1">
+<span class="w-3.5 h-3.5 rounded-full bg-primary/40"></span>
+<span class="w-2.5 h-2.5 rounded-full bg-primary/60"></span>
+<span class="w-3 h-3 rounded-full bg-primary/50"></span>
+</div>
+</div>
+<!-- Stage 3 -->
+<div class="bg-surface-container-lowest/90 p-4 rounded flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between font-label-sm text-label-sm text-secondary font-semibold mb-1">
+<span>LOCK-IN HORIZON</span>
+<span class="font-data-tabular text-data-tabular">65 – 78 m</span>
+</div>
+<div class="font-data-tabular text-data-tabular font-bold text-primary mb-2">ρ = 0.83 g/cm³</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Critical pore close-off. Molecular trapping of ancient air capsules complete.</p>
+</div>
+<div class="mt-4 h-16 w-full flex items-center justify-around bg-secondary-container/40 rounded p-1">
+<span class="w-2 h-2 rounded-full bg-secondary"></span>
+<span class="w-2 h-2 rounded-full bg-secondary"></span>
+<span class="w-2 h-2 rounded-full bg-secondary"></span>
+</div>
+</div>
+<!-- Stage 4 -->
+<div class="bg-surface-container-lowest/90 p-4 rounded flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between font-label-sm text-label-sm text-secondary font-semibold mb-1">
+<span>GLACIAL ICE</span>
+<span class="font-data-tabular text-data-tabular">78m – Bedrock</span>
+</div>
+<div class="font-data-tabular text-data-tabular font-bold text-primary mb-2">ρ = 0.917 g/cm³</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Clathrate hydrate formation. Bubbles compress directly into crystal lattice under gigapascals.</p>
+</div>
+<div class="mt-4 h-16 w-full flex items-center justify-around bg-surface-container-highest rounded p-1">
+<span class="w-1.5 h-1.5 rounded-full bg-on-surface-variant"></span>
+<span class="w-1.5 h-1.5 rounded-full bg-on-surface-variant"></span>
+<span class="w-1.5 h-1.5 rounded-full bg-on-surface-variant"></span>
+</div>
+</div>
+</div>
+</div>
+<div class="flex items-center gap-3 p-3 bg-surface-container-low rounded font-body-sm text-body-sm text-secondary">
+<span class="material-symbols-outlined text-primary text-[18px]">info</span>
+<span><strong>Crucial Concept:</strong> Gas-Age vs. Ice-Age difference. Because air diffuses down through the firn column before closure, the trapped bubble atmosphere is routinely 100 to 2,000 years younger than the surrounding solid ice matrix at the same geometric depth.</span>
+</div>
+</div>
+<!-- Section 2: Rayleigh Fractionation & δ18O -->
+<article class="flex flex-col gap-5" id="fractionation-laser">
+<div class="flex items-center gap-2">
+<span class="font-label-sm text-label-sm uppercase px-2 py-0.5 rounded bg-primary-fixed text-on-primary-fixed-variant font-bold">Section 02</span>
+<span class="text-outline-variant font-data-tabular text-data-tabular">•</span>
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-wider">Isotopic Geochemistry</span>
+</div>
+<h2 class="font-headline-md text-headline-md text-on-surface font-semibold tracking-tight">
+            The Isotopic Thermometer: How Distillation Records Ancient Temperatures
+          </h2>
+<div class="prose max-w-none text-on-surface-variant space-y-4 font-body-md text-body-md leading-relaxed">
+<p>
+              Water molecules consist of oxygen and hydrogen isotopes with varying atomic masses. Standard marine ocean water is dominated by <strong class="text-on-surface font-data-tabular">H&amp;sub2¹&amp;sup6O</strong> (99.76%), with a fractional presence of heavy <strong class="text-on-surface font-data-tabular">H&amp;sub2¹&amp;sup8O</strong> (0.20%) and deuterium <strong class="text-on-surface font-data-tabular">HD¹&amp;sup6O</strong>.
+            </p>
+<p>
+              When ocean water evaporates in warm equatorial regions, the lighter molecule (¹&amp;sup6O) evaporates more readily because of higher vapor pressure. As that air mass travels poleward toward Antarctica, it progressively cools. Rain and snowfall repeatedly extract the heavier ¹&amp;sup8O molecules first, because heavier water vapor condenses at higher temperatures.
+            </p>
+<p>
+              By the time the cloud vapor arrives at high polar elevations such as Dome C or Bharati’s continental hinterland, it has undergone dramatic <strong>Rayleigh distillation</strong>. The colder the atmospheric condensation temperature, the more depleted the remaining snow is in ¹&amp;sup8O relative to the Vienna Standard Mean Ocean Water (V-SMOW).
+            </p>
+</div>
+</article>
+<!-- Scientific Cutaway Visual Box -->
+<div class="bg-surface-container-lowest p-6 rounded-lg shadow-sm flex flex-col gap-6">
+<div class="flex flex-col md:flex-row md:items-start justify-between gap-4">
+<div>
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary font-semibold">Analytical Apparatus</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Continuous Flow Analysis (CFA) &amp; Cavity Ring-Down Laser Path</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">High-latitude ice core cylinder slice undergoing laser extraction and tephra dust optical logging.</p>
+</div>
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded bg-surface-container text-on-surface-variant font-data-tabular text-data-tabular font-medium">
+<span class="w-2 h-2 rounded-full bg-tertiary"></span>
+              Picarro G2131-i Isotopic Analyzer
+            </span>
+</div>
+<!-- Cutaway Visual Diagram (Custom Vector Construction) -->
+<div class="relative w-full bg-surface-container-high/50 rounded-lg p-6 overflow-hidden flex flex-col gap-4">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-6 items-center">
+<!-- Ice Core Slice Vector Visualization -->
+<div class="md:col-span-7 bg-surface-container-lowest rounded p-5 relative shadow-inner overflow-hidden">
+<div class="flex items-center justify-between pb-3">
+<span class="font-label-sm text-label-sm text-secondary font-semibold uppercase">Micro-Computed Tomography Scan</span>
+<span class="font-data-tabular text-data-tabular text-primary">Core Depth: 142.60 m</span>
+</div>
+<div class="relative h-44 w-full bg-gradient-to-r from-surface-container-low via-surface to-surface-container-low rounded flex items-center justify-center overflow-hidden">
+<!-- Ice Crystal Hexagon Network Simulation -->
+<svg class="absolute inset-0 w-full h-full opacity-30 text-outline-variant" xmlns="http://www.w3.org/2000/svg">
+<pattern height="48" id="hex-pattern" patterntransform="scale(1)" patternunits="userSpaceOnUse" width="28">
+<path d="M14 0 L28 8 L28 24 L14 32 L0 24 L0 8 Z" fill="none" stroke="currentColor" stroke-width="0.8"></path>
+<path d="M14 32 L28 40 L28 56 L14 64 L0 56 L0 40 Z" fill="none" stroke="currentColor" stroke-width="0.8"></path>
+</pattern>
+<rect fill="url(#hex-pattern)" height="100%" width="100%"></rect>
+</svg>
+<!-- Volcanic Ash Horizon (Kuwae Eruption Marker) -->
+<div class="absolute inset-x-0 top-1/2 -translate-y-1/2 h-4 bg-on-surface-variant/20 flex items-center px-4 justify-between backdrop-blur-xs">
+<span class="font-label-sm text-label-sm text-on-surface font-semibold tracking-wider">TEPHRA HORIZON: KUWAE (1453 CE)</span>
+<span class="font-data-tabular text-data-tabular text-on-surface-variant">Sulfate peak: 1.48 μeq/L</span>
+</div>
+<!-- Laser Ring-Down Path Representation -->
+<div class="absolute inset-y-0 left-1/3 w-0.5 bg-primary shadow-[0_0_12px_#006783]"></div>
+<div class="absolute inset-y-0 left-1/3 -ml-3 flex items-center">
+<span class="w-6 h-6 rounded-full bg-primary/20 animate-ping"></span>
+</div>
+<!-- Discrete Trapped Bubbles -->
+<div class="absolute top-6 left-12 w-4 h-4 rounded-full bg-secondary-container/80 shadow-xs flex items-center justify-center">
+<span class="w-1.5 h-1.5 rounded-full bg-primary"></span>
+</div>
+<div class="absolute bottom-6 right-16 w-5 h-5 rounded-full bg-secondary-container/90 shadow-xs flex items-center justify-center">
+<span class="w-2 h-2 rounded-full bg-primary"></span>
+</div>
+<div class="absolute top-8 right-24 w-3.5 h-3.5 rounded-full bg-secondary-container/70 shadow-xs"></div>
+</div>
+<div class="mt-3 flex items-center justify-between font-label-sm text-label-sm text-secondary">
+<span>Micro-scale Gas Inclusions: ~10% by volume</span>
+<span>Crystal Grain Diameter: 2.4 mm</span>
+</div>
+</div>
+<!-- Spectroscopic Readout Metrics -->
+<div class="md:col-span-5 flex flex-col gap-3">
+<div class="p-3.5 rounded bg-surface-container-lowest shadow-xs">
+<div class="font-label-sm text-label-sm text-secondary font-semibold uppercase">δ¹&amp;sup8O Signal (Isotope Thermometer)</div>
+<div class="font-headline-sm text-headline-sm text-on-surface font-semibold font-data-tabular mt-0.5">-38.42 ‰</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant mt-1">Calibrated Surface Temp: <strong class="text-primary">-24.6 °C</strong></div>
+</div>
+<div class="p-3.5 rounded bg-surface-container-lowest shadow-xs">
+<div class="font-label-sm text-label-sm text-secondary font-semibold uppercase">δD (Deuterium Excess)</div>
+<div class="font-headline-sm text-headline-sm text-on-surface font-semibold font-data-tabular mt-0.5">-302.1 ‰</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant mt-1">Vapor Source Region: Mid-Latitude Indian Ocean</div>
+</div>
+<div class="p-3.5 rounded bg-surface-container-lowest shadow-xs">
+<div class="font-label-sm text-label-sm text-secondary font-semibold uppercase">Extracted Methane (CH&amp;sub4)</div>
+<div class="font-headline-sm text-headline-sm text-on-surface font-semibold font-data-tabular mt-0.5">694.2 ppb</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant mt-1">Natural Holocene Baseline Stability</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Section 3: Interactive Isotope Temperature Slider -->
+<article class="flex flex-col gap-6 bg-surface-container-lowest p-6 rounded-lg shadow-sm" id="interactive-simulator">
+<div class="flex flex-col md:flex-row md:items-center justify-between gap-2">
+<div>
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary font-semibold">Laboratory Simulation</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Interactive δ¹&amp;sup8O Paleotemperature Simulator</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Adjust the Antarctic deposition site temperature to witness how isotopic fractionation shifts precipitation signatures.</p>
+</div>
+<button class="inline-flex items-center gap-1 text-primary hover:text-on-primary-container font-label-md text-label-md" id="reset-sim-btn">
+<span class="material-symbols-outlined text-[16px]">restart_alt</span>
+              Reset Model
+            </button>
+</div>
+<!-- Interactive Controls Container -->
+<div class="bg-surface-container-low p-6 rounded-lg flex flex-col gap-6">
+<div class="flex flex-col gap-3">
+<div class="flex items-center justify-between">
+<label class="font-label-lg text-label-lg text-on-surface font-semibold" for="temp-slider">
+                  Mean Annual Condensation Temperature (T)
+                </label>
+<div class="flex items-baseline gap-1">
+<span class="font-headline-sm text-headline-sm text-primary font-bold font-data-tabular" id="temp-display">-28.0</span>
+<span class="font-label-lg text-label-lg text-on-surface-variant">°C</span>
+</div>
+</div>
+<!-- Native Accessible Range Input -->
+<input class="w-full h-2.5 bg-surface-container-highest rounded-lg appearance-none cursor-pointer accent-primary" id="temp-slider" max="-10" min="-50" step="0.5" type="range" value="-28"/>
+<div class="flex justify-between font-data-tabular text-data-tabular text-secondary px-1">
+<span>-50°C (Deep Interior / Dome Fuji)</span>
+<span>-30°C (Maitri Hinterland)</span>
+<span>-10°C (Coastal Bharati / Larsemann)</span>
+</div>
+</div>
+<!-- Dynamic Computation Display Panel -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-4 pt-4">
+<!-- Result 1 -->
+<div class="bg-surface-container-lowest p-4 rounded shadow-xs flex flex-col justify-between">
+<span class="font-label-sm text-label-sm text-secondary font-semibold uppercase">Computed δ¹&amp;sup8O (VSMOW)</span>
+<div class="my-2">
+<span class="font-headline-sm text-headline-sm font-bold text-on-surface font-data-tabular" id="delta-display">-40.80</span>
+<span class="font-label-lg text-label-lg text-secondary ml-1">‰</span>
+</div>
+<div class="w-full bg-surface-container-high h-1.5 rounded-full overflow-hidden">
+<div class="h-full bg-primary transition-all duration-300" id="delta-bar" style="width: 55%;"></div>
+</div>
+</div>
+<!-- Result 2 -->
+<div class="bg-surface-container-lowest p-4 rounded shadow-xs flex flex-col justify-between">
+<span class="font-label-sm text-label-sm text-secondary font-semibold uppercase">Paleoclimatic Era Benchmark</span>
+<div class="my-2">
+<span class="font-label-lg text-label-lg font-bold text-primary" id="climate-era-display">Late Mid-Holocene</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant" id="climate-era-subtext">Consistent with mild thermal maxima in Queen Maud Land.</p>
+</div>
+<!-- Result 3 -->
+<div class="bg-surface-container-lowest p-4 rounded shadow-xs flex flex-col justify-between">
+<span class="font-label-sm text-label-sm text-secondary font-semibold uppercase">Estimated Air Gap Clathrate Age</span>
+<div class="my-2">
+<span class="font-headline-sm text-headline-sm font-bold text-on-surface font-data-tabular" id="clathrate-age-display">~3,420</span>
+<span class="font-label-lg text-label-lg text-secondary ml-1">yr BP</span>
+</div>
+<span class="font-label-sm text-label-sm text-tertiary font-semibold flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">check_circle</span> Calibration Validated
+                </span>
+</div>
+</div>
+<!-- Mathematical Equation Representation -->
+<div class="p-3 bg-surface-container-lowest rounded flex items-center justify-between font-data-tabular text-data-tabular text-on-surface-variant overflow-x-auto">
+<span>Dansgaard Empirical Relation: δ¹&amp;sup8O ≈ 0.695 × T(°C) - 21.34 ‰</span>
+<span class="text-secondary pl-4">R² = 0.984</span>
+</div>
+</div>
+</article>
+<!-- Field Dispatch Callout from Dr. Saxena at Bharati Station -->
+<div class="relative rounded-lg bg-surface-container-high p-6 md:p-8 overflow-hidden" id="field-dispatch">
+<div class="flex flex-col md:flex-row gap-6 items-start relative z-10">
+<div class="w-16 h-16 rounded-full bg-secondary text-on-secondary flex items-center justify-center shrink-0 shadow-md">
+<span class="material-symbols-outlined text-[32px]">snowshoeing</span>
+</div>
+<div class="flex flex-col gap-3">
+<div class="flex flex-wrap items-center gap-2">
+<span class="font-label-sm text-label-sm uppercase px-2.5 py-0.5 rounded bg-primary text-on-primary font-bold">Field Dispatch</span>
+<span class="font-label-md text-label-md text-on-surface font-semibold">Dr. Arvind Saxena</span>
+<span class="text-outline-variant">•</span>
+<span class="font-label-sm text-label-sm text-secondary">Chief Glaciologist, 43rd Indian Antarctic Expedition</span>
+</div>
+<blockquote class="font-headline-sm text-headline-sm text-on-surface italic leading-snug">
+                “At the 120-meter mark in the Larsemann ice trench, extracting brittle ice without micro-fracturing requires strict thermodynamic patience. If the core warms even three degrees upon surface transit, the internal gas pressure can explode the sample along its basal planes.”
+              </blockquote>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                Dispatched from Bharati Station Cryo-Container Unit 02. Temperature outside: -28.4°C. All cores are immediately transferred to vacuum-sealed polyethylene sleeves at -50°C for transit aboard the icebreaker <em>MV Vasiliy Golovnin</em> back to the National Ice Core Facility in Goa.
+              </p>
+</div>
+</div>
+</div>
+<!-- Module Completion & Comprehension Check -->
+<article class="bg-surface-container-lowest p-6 rounded-lg shadow-sm flex flex-col gap-6" id="knowledge-assessment">
+<div>
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary font-semibold">Knowledge Check</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Module 02 Assessment: Verify Your Comprehension</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Test your mastery of firn densification horizons, isotopic fractionation, and clathrate paleoclimate baselines.</p>
+</div>
+<div class="bg-surface-container-low p-5 rounded-lg flex flex-col gap-4">
+<div class="font-body-md text-body-md text-on-surface font-semibold">
+              Question 1: Why does a sample of trapped atmosphere extracted from 72m depth possess an older deposition age than the surrounding crystalline ice matrix?
+            </div>
+<!-- Quiz Option Group -->
+<div class="flex flex-col gap-2 font-body-sm text-body-sm" id="quiz-container">
+<label class="flex items-center gap-3 p-3 rounded bg-surface-container-lowest hover:bg-surface-container transition-colors cursor-pointer">
+<input class="accent-primary w-4 h-4" name="paleo-quiz" type="radio" value="false-1"/>
+<span>Modern atmospheric pressure pulls heavier neon isotopes into bottom ice fractures.</span>
+</label>
+<label class="flex items-center gap-3 p-3 rounded bg-surface-container-lowest hover:bg-surface-container transition-colors cursor-pointer">
+<input class="accent-primary w-4 h-4" name="paleo-quiz" type="radio" value="correct"/>
+<span class="font-medium text-on-surface">False statement: The trapped air is actually <em>younger</em> than the ice matrix, because gas diffuses freely until firn close-off occurs at ~80m depth.</span>
+</label>
+<label class="flex items-center gap-3 p-3 rounded bg-surface-container-lowest hover:bg-surface-container transition-colors cursor-pointer">
+<input class="accent-primary w-4 h-4" name="paleo-quiz" type="radio" value="false-2"/>
+<span>Sub-glacial geothermal friction vaporizes modern ice, producing synthetic gas voids.</span>
+</label>
+</div>
+<div class="hidden p-3 rounded font-label-md text-label-md" id="quiz-feedback"></div>
+</div>
+<!-- Bottom Action Flow Bar -->
+<div class="flex flex-col sm:flex-row items-center justify-between gap-4 pt-4">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-tertiary text-[20px]">verified</span>
+<span class="font-label-md text-label-md text-on-surface-variant">Lesson Progress: <strong class="text-on-surface font-semibold">100% Completed</strong></span>
+</div>
+<div class="flex flex-wrap items-center gap-3 w-full sm:w-auto">
+<!-- Primary Amber Operational Action -->
+<button class="flex-1 sm:flex-initial inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-lg bg-[#F5A524] hover:bg-[#e0941b] text-[#0B1F33] font-label-lg text-label-lg font-semibold transition-all shadow-sm" id="submit-quiz-btn">
+<span class="material-symbols-outlined text-[18px]">quiz</span>
+                Take Module Quiz &amp; Test Knowledge
+              </button>
+<!-- Secondary Research Navigation -->
+<a class="flex-1 sm:flex-initial inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-lg bg-inverse-surface hover:bg-on-surface-variant text-inverse-on-surface font-label-lg text-label-lg font-semibold transition-all shadow-sm" href="#">
+<span>Next Module: Black Carbon &amp; Industrial Aerosols</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</article>
+</div>
+</div>
+</main>
+</div>
+<!-- Inline JavaScript for Module Interactions -->
+<script>
+  // Paleotemperature Rayleigh Slider Logic
+  const tempSlider = document.getElementById('temp-slider');
+  const tempDisplay = document.getElementById('temp-display');
+  const deltaDisplay = document.getElementById('delta-display');
+  const deltaBar = document.getElementById('delta-bar');
+  const eraDisplay = document.getElementById('climate-era-display');
+  const eraSubtext = document.getElementById('climate-era-subtext');
+  const ageDisplay = document.getElementById('clathrate-age-display');
+  const resetBtn = document.getElementById('reset-sim-btn');
+
+  function calculateDelta(temp) {
+    // Dansgaard empirical formulation: d18O = 0.695 * T - 21.34
+    return (0.695 * temp - 21.34).toFixed(2);
+  }
+
+  function updateSimulation() {
+    if (!tempSlider) return;
+    const tempVal = parseFloat(tempSlider.value);
+    tempDisplay.textContent = tempVal.toFixed(1);
+
+    const deltaVal = calculateDelta(tempVal);
+    deltaDisplay.textContent = deltaVal;
+
+    // Normalizing bar between -50C and -10C
+    const percent = ((tempVal - (-50)) / 40) * 100;
+    deltaBar.style.width = Math.max(10, Math.min(100, percent)) + '%';
+
+    // Update climatic interpretations
+    if (tempVal < -38) {
+      eraDisplay.textContent = "Last Glacial Maximum (LGM)";
+      eraSubtext.textContent = "Deep glacial era regime; extreme isotope depletion with enhanced dust.";
+      ageDisplay.textContent = "~18,500";
+    } else if (tempVal >= -38 && tempVal < -25) {
+      eraDisplay.textContent = "Late Mid-Holocene";
+      eraSubtext.textContent = "Consistent with mild thermal maxima recorded in Queen Maud Land ice.";
+      ageDisplay.textContent = "~3,420";
+    } else {
+      eraDisplay.textContent = "Modern Warm Interglacial Horizon";
+      eraSubtext.textContent = "Elevated d18O reflecting modern coastal atmospheric transport pathways.";
+      ageDisplay.textContent = "~140";
+    }
+  }
+
+  if (tempSlider) {
+    tempSlider.addEventListener('input', updateSimulation);
+  }
+
+  if (resetBtn) {
+    resetBtn.addEventListener('click', () => {
+      tempSlider.value = -28;
+      updateSimulation();
+    });
+  }
+
+  // Audio Narration Toggle
+  const audioBtn = document.getElementById('audio-toggle-btn');
+  const audioIcon = document.getElementById('audio-icon');
+  const audioText = document.getElementById('audio-text');
+  let isPlaying = false;
+
+  if (audioBtn) {
+    audioBtn.addEventListener('click', () => {
+      isPlaying = !isPlaying;
+      if (isPlaying) {
+        audioIcon.textContent = 'pause';
+        audioText.textContent = 'Playing Field Audio Dispatch (02:14 / 07:24)';
+        audioBtn.classList.add('bg-primary', 'text-on-primary');
+      } else {
+        audioIcon.textContent = 'volume_up';
+        audioText.textContent = 'Audio Narration (Dr. Arvind Saxena, Bharati)';
+        audioBtn.classList.remove('bg-primary', 'text-on-primary');
+      }
+    });
+  }
+
+  // Quick Comprehension Quiz Evaluation
+  const submitQuizBtn = document.getElementById('submit-quiz-btn');
+  const quizFeedback = document.getElementById('quiz-feedback');
+
+  if (submitQuizBtn && quizFeedback) {
+    submitQuizBtn.addEventListener('click', () => {
+      const selected = document.querySelector('input[name="paleo-quiz"]:checked');
+      if (!selected) {
+        quizFeedback.classList.remove('hidden', 'bg-tertiary-container', 'text-on-tertiary-container');
+        quizFeedback.classList.add('bg-error-container', 'text-on-error-container');
+        quizFeedback.textContent = "Please select an answer to evaluate your comprehension.";
+        return;
+      }
+
+      quizFeedback.classList.remove('hidden');
+      if (selected.value === 'correct') {
+        quizFeedback.classList.remove('bg-error-container', 'text-on-error-container');
+        quizFeedback.classList.add('bg-surface-container-high', 'text-tertiary');
+        quizFeedback.innerHTML = "<strong>Correct!</strong> The premise in the question was inverted. Due to firn gas diffusion prior to pore closure at ~70m, air bubbles are always younger than the surrounding ice cylinder (Delta-Age effect).";
+      } else {
+        quizFeedback.classList.remove('bg-surface-container-high', 'text-tertiary');
+        quizFeedback.classList.add('bg-error-container', 'text-on-error-container');
+        quizFeedback.innerHTML = "<strong>Incorrect.</strong> Remember that atmospheric gas circulates through permeable firn until densification reaches 0.83 g/cm&sup3;, sealing bubbles that are younger than the enclosing ice matrix.";
+      }
+    });
+  }
+</script></main><footer class="w-full bg-surface-container-low text-on-surface"><div class="max-w-7xl mx-auto px-6 py-space-xl"><div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-space-xl"><div class="lg:col-span-2 flex flex-col gap-space-md"><div class="flex items-center gap-space-sm"><span class="font-headline-md text-headline-md font-bold text-primary">Anther<span class="text-secondary">XH</span></span><span class="font-label-sm text-label-sm uppercase px-2 py-0.5 rounded bg-surface-container-high text-on-surface-variant font-semibold">National Portal</span></div><p class="font-body-md text-body-md text-on-surface-variant max-w-md">National Centre for Polar and Ocean Research (NCPOR), an autonomous research institution under the Ministry of Earth Sciences (MoES), Government of India. Custodian of Indian Antarctic, Arctic, Southern Ocean, and Himalayan cryosphere investigations.</p><div class="flex flex-wrap gap-space-sm pt-space-xs font-label-sm text-label-sm text-secondary"><span class="px-2 py-1 bg-surface-container rounded">MoES Earth System Science Organization</span><span class="px-2 py-1 bg-surface-container rounded">WDC Paleoclimatology Node</span></div></div><div class="flex flex-col gap-space-sm"><h3 class="font-label-lg text-label-lg uppercase tracking-wider text-on-surface font-semibold">Research Hubs</h3><ul class="flex flex-col gap-space-xs font-body-sm text-body-sm text-on-surface-variant"><li><a class="hover:text-primary transition-colors" data-path="stations" href="#">Antarctic Bases (Bharati &amp; Maitri)</a></li><li><a class="hover:text-primary transition-colors" data-path="stations" href="#">Arctic Station (Himadri, Ny-Ålesund)</a></li><li><a class="hover:text-primary transition-colors" data-path="stations" href="#">Himansh Himalayan Observatory</a></li><li><a class="hover:text-primary transition-colors" data-path="expeditions" href="#">Indian Antarctic Expeditions</a></li><li><a class="hover:text-primary transition-colors" data-path="cryo-data-hub" href="#">National Ice Core Facility</a></li></ul></div><div class="flex flex-col gap-space-sm"><h3 class="font-label-lg text-label-lg uppercase tracking-wider text-on-surface font-semibold">Data Protocols</h3><ul class="flex flex-col gap-space-xs font-body-sm text-body-sm text-on-surface-variant"><li><a class="hover:text-primary transition-colors" data-path="repository" href="#">Open Oceanographic Data Policy</a></li><li><a class="hover:text-primary transition-colors" data-path="cryo-data-hub" href="#">Cryo Strata Digital Archiving</a></li><li><a class="hover:text-primary transition-colors" data-path="learn" href="#">SCAR Data Management Registry</a></li><li><a class="hover:text-primary transition-colors" data-path="explore" href="#">Satellite Telemetry APIs</a></li><li><a class="hover:text-primary transition-colors" data-path="repository" href="#">Specimen Request Protocols</a></li></ul></div><div class="flex flex-col gap-space-sm"><h3 class="font-label-lg text-label-lg uppercase tracking-wider text-on-surface font-semibold">Polar Dispatch</h3><p class="font-body-sm text-body-sm text-on-surface-variant">Receive bi-weekly peer-reviewed telemetry digests, expedition dispatches, and open dataset notifications.</p><div class="flex flex-col gap-space-xs pt-space-xs"><div class="flex items-center rounded-lg bg-surface-container-lowest p-1 shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><input class="w-full px-3 py-2 font-body-sm text-body-sm text-on-surface bg-transparent focus:outline-none placeholder:text-outline" placeholder="scientist@institution.res.in" type="email"/><button class="px-4 py-2 rounded-lg bg-primary hover:bg-surface-tint text-on-primary font-label-md text-label-md transition-colors font-medium shrink-0" type="button">Subscribe</button></div><span class="font-label-sm text-label-sm text-outline">Adhering to Indian National Cyber Security Guidelines.</span></div></div></div><div class="mt-space-xl pt-space-md flex flex-col md:flex-row items-center justify-between gap-space-md font-body-sm text-body-sm text-on-surface-variant"><div class="flex items-center gap-space-sm text-center md:text-left"><span>© 2025 National Centre for Polar and Ocean Research, Ministry of Earth Sciences. All Rights Reserved.</span></div><div class="flex items-center gap-space-md font-label-md text-label-md"><a class="hover:text-primary transition-colors" href="#">Terms of Data Use</a><span class="text-outline-variant">·</span><a class="hover:text-primary transition-colors" href="#">Hyperlinking Policy</a><span class="text-outline-variant">·</span><a class="hover:text-primary transition-colors" href="#">RTI &amp; Compliance</a><span class="text-outline-variant">·</span><a class="hover:text-primary transition-colors" href="#">Security Protocols</a></div></div></div></footer></body></html>

@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        "colors": {
+          "primary-fixed-dim": "#72d2fa",
+          "error": "#ba1a1a",
+          "tertiary": "#006b5f",
+          "on-secondary-fixed-variant": "#36485e",
+          "inverse-primary": "#72d2fa",
+          "on-primary-fixed-variant": "#004d63",
+          "secondary-fixed-dim": "#b5c8e3",
+          "secondary-container": "#cee1fc",
+          "primary-container": "#4fb3d9",
+          "inverse-surface": "#2d3133",
+          "inverse-on-surface": "#eff1f3",
+          "on-secondary-fixed": "#081d30",
+          "outline": "#6e797e",
+          "background": "#f8f9fb",
+          "on-tertiary-fixed-variant": "#005047",
+          "secondary-fixed": "#d1e4ff",
+          "surface": "#f8f9fb",
+          "surface-container-low": "#f2f4f6",
+          "surface-variant": "#e0e3e5",
+          "on-background": "#191c1e",
+          "on-surface-variant": "#3e484d",
+          "on-surface": "#191c1e",
+          "on-error-container": "#93000a",
+          "secondary": "#4e6077",
+          "surface-container-lowest": "#ffffff",
+          "on-primary": "#ffffff",
+          "tertiary-container": "#00bca8",
+          "primary-fixed": "#bce9ff",
+          "surface-bright": "#f8f9fb",
+          "surface-container": "#eceef0",
+          "outline-variant": "#bec8ce",
+          "on-tertiary": "#ffffff",
+          "on-tertiary-fixed": "#00201c",
+          "on-primary-container": "#004256",
+          "tertiary-fixed-dim": "#3cddc7",
+          "on-error": "#ffffff",
+          "surface-tint": "#006783",
+          "on-primary-fixed": "#001f29",
+          "surface-container-high": "#e6e8ea",
+          "tertiary-fixed": "#62fae3",
+          "on-tertiary-container": "#00453d",
+          "surface-container-highest": "#e0e3e5",
+          "error-container": "#ffdad6",
+          "on-secondary": "#ffffff",
+          "on-secondary-container": "#52647b",
+          "primary": "#006783",
+          "surface-dim": "#d8dadc"
+        },
+        "borderRadius": {
+          "DEFAULT": "0.125rem",
+          "lg": "0.25rem",
+          "xl": "0.5rem",
+          "full": "0.75rem"
+        },
+        "spacing": {
+          "margin-tablet": "2rem",
+          "space-sm": "0.5rem",
+          "gutter": "1.5rem",
+          "space-xs": "0.25rem",
+          "margin": "3rem",
+          "space-lg": "1.5rem",
+          "margin-mobile": "1rem",
+          "space-md": "1rem",
+          "gutter-mobile": "1rem",
+          "space-xl": "2.5rem"
+        },
+        "fontFamily": {
+          "headline-lg-mobile": ["Newsreader"],
+          "headline-md": ["Newsreader"],
+          "headline-lg": ["Newsreader"],
+          "label-sm": ["Inter"],
+          "headline-sm": ["Newsreader"],
+          "data-tabular": ["Inter"],
+          "label-lg": ["Inter"],
+          "body-sm": ["Inter"],
+          "display-xl": ["Newsreader"],
+          "label-md": ["Inter"],
+          "body-lg": ["Inter"],
+          "display-xl-mobile": ["Newsreader"],
+          "body-md": ["Inter"]
+        },
+        "fontSize": {
+          "headline-lg-mobile": ["30px", {"lineHeight": "38px", "letterSpacing": "-0.01em", "fontWeight": "500"}],
+          "headline-md": ["28px", {"lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "500"}],
+          "headline-lg": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.015em", "fontWeight": "500"}],
+          "label-sm": ["10px", {"lineHeight": "14px", "letterSpacing": "0.08em", "fontWeight": "600"}],
+          "headline-sm": ["22px", {"lineHeight": "30px", "fontWeight": "600"}],
+          "data-tabular": ["13px", {"lineHeight": "18px", "letterSpacing": "-0.005em", "fontWeight": "500"}],
+          "label-lg": ["14px", {"lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600"}],
+          "body-sm": ["13px", {"lineHeight": "20px", "fontWeight": "400"}],
+          "display-xl": ["56px", {"lineHeight": "64px", "letterSpacing": "-0.02em", "fontWeight": "400"}],
+          "label-md": ["12px", {"lineHeight": "16px", "letterSpacing": "0.04em", "fontWeight": "500"}],
+          "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+          "display-xl-mobile": ["38px", {"lineHeight": "46px", "letterSpacing": "-0.01em", "fontWeight": "400"}],
+          "body-md": ["15px", {"lineHeight": "24px", "fontWeight": "400"}]
+        }
+      }
+    }
+  }</script><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&family=Newsreader:wght@100..900&display=swap" rel="stylesheet"/></head><body class="bg-background font-body-md text-body-md text-on-surface antialiased min-h-screen flex flex-col justify-between"><header class="fixed top-0 left-0 right-0 z-50 bg-surface/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="bg-on-secondary-fixed text-surface-container-lowest px-margin flex items-center justify-between h-7 overflow-x-auto whitespace-nowrap"><div class="flex items-center gap-space-lg text-label-sm font-label-sm tracking-wider uppercase"><div class="flex items-center gap-space-xs"><span class="w-1.5 h-1.5 rounded-full bg-tertiary-container animate-pulse"></span><span class="font-label-lg text-label-sm text-surface-container-low">Telemetry Live</span></div><span class="text-outline-variant">|</span><div class="flex items-center gap-space-sm"><span class="text-primary-fixed">BHARATI</span><span class="text-data-tabular font-data-tabular text-surface-variant">69°24'S 76°11'E</span><span class="text-tertiary-fixed-dim font-data-tabular text-data-tabular">-14.2°C</span></div><span class="text-outline-variant">•</span><div class="flex items-center gap-space-sm"><span class="text-primary-fixed">MAITRI</span><span class="text-data-tabular font-data-tabular text-surface-variant">70°46'S 11°44'E</span><span class="text-tertiary-fixed-dim font-data-tabular text-data-tabular">-09.8°C</span></div><span class="text-outline-variant">•</span><div class="flex items-center gap-space-sm"><span class="text-primary-fixed">HIMADRI</span><span class="text-data-tabular font-data-tabular text-surface-variant">78°55'N 11°56'E</span><span class="text-tertiary-fixed-dim font-data-tabular text-data-tabular">-02.1°C</span></div></div><div class="flex items-center gap-space-sm text-label-sm font-label-sm text-surface-variant"><span class="bg-primary text-on-primary px-space-xs py-0.5 rounded-DEFAULT text-label-sm font-label-sm uppercase tracking-wider">NIC/MeitY Tier-IV</span><span class="text-surface-dim hidden md:inline">Antarctic Treaty Art. III Compliant</span></div></div><div class="h-16 px-margin flex items-center justify-between gap-space-md"><div class="flex items-center gap-space-md"><div class="flex items-center gap-space-sm"><div class="w-9 h-9 bg-primary flex items-center justify-center rounded-DEFAULT text-on-primary font-headline-sm text-headline-sm font-bold">AX</div><div class="flex flex-col"><div class="flex items-center gap-space-xs"><span class="font-headline-sm text-headline-sm text-on-surface font-semibold tracking-tight">AntherXH</span><span class="text-label-sm font-label-sm uppercase bg-surface-container-high text-on-surface-variant px-space-xs py-0.5 rounded-DEFAULT">Auth Portal</span></div><span class="text-label-sm font-label-sm text-secondary uppercase tracking-wider">NCPOR • Ministry of Earth Sciences • Govt of India</span></div></div></div><nav class="hidden md:flex items-center gap-space-lg text-label-lg font-label-lg" data-active-classes="text-primary font-semibold"><a aria-current="page" class="transition-colors text-primary font-semibold" data-path="researcher-authentication" href="#">Researcher Access</a><a class="text-on-surface-variant hover:text-on-surface transition-colors" data-path="expedition-registry" href="#">Expeditions</a><a class="text-on-surface-variant hover:text-on-surface transition-colors" data-path="polar-data-repository" href="#">Polar Repository</a><a class="text-on-surface-variant hover:text-on-surface transition-colors" data-path="compliance-and-treaty" href="#">Compliance</a><a class="text-on-surface-variant hover:text-on-surface transition-colors" data-path="station-documentation" href="#">Documentation</a></nav><div class="flex items-center gap-space-md"><a class="hidden sm:flex items-center gap-space-xs text-label-md font-label-md text-on-surface-variant hover:text-primary transition-colors" data-path="station-documentation" href="#"><span class="material-symbols-outlined text-label-lg font-label-lg">help</span><span>Help Desk</span></a><div class="h-4 w-px bg-outline-variant hidden sm:block"></div><img alt="Profile" class="w-8 h-8 rounded-full object-cover ring-1 ring-outline-variant" src="https://lh3.googleusercontent.com/aida/AEtjO1Wh52Wh6y_hcxJWdVAeEsmHIi0Opu9OC-SmD5DfJpqHxCQM7r50gnPTYVBBTZeqnGoZvsolzWb7t2C6w-yUqYG2ixOSGTqR54H37twmXCT1EbHqlZWdWPaaYiu27n9aDSbSriFfwUdZ0ris5Jk0jlwB-MSIG4xTEeSu9mbMMwzDjZcLb9uYeYmaOh_M4QWtjs1IOptETR3auinzEMoajCGeYuO-OQI6TgRJ7HAt7cxTFQo1reJWoFE02Wg"/></div></div></header><main class="w-full pt-23 bg-background flex-1 flex flex-col"><div class="flex flex-col w-full">
+<div class="w-full max-w-[1520px] mx-auto px-margin-mobile md:px-margin-tablet lg:px-margin py-space-md lg:py-space-xl flex-1 flex flex-col justify-center">
+<div class="w-full grid grid-cols-1 lg:grid-cols-12 gap-space-lg lg:gap-space-xl items-stretch">
+<!-- LEFT HERO / CONTEXT PANEL (55% on desktop: 7 cols) -->
+<div class="lg:col-span-7 flex flex-col justify-between relative rounded-xl overflow-hidden shadow-xl bg-on-secondary-fixed min-h-[580px] lg:min-h-[780px]">
+<!-- Polar Field Lab Background Image (from prompt dataset) -->
+<div aria-label="Glaciologists analyzing a luminous ice core in sub-zero polar station" class="absolute inset-0 bg-cover bg-center transition-transform duration-700 hover:scale-105" role="img" style="background-image: url('https://lh3.googleusercontent.com/aida/AEtjO1Wh52Wh6y_hcxJWdVAeEsmHIi0Opu9OC-SmD5DfJpqHxCQM7r50gnPTYVBBTZeqnGoZvsolzWb7t2C6w-yUqYG2ixOSGTqR54H37twmXCT1EbHqlZWdWPaaYiu27n9aDSbSriFfwUdZ0ris5Jk0jlwB-MSIG4xTEeSu9mbMMwzDjZcLb9uYeYmaOh_M4QWtjs1IOptETR3auinzEMoajCGeYuO-OQI6TgRJ7HAt7cxTFQo1reJWoFE02Wg');">
+<!-- Multi-stage glacial atmospheric scrim -->
+<div class="absolute inset-0 bg-gradient-to-t from-on-secondary-fixed via-on-secondary-fixed/75 to-on-secondary-fixed/40"></div>
+<div class="absolute inset-0 bg-gradient-to-r from-on-secondary-fixed/90 via-transparent to-transparent"></div>
+</div>
+<!-- Top Telemetry & Institutional Strip -->
+<div class="relative z-10 p-space-md lg:p-space-lg flex flex-col gap-space-sm">
+<div class="flex flex-wrap items-center justify-between gap-space-sm">
+<div class="flex items-center gap-space-xs bg-surface-container-lowest/15 backdrop-blur-md px-space-sm py-1 rounded-DEFAULT text-surface-container-lowest">
+<span class="w-2 h-2 rounded-full bg-tertiary-container animate-ping"></span>
+<span class="w-1.5 h-1.5 rounded-full bg-tertiary-container -ml-2.5"></span>
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-surface-container-lowest">Cryo-Vault Node #09</span>
+</div>
+<div class="flex items-center gap-space-xs text-label-sm font-label-sm text-primary-fixed bg-on-secondary-fixed/80 backdrop-blur-sm px-space-sm py-1 rounded-DEFAULT">
+<span class="material-symbols-outlined text-label-md">satellite_alt</span>
+<span>INMARSAT LINK: 184.2 kbps [STABLE]</span>
+</div>
+</div>
+<!-- Micro-Telemetry HUD Bar -->
+<div class="mt-space-xs bg-surface-container-lowest/10 backdrop-blur-md rounded-lg p-space-sm flex flex-wrap items-center justify-between gap-space-md text-surface-container-lowest">
+<div class="flex flex-col">
+<span class="text-label-sm font-label-sm uppercase tracking-wider text-surface-dim">Station Specimen Room</span>
+<span class="font-headline-sm text-headline-sm text-surface-container-lowest font-medium">Bharati Lab 02</span>
+</div>
+<div class="flex flex-col">
+<span class="text-label-sm font-label-sm uppercase tracking-wider text-surface-dim">Ambient Temperature</span>
+<span class="font-data-tabular text-data-tabular text-tertiary-fixed-dim font-bold">-28.4°C</span>
+</div>
+<div class="flex flex-col">
+<span class="text-label-sm font-label-sm uppercase tracking-wider text-surface-dim">Ice Cores Cataloged</span>
+<span class="font-data-tabular text-data-tabular text-primary-fixed font-bold">14,219 Cores</span>
+</div>
+<div class="hidden sm:flex flex-col">
+<span class="text-label-sm font-label-sm uppercase tracking-wider text-surface-dim">Borehole Stratum</span>
+<span class="font-data-tabular text-data-tabular text-surface-container-lowest">3,260.4 m (EDC-IV)</span>
+</div>
+</div>
+</div>
+<!-- Center Quote / Planetary Atmospheric Archive Badge -->
+<div class="relative z-10 px-space-md lg:px-space-xl py-space-md my-auto">
+<div class="max-w-xl">
+<div class="inline-flex items-center gap-space-xs px-space-xs py-0.5 rounded-DEFAULT bg-primary-container text-on-primary-container font-label-sm text-label-sm uppercase tracking-wider mb-space-sm">
+<span class="material-symbols-outlined text-label-sm">verified</span>
+<span>National Cryo-Repository Registry</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-surface-container-lowest leading-tight font-headline-lg drop-shadow-sm">
+              Preserving 800,000 Years of Atmospheric Memory.
+            </h2>
+<p class="font-body-md text-body-md text-surface-variant mt-space-sm max-w-lg leading-relaxed">
+              Authorized access point for high-resolution polar spectroscopy, continuous flow melting analysis, and treaty-governed physical sample aliquot registries across Bharati, Maitri, and Himadri stations.
+            </p>
+</div>
+</div>
+<!-- Bottom Security Compliance Badge and Live Status Indicator -->
+<div class="relative z-10 p-space-md lg:p-space-lg bg-gradient-to-t from-on-secondary-fixed/95 via-on-secondary-fixed/80 to-transparent">
+<div class="rounded-lg bg-surface-container-lowest/10 backdrop-blur-md p-space-sm flex items-start gap-space-sm text-surface-container-low">
+<span class="material-symbols-outlined text-primary-fixed mt-0.5 shrink-0">shield</span>
+<div class="flex flex-col gap-0.5">
+<span class="font-label-sm text-label-sm font-semibold tracking-wider uppercase text-primary-fixed">MoES Open Science & SCAR Compliance Protocol</span>
+<span class="font-body-sm text-body-sm text-surface-dim leading-snug">
+                Data exchange governed under Antarctic Treaty Article III §1(c). Real-time telemetry cryptographic auditing active. Specimen requests exceeding Tier 3 require institutional DSC key pair.
+              </span>
+</div>
+</div>
+</div>
+</div>
+<!-- RIGHT AUTHENTICATION PANEL (45% on desktop: 5 cols) -->
+<div class="lg:col-span-5 flex flex-col justify-between bg-surface-container-lowest rounded-xl shadow-lg p-space-md sm:p-space-lg lg:p-space-xl">
+<div>
+<!-- Header Breadcrumb & Status -->
+<div class="flex items-center justify-between gap-space-sm pb-space-sm">
+<div class="flex items-center gap-space-xs text-label-sm font-label-sm uppercase tracking-wider text-secondary">
+<span>AntherXH Gateway</span>
+<span class="text-outline-variant">/</span>
+<span class="text-primary font-semibold">Institutional v4.2</span>
+</div>
+<span class="inline-flex items-center gap-1 text-label-sm font-label-sm text-tertiary font-medium bg-tertiary/10 px-space-xs py-0.5 rounded-DEFAULT">
+<span class="w-1.5 h-1.5 rounded-full bg-tertiary"></span>
+              FIPS 140-3
+            </span>
+</div>
+<!-- Page Title -->
+<div class="mt-space-xs">
+<h1 class="font-headline-md text-headline-md text-on-surface font-headline-md">
+              Sign in to Researcher Portal
+            </h1>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">
+              Access continuous flow isotope spectroscopy, Antarctic log archives, and specimen aliquots.
+            </p>
+</div>
+<!-- Role Switcher Segmented Control -->
+<div class="mt-space-md">
+<label class="block text-label-sm font-label-sm uppercase text-secondary font-semibold mb-space-xs tracking-wider">
+              Select Institutional Role
+            </label>
+<div class="grid grid-cols-2 sm:grid-cols-4 gap-1 p-1 bg-surface-container rounded-lg" id="role-selector" role="tablist">
+<button aria-selected="true" class="role-btn px-2 py-1.5 rounded-DEFAULT font-label-sm text-label-sm font-medium transition-all text-center bg-surface-container-lowest text-primary shadow-sm" data-role="pi" role="tab" type="button">
+                PI / Co-PI
+              </button>
+<button aria-selected="false" class="role-btn px-2 py-1.5 rounded-DEFAULT font-label-sm text-label-sm font-medium transition-all text-center text-on-surface-variant hover:text-on-surface" data-role="field" role="tab" type="button">
+                Station Crew
+              </button>
+<button aria-selected="false" class="role-btn px-2 py-1.5 rounded-DEFAULT font-label-sm text-label-sm font-medium transition-all text-center text-on-surface-variant hover:text-on-surface" data-role="scholar" role="tab" type="button">
+                Scholar
+              </button>
+<button aria-selected="false" class="role-btn px-2 py-1.5 rounded-DEFAULT font-label-sm text-label-sm font-medium transition-all text-center text-on-surface-variant hover:text-on-surface" data-role="public" role="tab" type="button">
+                Open Media
+              </button>
+</div>
+<!-- Role Context Note (Dynamically changes) -->
+<div class="mt-space-xs flex items-center gap-space-xs text-label-sm font-label-sm text-primary" id="role-context-note">
+<span class="material-symbols-outlined text-label-sm">info</span>
+<span>Full authorization: Access Tier 1-4 raw data, continuous spectrometry, and cryo-aliquots.</span>
+</div>
+</div>
+<!-- Simulation Recovery Alert Banner (Prompt Requirement) -->
+<div class="mt-space-md bg-secondary-container/40 p-space-sm rounded-lg flex items-start gap-space-sm">
+<span class="material-symbols-outlined text-primary text-headline-sm shrink-0">info</span>
+<div class="flex-1 text-on-secondary-container">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm font-bold uppercase tracking-wider text-on-secondary-container">Session Resumed from Station Relay</span>
+<span class="text-label-sm font-label-sm font-data-tabular opacity-75">165.225.104.*</span>
+</div>
+<p class="font-body-sm text-body-sm mt-0.5 text-on-secondary-variant leading-snug">
+                Previous polar session expired after 30 min idle via Inmarsat node. Confirm authenticator token below to reconnect secure channel.
+              </p>
+</div>
+</div>
+<!-- Sign-In Form -->
+<form class="mt-space-md space-y-space-md" onsubmit="event.preventDefault();">
+<!-- NCPOR / Institutional Email Field -->
+<div>
+<div class="flex items-center justify-between mb-1">
+<label class="text-label-md font-label-md text-on-surface font-medium" for="researcher-id">
+                  Institutional Email or NCPOR ID
+                </label>
+<span class="text-label-sm font-label-sm text-secondary">Govt / Univ SSO</span>
+</div>
+<div class="relative">
+<input class="w-full bg-surface-container-low text-on-surface font-body-md text-body-md rounded-lg px-3 py-2.5 pl-10 pr-10 focus:outline-none focus:bg-surface-container-lowest focus:ring-2 focus:ring-primary transition-all" id="researcher-id" placeholder="name@ncpor.res.in or university.ac.in" type="email" value="arvind.saxena@ncpor.res.in"/>
+<span class="material-symbols-outlined absolute left-3 top-3 text-secondary text-label-lg">alternate_email</span>
+<!-- Verified Domain Status Icon -->
+<span class="material-symbols-outlined absolute right-3 top-3 text-tertiary text-label-lg" title="Domain verified as NCPOR India">verified</span>
+</div>
+<div class="flex items-center gap-1 mt-1 text-label-sm font-label-sm text-tertiary">
+<span class="material-symbols-outlined text-label-sm">check_circle</span>
+<span>Verified Institutional Domain (@ncpor.res.in) • National Polar Researcher Directory ID #7741</span>
+</div>
+</div>
+<!-- Password Field with Security Tag & Toggle -->
+<div>
+<div class="flex items-center justify-between mb-1">
+<label class="text-label-md font-label-md text-on-surface font-medium" for="password-field">
+                  Security Passphrase / Token
+                </label>
+<a class="text-label-sm font-label-sm text-primary hover:underline" href="#">Forgot?</a>
+</div>
+<div class="relative">
+<input class="w-full bg-surface-container-low text-on-surface font-body-md text-body-md rounded-lg px-3 py-2.5 pl-10 pr-10 focus:outline-none focus:bg-surface-container-lowest focus:ring-2 focus:ring-primary transition-all" id="password-field" type="password" value="••••••••••••••••••••"/>
+<span class="material-symbols-outlined absolute left-3 top-3 text-secondary text-label-lg">key</span>
+<button aria-label="Toggle password visibility" class="material-symbols-outlined absolute right-3 top-3 text-secondary hover:text-on-surface text-label-lg" id="toggle-password" type="button">
+                  visibility
+                </button>
+</div>
+<!-- Simulated Policy Validation Pill -->
+<div class="flex items-center justify-between mt-1 text-label-sm font-label-sm text-secondary">
+<span class="flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-tertiary"></span>
+                  Last rotated 42 days ago
+                </span>
+<span class="bg-surface-container px-1.5 py-0.5 rounded-DEFAULT text-on-surface-variant font-label-sm text-label-sm">MeitY CIS Level-4 Compliant</span>
+</div>
+</div>
+<!-- Hardware MFA / OTP Digit Code Group -->
+<div class="p-space-sm bg-surface-container-low rounded-lg">
+<div class="flex items-center justify-between mb-space-xs">
+<label class="text-label-sm font-label-sm font-bold uppercase tracking-wider text-on-surface flex items-center gap-1">
+<span class="material-symbols-outlined text-label-md text-primary">phonelink_lock</span>
+<span>MFA Token / Time-based OTP</span>
+</label>
+<span class="text-label-sm font-label-sm font-data-tabular text-tertiary">Auto-Detecting Inmarsat SMS...</span>
+</div>
+<!-- 6-Digit Verification Inputs -->
+<div class="grid grid-cols-6 gap-2 my-1" id="otp-container">
+<input class="text-center font-data-tabular text-headline-sm font-semibold py-1.5 rounded-DEFAULT bg-surface-container-lowest text-on-surface focus:outline-none focus:ring-2 focus:ring-primary" maxlength="1" type="text" value="8"/>
+<input class="text-center font-data-tabular text-headline-sm font-semibold py-1.5 rounded-DEFAULT bg-surface-container-lowest text-on-surface focus:outline-none focus:ring-2 focus:ring-primary" maxlength="1" type="text" value="4"/>
+<input class="text-center font-data-tabular text-headline-sm font-semibold py-1.5 rounded-DEFAULT bg-surface-container-lowest text-on-surface focus:outline-none focus:ring-2 focus:ring-primary" maxlength="1" type="text" value="1"/>
+<input class="text-center font-data-tabular text-headline-sm font-semibold py-1.5 rounded-DEFAULT bg-surface-container-lowest text-on-surface focus:outline-none focus:ring-2 focus:ring-primary" maxlength="1" type="text" value="9"/>
+<input class="text-center font-data-tabular text-headline-sm font-semibold py-1.5 rounded-DEFAULT bg-surface-container-lowest text-on-surface focus:outline-none focus:ring-2 focus:ring-primary" maxlength="1" type="text" value="3"/>
+<input class="text-center font-data-tabular text-headline-sm font-semibold py-1.5 rounded-DEFAULT bg-surface-container-lowest text-on-surface focus:outline-none focus:ring-2 focus:ring-primary" maxlength="1" type="text" value="0"/>
+</div>
+<div class="flex items-center justify-between mt-space-xs text-label-sm font-label-sm">
+<button class="text-primary hover:underline flex items-center gap-0.5" type="button">
+<span class="material-symbols-outlined text-label-sm">usb</span>
+<span>Authenticate with YubiKey / FIDO2</span>
+</button>
+<button class="text-secondary hover:text-on-surface" type="button">
+                  Resend via SATCOM
+                </button>
+</div>
+</div>
+<!-- Primary Authentication Button -->
+<button class="w-full bg-primary hover:bg-on-primary-fixed-variant text-on-primary font-label-lg text-label-lg py-3 px-space-md rounded-lg shadow-md transition-all flex items-center justify-center gap-space-xs group" type="submit">
+<span class="material-symbols-outlined text-label-lg group-hover:scale-110 transition-transform">lock_open</span>
+<span>Authenticate & Enter Portal</span>
+</button>
+</form>
+<!-- Divider -->
+<div class="relative my-space-md text-center">
+<div class="absolute inset-0 flex items-center"><div class="w-full h-px bg-surface-container-high"></div></div>
+<span class="relative bg-surface-container-lowest px-space-sm font-label-sm text-label-sm uppercase tracking-wider text-secondary">
+              Alternative Research Credentials
+            </span>
+</div>
+<!-- Secondary National & Academic Sign-in Badges -->
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-space-sm">
+<!-- Parichay SSO -->
+<button class="flex items-center justify-center gap-space-xs py-2 px-space-sm bg-surface-container-low hover:bg-surface-container rounded-lg text-on-surface font-label-md text-label-md transition-colors" type="button">
+<span class="material-symbols-outlined text-primary text-label-lg">account_balance</span>
+<span>Parichay / Jan Parichay</span>
+</button>
+<!-- ORCID iD -->
+<button class="flex items-center justify-center gap-space-xs py-2 px-space-sm bg-surface-container-low hover:bg-surface-container rounded-lg text-on-surface font-label-md text-label-md transition-colors" type="button">
+<span class="w-4 h-4 rounded-full bg-[#a6ce39] text-surface-container-lowest font-bold text-[9px] flex items-center justify-center">iD</span>
+<span>ORCID iD Sign-in</span>
+</button>
+</div>
+</div>
+<!-- Panel Footer / Registration & Treaty Stamp -->
+<div class="pt-space-md mt-space-md">
+<div class="flex items-center justify-between text-body-sm text-body-sm pb-space-xs">
+<span class="text-secondary">New Antarctic Investigator?</span>
+<a class="text-primary font-semibold hover:underline flex items-center gap-0.5" href="#">
+<span>Apply for Credentials</span>
+<span class="material-symbols-outlined text-label-sm">arrow_forward</span>
+</a>
+</div>
+<div class="pt-space-xs text-center text-label-sm font-label-sm text-outline-variant flex items-center justify-center gap-space-xs">
+<span class="material-symbols-outlined text-label-sm">lock</span>
+<span>Antarctic Treaty Art. III(1)(c) Compliance Certified • 256-bit TLS Encrypted</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Micro Metadata Strip below cards -->
+<div class="mt-space-md flex flex-wrap items-center justify-between text-label-sm font-label-sm text-secondary gap-space-sm">
+<div class="flex items-center gap-space-sm">
+<span class="font-medium text-on-surface">National Centre for Polar and Ocean Research</span>
+<span>•</span>
+<span>Headland Sada, Vasco da Gama, Goa 403804</span>
+</div>
+<div class="flex items-center gap-space-md">
+<span>System Time: <span class="font-data-tabular text-on-surface" id="live-utc">2025-02-23 11:42:09 UTC</span></span>
+<span>Data Version: 2024.3-STATION-BUILD</span>
+</div>
+</div>
+</div>
+</div>
+<script>
+  // Simple role switcher interactive behavior
+  const roleButtons = document.querySelectorAll('.role-btn');
+  const roleNote = document.getElementById('role-context-note');
+  
+  const roleDescriptions = {
+    pi: "Full authorization: Access Tier 1-4 raw data, continuous spectrometry, and cryo-aliquots.",
+    field: "Field Crew Access: Inmarsat telemetry logs, Automated Weather Station calibration, logistics.",
+    scholar: "Academic Scholar: Pre-approved downsampled datasets, curriculum packages, and open monographs.",
+    public: "Public Access: Station bulletins, press dispatches, and public educational telemetry."
+  };
+
+  roleButtons.forEach(btn => {
+    btn.addEventListener('click', () => {
+      roleButtons.forEach(b => {
+        b.classList.remove('bg-surface-container-lowest', 'text-primary', 'shadow-sm');
+        b.classList.add('text-on-surface-variant');
+        b.setAttribute('aria-selected', 'false');
+      });
+      btn.classList.add('bg-surface-container-lowest', 'text-primary', 'shadow-sm');
+      btn.classList.remove('text-on-surface-variant');
+      btn.setAttribute('aria-selected', 'true');
+      
+      const role = btn.dataset.role;
+      if (roleDescriptions[role]) {
+        roleNote.innerHTML = `<span class="material-symbols-outlined text-label-sm">info</span><span>${roleDescriptions[role]}</span>`;
+      }
+    });
+  });
+
+  // Toggle password visibility
+  const togglePassBtn = document.getElementById('toggle-password');
+  const passInput = document.getElementById('password-field');
+  if (togglePassBtn && passInput) {
+    togglePassBtn.addEventListener('click', () => {
+      const type = passInput.getAttribute('type') === 'password' ? 'text' : 'password';
+      passInput.setAttribute('type', type);
+      togglePassBtn.textContent = type === 'password' ? 'visibility' : 'visibility_off';
+    });
+  }
+
+  // Update system time
+  function updateTime() {
+    const el = document.getElementById('live-utc');
+    if (el) {
+      const now = new Date();
+      el.textContent = now.toISOString().replace('T', ' ').substring(0, 19) + ' UTC';
+    }
+  }
+  setInterval(updateTime, 1000);
+</script></main><footer class="w-full bg-surface-container-low text-on-surface-variant mt-auto shadow-[0_-1px_6px_rgba(0,0,0,0.02)]"><div class="px-margin py-space-lg flex flex-col md:flex-row items-center justify-between gap-space-md"><div class="flex flex-col sm:flex-row items-center gap-space-md text-label-md font-label-md"><span class="font-label-md text-label-md text-on-surface">National Centre for Polar and Ocean Research (NCPOR)</span><span class="text-outline-variant hidden sm:inline">•</span><span class="text-secondary text-label-sm font-label-sm">© 2024 Ministry of Earth Sciences, Govt. of India. All rights reserved.</span></div><div class="flex flex-wrap items-center justify-center gap-space-lg text-label-md font-label-md"><a class="hover:text-primary transition-colors" data-path="compliance-and-treaty" href="#">Data Privacy & Treaty Protocol</a><a class="hover:text-primary transition-colors" data-path="station-documentation" href="#">NIC Infrastructure Access</a><a class="flex items-center gap-space-xs text-tertiary hover:text-on-tertiary-container transition-colors" data-path="station-documentation" href="#"><span class="w-2 h-2 rounded-full bg-tertiary"></span><span>Emergency Station Comms Link</span></a></div></div></footer></body></html>

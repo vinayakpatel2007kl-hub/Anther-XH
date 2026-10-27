@@ -1,0 +1,40 @@
+# Environment variables
+.env
+.env.production
+.env.local
+.env*.local
+
+# Dependencies
+/node_modules
+/.pnp
+.pnp.js
+
+# Uploads & User Generated Content
+public/uploads
+/public/uploads
+
+# Testing
+/coverage
+
+# Next.js build output
+/.next/
+/out/
+
+# Production build
+/build
+
+# Debug logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Local environment & IDE files
+.DS_Store
+*.pem
+.vscode
+.idea
+
+# TypeScript cache
+*.tsbuildinfo
+next-env.d.ts
+.bin/

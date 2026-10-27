@@ -1,0 +1,978 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><title>AntherXH - Polar Science Knowledge Portal | NCPOR</title><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "tertiary": "#006b5f", "on-tertiary": "#ffffff", "secondary-fixed": "#d1e4ff", "surface-container-low": "#f2f4f6", "secondary": "#4e6077", "outline": "#6e797e", "inverse-primary": "#72d2fa", "outline-variant": "#bec8ce", "on-primary": "#ffffff", "on-primary-fixed-variant": "#004d63", "surface-container-highest": "#e0e3e5", "secondary-fixed-dim": "#b5c8e3", "inverse-surface": "#2d3133", "on-primary-container": "#004256", "error": "#ba1a1a", "primary-container": "#4fb3d9", "surface-container-high": "#e6e8ea", "surface-dim": "#d8dadc", "on-surface": "#191c1e", "on-secondary-fixed": "#081d30", "error-container": "#ffdad6", "primary": "#006783", "on-surface-variant": "#3e484d", "inverse-on-surface": "#eff1f3", "tertiary-container": "#00bca8", "surface-tint": "#006783", "tertiary-fixed-dim": "#3cddc7", "on-secondary-fixed-variant": "#36485e", "tertiary-fixed": "#62fae3", "surface-bright": "#f8f9fb", "surface-container-lowest": "#ffffff", "background": "#f8f9fb", "on-error": "#ffffff", "on-secondary-container": "#52647b", "on-primary-fixed": "#001f29", "surface": "#f8f9fb", "primary-fixed": "#bce9ff", "on-tertiary-fixed": "#00201c", "on-tertiary-container": "#00453d", "primary-fixed-dim": "#72d2fa", "surface-container": "#eceef0", "on-background": "#191c1e", "on-tertiary-fixed-variant": "#005047", "secondary-container": "#cee1fc", "surface-variant": "#e0e3e5", "on-error-container": "#93000a", "on-secondary": "#ffffff" }, "borderRadius": { "DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem" }, "spacing": { "space-lg": "1.5rem", "gutter-mobile": "1rem", "space-xl": "2.5rem", "space-sm": "0.5rem", "margin-tablet": "2rem", "margin-mobile": "1rem", "space-md": "1rem", "gutter": "1.5rem", "space-xs": "0.25rem", "margin": "3rem" }, "fontFamily": { "headline-sm": [ "Newsreader" ], "headline-md": [ "Newsreader" ], "headline-lg": [ "Newsreader" ], "body-sm": [ "Inter" ], "label-lg": [ "Inter" ], "body-md": [ "Inter" ], "display-xl": [ "Newsreader" ], "label-md": [ "Inter" ], "label-sm": [ "Inter" ], "body-lg": [ "Inter" ], "display-xl-mobile": [ "Newsreader" ], "headline-lg-mobile": [ "Newsreader" ], "data-tabular": [ "Inter" ] }, "fontSize": { "headline-sm": [ "22px", { "lineHeight": "30px", "fontWeight": "600" } ], "headline-md": [ "28px", { "lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "500" } ], "headline-lg": [ "40px", { "lineHeight": "48px", "letterSpacing": "-0.015em", "fontWeight": "500" } ], "body-sm": [ "13px", { "lineHeight": "20px", "fontWeight": "400" } ], "label-lg": [ "14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600" } ], "body-md": [ "15px", { "lineHeight": "24px", "fontWeight": "400" } ], "display-xl": [ "56px", { "lineHeight": "64px", "letterSpacing": "-0.02em", "fontWeight": "400" } ], "label-md": [ "12px", { "lineHeight": "16px", "letterSpacing": "0.04em", "fontWeight": "500" } ], "label-sm": [ "10px", { "lineHeight": "14px", "letterSpacing": "0.08em", "fontWeight": "600" } ], "body-lg": [ "18px", { "lineHeight": "28px", "fontWeight": "400" } ], "display-xl-mobile": [ "38px", { "lineHeight": "46px", "letterSpacing": "-0.01em", "fontWeight": "400" } ], "headline-lg-mobile": [ "30px", { "lineHeight": "38px", "letterSpacing": "-0.01em", "fontWeight": "500" } ], "data-tabular": [ "13px", { "lineHeight": "18px", "letterSpacing": "-0.005em", "fontWeight": "500" } ] } } } };</script></head><body class="bg-surface font-body-md text-on-surface antialiased"><header class="fixed top-0 left-0 right-0 z-50 bg-surface/95 backdrop-blur-md shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="bg-inverse-surface text-inverse-on-surface text-[11px] py-1 px-margin"><div class="max-w-[1440px] mx-auto flex items-center justify-between font-data-tabular"><div class="flex items-center gap-space-md"><span class="flex items-center gap-1.5 font-label-sm uppercase tracking-widest text-tertiary-fixed-dim"><span class="w-1.5 h-1.5 rounded-full bg-tertiary-container animate-pulse"></span>Live Polar Telemetry</span><div class="hidden md:flex items-center gap-space-lg text-inverse-on-surface/90"><span class="flex items-center gap-1.5"><span class="text-tertiary-fixed-dim font-bold">BHARATI</span> 69°24'S • -26.4°C</span><span class="text-inverse-on-surface/40">|</span><span class="flex items-center gap-1.5"><span class="text-tertiary-fixed-dim font-bold">MAITRI</span> 70°46'S • -31.2°C</span><span class="text-inverse-on-surface/40">|</span><span class="flex items-center gap-1.5"><span class="text-tertiary-fixed-dim font-bold">HIMADRI</span> 78°55'N • -5.8°C</span></div></div><div class="flex items-center gap-space-sm font-label-sm text-inverse-on-surface/80"><span>GOVT OF INDIA</span><span class="text-inverse-on-surface/40">•</span><span>MINISTRY OF EARTH SCIENCES</span></div></div></div><div class="h-20 max-w-[1440px] mx-auto px-margin flex items-center justify-between gap-space-lg"><div class="flex items-center gap-space-md"><div class="w-10 h-10 rounded-xl bg-primary flex items-center justify-center text-on-primary shadow-sm"><span class="material-symbols-outlined text-2xl">explore</span></div><div class="flex flex-col"><div class="flex items-center gap-space-xs"><span class="font-headline-sm text-headline-sm text-on-surface tracking-tight font-serif">AntherXH</span><span class="text-label-sm font-label-sm px-1.5 py-0.5 rounded bg-surface-container-high text-primary uppercase">NCPOR</span></div><span class="text-label-sm font-label-sm text-on-surface-variant uppercase tracking-wider">Polar Science Knowledge Portal</span></div></div><nav class="hidden xl:flex items-center gap-space-xs" data-active-classes="bg-secondary-container text-on-secondary-fixed font-semibold rounded-lg"><a class="px-3 py-2 rounded-lg text-label-lg font-label-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors" data-path="explore" href="#">Explore</a><a class="px-3 py-2 rounded-lg text-label-lg font-label-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors" data-path="repository" href="#">Repository</a><a class="px-3 py-2 rounded-lg text-label-lg font-label-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors" data-path="expeditions" href="#">Expeditions</a><a class="px-3 py-2 rounded-lg text-label-lg font-label-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors" data-path="stations" href="#">Stations</a><a class="px-3 py-2 rounded-lg text-label-lg font-label-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors" data-path="cryo-data-hub" href="#">Cryo Data Hub</a><a class="px-3 py-2 rounded-lg text-label-lg font-label-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors" data-path="learn" href="#">Learn</a><a class="px-3 py-2 rounded-lg text-label-lg font-label-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors flex items-center gap-1.5" data-path="ask-antherxh" href="#">Ask AntherXH<span class="text-[10px] uppercase font-bold tracking-wider px-1.5 py-0.5 rounded bg-tertiary text-on-tertiary">AI</span></a></nav><div class="flex items-center gap-space-sm"><button aria-label="Global Search" class="p-2 rounded-xl text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors flex items-center"><span class="material-symbols-outlined text-[20px]">search</span></button><button aria-label="Institutional Notifications" class="p-2 rounded-xl text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors flex items-center"><span class="material-symbols-outlined text-[20px]">notifications</span></button><a class="hidden sm:flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-inverse-surface text-inverse-on-surface text-label-lg font-label-lg hover:bg-on-surface transition-colors shadow-sm" data-path="researcher-portal" href="#"><span>Researcher Portal / ID</span></a><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="w-full pt-28 bg-surface min-h-[calc(100vh-28rem)]"><div class="flex flex-col w-full">
+<!-- PAGE HEADER & SCIENTIFIC REGISTRY METADATA -->
+<section class="w-full bg-surface-container-lowest px-margin pt-space-lg pb-space-xl shadow-[0_1px_4px_rgba(0,0,0,0.03)]">
+<div class="max-w-[1440px] mx-auto flex flex-col gap-space-md">
+<!-- Breadcrumb -->
+<nav aria-label="Polar Archive Navigation" class="flex items-center gap-space-xs font-label-md text-label-md text-on-surface-variant">
+<a class="hover:text-primary transition-colors" href="#">Home</a>
+<span class="text-outline-variant">/</span>
+<a class="hover:text-primary transition-colors" href="#">Expeditions</a>
+<span class="text-outline-variant">/</span>
+<span class="text-on-surface font-semibold">Polar &amp; Cryospheric Field Campaigns</span>
+</nav>
+<!-- Main Headline + Editorial Lead -->
+<div class="flex flex-col xl:flex-row xl:items-end justify-between gap-space-lg">
+<div class="max-w-[85ch] flex flex-col gap-space-xs">
+<div class="flex items-center gap-space-sm mb-1">
+<span class="inline-flex items-center gap-1.5 px-2 py-0.5 rounded bg-inverse-surface text-tertiary-fixed font-label-sm text-label-sm uppercase tracking-widest font-semibold">
+<span class="w-1.5 h-1.5 rounded-full bg-tertiary-container animate-pulse"></span>
+              NCPOR Expeditionary Registry
+            </span>
+<span class="font-data-tabular text-[11px] text-secondary">REF: EXP-ARCHIVE-V4.9</span>
+</div>
+<h1 class="font-headline-lg text-headline-lg text-on-surface tracking-tight font-serif">
+            Scientific Expeditions Directory &amp; Spatial Operations
+          </h1>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+            Coordinated polar, oceanic, and glaciological missions conducted by the National Centre for Polar and Ocean Research across the East Antarctic craton, Ny-Ålesund Arctic atmospheric corridor, Chandra-Bhaga Himalayan catchments, and Southern Ocean circumpolar convergence.
+          </p>
+</div>
+<!-- Metric Registry Chips -->
+<div class="flex flex-wrap items-center gap-2">
+<div class="flex flex-col px-3 py-2 rounded-lg bg-surface-container-low">
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-wider">Antarctica</span>
+<span class="font-headline-sm text-headline-sm text-on-surface font-serif">43 <span class="font-label-md text-label-md font-sans text-secondary font-normal">ISEA</span></span>
+</div>
+<div class="flex flex-col px-3 py-2 rounded-lg bg-surface-container-low">
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-wider">Arctic</span>
+<span class="font-headline-sm text-headline-sm text-on-surface font-serif">17 <span class="font-label-md text-label-md font-sans text-secondary font-normal">Runs</span></span>
+</div>
+<div class="flex flex-col px-3 py-2 rounded-lg bg-surface-container-low">
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-wider">Southern Ocean</span>
+<span class="font-headline-sm text-headline-sm text-on-surface font-serif">11 <span class="font-label-md text-label-md font-sans text-secondary font-normal">Cruises</span></span>
+</div>
+<div class="flex flex-col px-3 py-2 rounded-lg bg-surface-container-low">
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-wider">Himalaya</span>
+<span class="font-headline-sm text-headline-sm text-on-surface font-serif">15 <span class="font-label-md text-label-md font-sans text-secondary font-normal">Seasons</span></span>
+</div>
+<div class="flex flex-col px-3.5 py-2 rounded-lg bg-inverse-surface text-inverse-on-surface shadow-sm">
+<span class="font-label-sm text-label-sm text-tertiary-fixed-dim uppercase tracking-wider flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-tertiary-container animate-pulse"></span>
+              Live Campaign
+            </span>
+<span class="font-label-lg text-label-lg text-inverse-on-surface font-semibold tracking-tight">43-ISEA • Day 118</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- CONTROL & FILTER BAR (INSTRUMENT STRIP) -->
+<section class="w-full bg-surface-container px-margin py-space-sm shadow-[0_1px_3px_rgba(0,0,0,0.02)]">
+<div class="max-w-[1440px] mx-auto flex flex-col lg:flex-row items-stretch lg:items-center justify-between gap-space-md">
+<!-- Geographic Realm Tabs -->
+<div class="flex flex-wrap items-center gap-1.5" id="realm-filter-group">
+<button class="px-3 py-1.5 rounded text-label-md font-label-md bg-inverse-surface text-inverse-on-surface transition-all flex items-center gap-1.5" data-filter="all">
+<span>All Sectors</span>
+<span class="px-1.5 py-0.2 rounded bg-surface-container-high/20 text-[11px] font-data-tabular">86</span>
+</button>
+<button class="px-3 py-1.5 rounded text-label-md font-label-md bg-surface-container-lowest text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-all flex items-center gap-1.5" data-filter="antarctica">
+<span class="w-2 h-2 rounded-full bg-primary-container"></span>
+<span>Antarctica</span>
+<span class="text-secondary font-data-tabular text-[11px]">43</span>
+</button>
+<button class="px-3 py-1.5 rounded text-label-md font-label-md bg-surface-container-lowest text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-all flex items-center gap-1.5" data-filter="arctic">
+<span class="w-2 h-2 rounded-full bg-tertiary-container"></span>
+<span>Arctic Svalbard</span>
+<span class="text-secondary font-data-tabular text-[11px]">17</span>
+</button>
+<button class="px-3 py-1.5 rounded text-label-md font-label-md bg-surface-container-lowest text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-all flex items-center gap-1.5" data-filter="himalaya">
+<span class="w-2 h-2 rounded-full bg-secondary"></span>
+<span>Himalaya (Himansh)</span>
+<span class="text-secondary font-data-tabular text-[11px]">15</span>
+</button>
+<button class="px-3 py-1.5 rounded text-label-md font-label-md bg-surface-container-lowest text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-all flex items-center gap-1.5" data-filter="southern-ocean">
+<span class="w-2 h-2 rounded-full bg-primary"></span>
+<span>Southern Ocean</span>
+<span class="text-secondary font-data-tabular text-[11px]">11</span>
+</button>
+</div>
+<!-- Filters & Map Controls -->
+<div class="flex flex-wrap items-center gap-space-sm font-label-md text-label-md">
+<!-- Decade Selector -->
+<div class="flex items-center gap-1 bg-surface-container-lowest px-2 py-1 rounded">
+<span class="text-secondary font-label-sm text-label-sm uppercase tracking-wider mr-1">Decade:</span>
+<button class="px-1.5 py-0.5 rounded text-on-surface-variant hover:text-on-surface">80s</button>
+<button class="px-1.5 py-0.5 rounded text-on-surface-variant hover:text-on-surface">90s</button>
+<button class="px-1.5 py-0.5 rounded text-on-surface-variant hover:text-on-surface">00s</button>
+<button class="px-1.5 py-0.5 rounded text-on-surface-variant hover:text-on-surface">10s</button>
+<button class="px-1.5 py-0.5 rounded bg-primary text-on-primary font-semibold">20s</button>
+</div>
+<!-- Operational Status -->
+<div class="relative inline-block">
+<select aria-label="Expedition Operational Status Filter" class="bg-surface-container-lowest text-on-surface px-3 py-1.5 rounded font-label-md text-label-md appearance-none pr-7 focus:outline-none focus:ring-1 focus:ring-primary cursor-pointer">
+<option value="all">Status: All Regimes</option>
+<option selected="" value="active">Active Wintering / Fieldwork</option>
+<option value="analysis">Post-Cruise Laboratory Assay</option>
+<option value="archival">Archived &amp; Peer Released</option>
+</select>
+<span class="material-symbols-outlined text-[16px] absolute right-2 top-2 pointer-events-none text-secondary">expand_more</span>
+</div>
+<!-- Projection Mode Selector -->
+<div class="flex items-center bg-surface-container-lowest p-0.5 rounded">
+<button class="px-2 py-1 rounded bg-secondary-container text-on-secondary-fixed text-label-sm font-label-sm font-medium flex items-center gap-1" title="Dual Orthographic Polar View">
+<span class="material-symbols-outlined text-[14px]">public</span>
+<span>Dual Polar</span>
+</button>
+<button class="px-2 py-1 rounded text-on-surface-variant hover:text-on-surface text-label-sm font-label-sm" title="Antarctic Stereographic">
+<span>Antarctica 90°S</span>
+</button>
+<button class="px-2 py-1 rounded text-on-surface-variant hover:text-on-surface text-label-sm font-label-sm" title="Arctic Stereographic">
+<span>Arctic 90°N</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+<!-- MAIN OPERATIONAL VIEWPORT: DUAL-POLAR CARTOGRAPHIC CONSOLE & TELEMETRY DOSSIER -->
+<section class="w-full px-margin py-space-md">
+<div class="max-w-[1440px] mx-auto grid grid-cols-1 lg:grid-cols-12 gap-space-md items-start">
+<!-- LEFT COLUMN: HIGH-PRECISION DUAL POLAR CHART (Col 1-8) -->
+<div class="lg:col-span-8 bg-[#071524] rounded-xl overflow-hidden shadow-xl flex flex-col relative text-[#d1e4ff] select-none">
+<!-- Cartographic Control Bar (Top Inset) -->
+<div class="flex items-center justify-between px-space-md py-space-sm bg-[#091d33]/90 backdrop-blur-md z-20">
+<div class="flex items-center gap-space-md">
+<div class="flex items-center gap-2 font-label-sm text-label-sm text-[#72d2fa] uppercase tracking-widest">
+<span class="material-symbols-outlined text-base">radar</span>
+<span>Polar Coordinate Graticule (WGS-84 Stereographic)</span>
+</div>
+<span class="hidden sm:inline font-data-tabular text-[11px] text-[#b5c8e3]/70">SCALE 1:25,000,000 • TRUE POLE PROJECTION</span>
+</div>
+<!-- Dynamic Layer Switches -->
+<div class="flex items-center gap-space-xs font-label-sm text-label-sm">
+<button class="px-2 py-1 rounded bg-[#102b49] text-[#72d2fa] hover:bg-[#163860] flex items-center gap-1" id="layer-ice-extent">
+<span class="material-symbols-outlined text-[13px]">ac_unit</span>
+<span class="hidden md:inline">Sea Ice Extent</span>
+</button>
+<button class="px-2 py-1 rounded bg-[#102b49] text-[#b5c8e3] hover:text-[#ffffff] flex items-center gap-1" id="layer-radar">
+<span class="material-symbols-outlined text-[13px]">timeline</span>
+<span class="hidden md:inline">Traverses</span>
+</button>
+<button class="px-2 py-1 rounded bg-[#102b49] text-[#b5c8e3] hover:text-[#ffffff] flex items-center gap-1" id="layer-moorings">
+<span class="material-symbols-outlined text-[13px]">anchor</span>
+<span class="hidden md:inline">Moorings</span>
+</button>
+</div>
+</div>
+<!-- Polar Orthographic Canvas (Arctic Left / Antarctic Right Layout) -->
+<div class="relative w-full h-[580px] bg-gradient-to-b from-[#06121f] via-[#081a2e] to-[#040c15] overflow-hidden flex items-center justify-center p-4">
+<!-- Background Coordinate Radials SVG Graticule -->
+<svg class="absolute inset-0 w-full h-full pointer-events-none opacity-40" fill="none" stroke="#25476a" stroke-dasharray="2 3" stroke-width="0.75" viewbox="0 0 1000 600">
+<!-- Arctic hemisphere graticule (Left) -->
+<circle cx="280" cy="300" r="230" stroke="#25476a" stroke-dasharray="none" stroke-width="1"></circle>
+<circle cx="280" cy="300" r="180"></circle>
+<circle cx="280" cy="300" r="120"></circle>
+<circle cx="280" cy="300" r="60"></circle>
+<line x1="280" x2="280" y1="60" y2="540"></line>
+<line x1="40" x2="520" y1="300" y2="300"></line>
+<line x1="110" x2="450" y1="130" y2="470"></line>
+<line x1="110" x2="450" y1="470" y2="130"></line>
+<!-- Antarctic hemisphere graticule (Right) -->
+<circle cx="730" cy="300" r="240" stroke="#25476a" stroke-dasharray="none" stroke-width="1"></circle>
+<circle cx="730" cy="300" r="190"></circle>
+<circle cx="730" cy="300" r="130"></circle>
+<circle cx="730" cy="300" r="70"></circle>
+<line x1="730" x2="730" y1="50" y2="550"></line>
+<line x1="480" x2="980" y1="300" y2="300"></line>
+<line x1="560" x2="900" y1="130" y2="470"></line>
+<line x1="560" x2="900" y1="470" y2="130"></line>
+</svg>
+<!-- SVG Cartographic Continents & Ice Sheets -->
+<svg class="w-full h-full absolute inset-0 z-10" fill="none" viewbox="0 0 1000 600">
+<!-- ARCTIC POLAR REALM (LEFT) -->
+<g class="transition-opacity duration-300" id="arctic-realm">
+<!-- Arctic Basin Bathymetry Shading -->
+<path d="M 280,300 m -170,0 a 170,170 0 1,0 340,0 a 170,170 0 1,0 -340,0" fill="#0d243b" opacity="0.35"></path>
+<path d="M 280,300 m -110,0 a 110,110 0 1,0 220,0 a 110,110 0 1,0 -220,0" fill="#0b3152" opacity="0.45"></path>
+<!-- Greenland / High Arctic Landmass Silhouette (Approximation for Scientific Portal) -->
+<path d="M 170,220 C 180,180 200,160 215,190 C 230,220 220,280 200,320 C 185,350 160,370 150,330 C 140,290 160,250 170,220 Z" fill="#1b4163" opacity="0.85" stroke="#4fb3d9" stroke-width="1.2"></path>
+<!-- Svalbard Archipelago Outline (Prominent Target) -->
+<path class="animate-pulse" d="M 275,170 C 285,165 292,172 290,182 C 286,192 270,188 275,170 Z" fill="#2dd4bf" stroke="#ffffff" stroke-width="1"></path>
+<text fill="#62fae3" font-family="Inter" font-size="10" font-weight="600" letter-spacing="0.08em" x="296" y="174">SVALBARD</text>
+<!-- Eurasia / Canadian Arctic Basins -->
+<path d="M 320,120 C 370,120 420,150 440,200 C 400,210 380,240 370,220 Z" fill="#122c45" stroke="#36587c" stroke-width="1"></path>
+<path d="M 120,170 C 130,130 170,110 180,130 Z" fill="#122c45" stroke="#36587c" stroke-width="1"></path>
+<!-- Kongsfjorden IndARC Mooring Cable Route -->
+<path d="M 285,182 Q 270,210 260,250" fill="none" stroke="#00bca8" stroke-dasharray="3 3" stroke-width="1.5"></path>
+<!-- Latitude labels Arctic -->
+<text fill="#4e6077" font-family="Inter" font-size="9" x="284" y="112">80°N</text>
+<text fill="#4e6077" font-family="Inter" font-size="9" x="284" y="170">70°N</text>
+<text fill="#4e6077" font-family="Inter" font-size="9" x="284" y="230">60°N</text>
+<text fill="#72d2fa" font-family="Inter" font-size="9" font-weight="600" text-anchor="middle" x="280" y="296">NP (90°N)</text>
+<text fill="#ffffff" font-family="Newsreader" font-size="13" font-weight="500" x="140" y="80">Arctic Realm</text>
+<text fill="#72d2fa" font-family="Inter" font-size="10" x="140" y="94">Himadri &amp; Kongsfjorden Mooring IndARC</text>
+</g>
+<!-- ANTARCTIC CONTINENT REALM (RIGHT) -->
+<g class="transition-opacity duration-300" id="antarctic-realm">
+<!-- Southern Ocean Boundary Rings -->
+<path d="M 730,300 m -220,0 a 220,220 0 1,0 440,0 a 220,220 0 1,0 -440,0" fill="#091f36" opacity="0.4"></path>
+<!-- High-Latitude Antarctic Ice Sheet Polygons & Ice Shelves (Based on Cartographic Projection) -->
+<!-- Main Continental Mass with Ronne & Ross Ice Shelves & Prydz Bay Indentations -->
+<path d="M 640,240 
+                       C 620,200 660,160 720,150 
+                       C 780,140 850,170 880,220 
+                       C 910,270 915,340 880,400 
+                       C 850,450 780,480 720,470 
+                       C 670,460 620,440 600,390 
+                       C 585,350 560,330 570,300 
+                       C 580,270 610,290 630,270 
+                       C 640,260 645,250 640,240 Z" fill="#153654" stroke="#4fb3d9" stroke-width="1.8"></path>
+<!-- Inner High Antarctic Plateau Glacial Ice (Pure Polar Cap) -->
+<path d="M 660,250 C 650,210 700,180 750,180 C 810,180 850,220 860,270 C 870,330 840,390 790,420 C 740,440 680,420 660,360 C 640,310 670,280 660,250 Z" fill="#e0f2fe" opacity="0.9" stroke="#bce9ff" stroke-width="1"></path>
+<!-- Lambert Glacier / Amery Ice Shelf Region / Prydz Bay Inset -->
+<path d="M 830,280 C 850,295 855,320 835,330 C 815,340 805,310 830,280 Z" fill="#93c5fd" opacity="0.7" stroke="#3b82f6" stroke-width="0.75"></path>
+<!-- Research Vessel Track (Cape Town -> Bharati -> Maitri Route) -->
+<path d="M 600,120 Q 710,110 820,260 T 670,205" fill="none" opacity="0.9" stroke="#f5a524" stroke-dasharray="4 4" stroke-width="1.5"></path>
+<!-- Latitude markers Antarctica -->
+<text fill="#4e6077" font-family="Inter" font-size="9" x="734" y="105">60°S</text>
+<text fill="#4e6077" font-family="Inter" font-size="9" x="734" y="165">70°S</text>
+<text fill="#4e6077" font-family="Inter" font-size="9" x="734" y="225">80°S</text>
+<text fill="#006783" font-family="Inter" font-size="9" font-weight="600" text-anchor="middle" x="730" y="296">SP (90°S)</text>
+<text fill="#ffffff" font-family="Newsreader" font-size="13" font-weight="500" x="640" y="80">Antarctic Realm</text>
+<text fill="#72d2fa" font-family="Inter" font-size="10" x="640" y="94">Maitri (70°S), Bharati (69°S), Dakshin Gangotri Vault</text>
+</g>
+<!-- INTERACTIVE OPERATIONAL MARKERS (WITH PULSE EFFECT) -->
+<!-- 1. Bharati Station (Antarctica, Larsemann Hills) -->
+<g class="cursor-pointer group" onclick="selectExpedition('bharati')" transform="translate(835, 275)">
+<circle class="animate-ping" cx="0" cy="0" fill="#4fb3d9" opacity="0.2" r="14"></circle>
+<circle cx="0" cy="0" fill="#006783" r="7" stroke="#4fb3d9" stroke-width="2"></circle>
+<circle cx="0" cy="0" fill="#ffffff" r="3"></circle>
+<rect fill="#0b1f33" height="24" rx="4" stroke="#4fb3d9" stroke-width="1" width="138" x="12" y="-12"></rect>
+<text fill="#ffffff" font-family="Inter" font-size="10" font-weight="600" x="18" y="3">BHARATI STATION</text>
+<text fill="#72d2fa" font-family="Inter" font-size="7.5" x="18" y="10">69°24'S, 76°11'E • 43-ISEA</text>
+</g>
+<!-- 2. Maitri Station (Antarctica, Schirmacher Oasis) -->
+<g class="cursor-pointer group" onclick="selectExpedition('maitri')" transform="translate(680, 205)">
+<circle cx="0" cy="0" fill="#006783" r="6" stroke="#4fb3d9" stroke-width="2"></circle>
+<circle cx="0" cy="0" fill="#ffffff" r="2.5"></circle>
+<rect fill="#0b1f33" height="20" opacity="0.9" rx="3" width="115" x="10" y="-10"></rect>
+<text fill="#ffffff" font-family="Inter" font-size="9" font-weight="600" x="16" y="3">MAITRI (70°46'S)</text>
+</g>
+<!-- 3. Dakshin Gangotri Historical Vault -->
+<g class="cursor-pointer group" onclick="selectExpedition('dg')" transform="translate(670, 185)">
+<rect fill="#b5c8e3" height="6" stroke="#36485e" stroke-width="1" width="6" x="-3" y="-3"></rect>
+<text fill="#bec8ce" font-family="Inter" font-size="8" x="8" y="2">DG Hist. Sub-ice Base</text>
+</g>
+<!-- 4. Himadri Research Station (Arctic, Ny-Ålesund, Svalbard) -->
+<g class="cursor-pointer group" onclick="selectExpedition('himadri')" transform="translate(285, 175)">
+<circle class="animate-ping" cx="0" cy="0" fill="#2dd4bf" opacity="0.25" r="14"></circle>
+<circle cx="0" cy="0" fill="#00453d" r="7" stroke="#2dd4bf" stroke-width="2"></circle>
+<circle cx="0" cy="0" fill="#ffffff" r="3"></circle>
+<rect fill="#0b1f33" height="24" rx="4" stroke="#2dd4bf" stroke-width="1" width="135" x="12" y="-12"></rect>
+<text fill="#ffffff" font-family="Inter" font-size="10" font-weight="600" x="18" y="3">HIMADRI (ARCTIC)</text>
+<text fill="#62fae3" font-family="Inter" font-size="7.5" x="18" y="10">78°55'N, 11°56'E • 17th Run</text>
+</g>
+<!-- 5. IndARC Underwater Mooring (Kongsfjorden) -->
+<g class="cursor-pointer group" onclick="selectExpedition('indarc')" transform="translate(262, 215)">
+<polygon fill="#00bca8" points="0,-6 6,4 -6,4" stroke="#ffffff" stroke-width="1"></polygon>
+<text fill="#bce9ff" font-family="Inter" font-size="8.5" x="10" y="3">IndARC Mooring (192m)</text>
+</g>
+<!-- 6. Vessel R/V Vasily Golovnin In-Transit -->
+<g class="cursor-pointer" transform="translate(740, 160)">
+<polygon fill="#f5a524" points="0,-4 7,8 -7,8" transform="rotate(45)"></polygon>
+<text fill="#f5a524" font-family="Inter" font-size="8.5" font-weight="600" x="10" y="2">R/V V. Golovnin (Logistics)</text>
+</g>
+</svg>
+<!-- Floating Map Compass Rose & Scale Inset -->
+<div class="absolute bottom-4 left-4 z-20 flex flex-col gap-2 bg-[#091d33]/85 backdrop-blur-md p-3 rounded-lg">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-tertiary-fixed text-xl">explore</span>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-[#ffffff] tracking-wider uppercase font-semibold">Dual Polar System</span>
+<span class="font-data-tabular text-[10px] text-[#b5c8e3]">Datum: WGS-84 • True Polar North/South</span>
+</div>
+</div>
+<!-- Distance Bar -->
+<div class="flex items-center gap-2 pt-1 font-data-tabular text-[9px] text-[#b5c8e3]">
+<span>0</span>
+<div class="w-24 h-1 bg-[#25476a] relative">
+<div class="w-12 h-full bg-[#72d2fa]"></div>
+</div>
+<span>1,000 km</span>
+</div>
+</div>
+<!-- Region Legend Box Inset (Bottom Center/Right) -->
+<div class="absolute bottom-4 right-4 z-20 hidden md:flex items-center gap-3 bg-[#091d33]/90 backdrop-blur-md px-3.5 py-2 rounded-lg font-label-sm text-label-sm">
+<div class="flex items-center gap-1.5 text-[#b5c8e3]">
+<span class="w-2.5 h-2.5 rounded-full bg-[#4fb3d9]"></span>
+<span>Antarctic Stations</span>
+</div>
+<div class="flex items-center gap-1.5 text-[#b5c8e3]">
+<span class="w-2.5 h-2.5 rounded-full bg-[#2dd4bf]"></span>
+<span>Arctic Svalbard</span>
+</div>
+<div class="flex items-center gap-1.5 text-[#b5c8e3]">
+<span class="w-2.5 h-2.5 rounded-full bg-[#f5a524]"></span>
+<span>Vessel Traverses</span>
+</div>
+<div class="flex items-center gap-1.5 text-[#b5c8e3]">
+<span class="w-2.5 h-2.5 rounded-full bg-[#00bca8]"></span>
+<span>Moorings</span>
+</div>
+</div>
+<!-- Zoom & Center Map Instrument Buttons -->
+<div class="absolute top-16 right-4 z-20 flex flex-col gap-1">
+<button class="w-8 h-8 rounded bg-[#091d33]/90 text-[#ffffff] hover:bg-[#163860] flex items-center justify-center shadow-md" title="Zoom In">
+<span class="material-symbols-outlined text-base">add</span>
+</button>
+<button class="w-8 h-8 rounded bg-[#091d33]/90 text-[#ffffff] hover:bg-[#163860] flex items-center justify-center shadow-md" title="Zoom Out">
+<span class="material-symbols-outlined text-base">remove</span>
+</button>
+<button class="w-8 h-8 rounded bg-[#091d33]/90 text-[#72d2fa] hover:bg-[#163860] flex items-center justify-center shadow-md" title="Reset View">
+<span class="material-symbols-outlined text-base">filter_center_focus</span>
+</button>
+</div>
+</div>
+<!-- Telemetry Bottom Bar under Map -->
+<div class="px-space-md py-2.5 bg-[#05111d] flex flex-wrap items-center justify-between gap-space-sm font-data-tabular text-[11px] text-[#b5c8e3]">
+<div class="flex items-center gap-space-md">
+<span class="flex items-center gap-1.5">
+<span class="w-1.5 h-1.5 rounded-full bg-[#2dd4bf] animate-pulse"></span>
+              SATCOM: INMARSAT-C LINK LOCKED
+            </span>
+<span class="hidden sm:inline text-[#25476a]">|</span>
+<span class="hidden sm:inline">DATA STREAM: 12.4 KB/s L-BAND</span>
+</div>
+<div class="flex items-center gap-space-sm text-[#72d2fa]">
+<span>LAST EPIRB SYNC: 14:02:18 UTC</span>
+<span class="text-[#25476a]">•</span>
+<span>NEXT ORBIT PASS: NOAA-20 (14:48 UTC)</span>
+</div>
+</div>
+</div>
+<!-- RIGHT COLUMN: EXPEDITION DETAIL SIDE DOSSIER (Col 9-12) -->
+<div class="lg:col-span-4 bg-surface-container-lowest rounded-xl shadow-md p-space-md flex flex-col gap-space-md" id="expedition-detail-card">
+<!-- Header Tag & Active Identifier -->
+<div class="flex items-start justify-between gap-space-sm">
+<div class="flex flex-col">
+<div class="flex items-center gap-2 mb-1">
+<span class="px-2 py-0.5 rounded bg-inverse-surface text-tertiary-fixed font-label-sm text-label-sm font-semibold tracking-wider uppercase">
+                Active Fieldwork
+              </span>
+<span class="font-data-tabular text-label-sm text-label-sm text-secondary">DAY 118 / 420</span>
+</div>
+<h2 class="font-headline-md text-headline-md text-on-surface font-serif leading-tight">
+              43-ISEA: Larsemann Hills &amp; Amery Margin
+            </h2>
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-wider mt-0.5">
+              43rd Indian Scientific Expedition to Antarctica
+            </span>
+</div>
+<button class="p-1.5 rounded hover:bg-surface-container text-secondary" title="Bookmark Expedition">
+<span class="material-symbols-outlined text-[20px]">bookmark_border</span>
+</button>
+</div>
+<!-- High Latitude Field Rig Photo Thumbnail (Referencing Image Style) -->
+<div class="relative w-full h-44 rounded-lg overflow-hidden group shadow-inner">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Scientific drilling crew operating a mobile rotary ice-core drill rig on the vast flat Antarctic ice sheet during late polar sun. Vibrant red expedition tents and an orange tracked snowcat groomer tractor are positioned in the deep sastrugi snow drifts under soft golden evening light." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC8dvbkZFpAVeXck8Ku_qxwOl4qWd5ceXlgG_4rk-til0YqtmqGYm6DFbacsESz2T0EXwi10Jzy2CutlH0N7NYlMoJSKt9CLs4oY2A1U8h1t-qGD5bxcNAWqhBdDF8QSOHYu8YXg1L6TRw3r_yd19YCGKdfVV65-MK3DQ5qCniFvwJNMxLY6fGJZ2ouyrKBve7V_RlvNf-Lj8VSyERNZDZCPQgzeW0zP3HHvJmCdJTf-NW_QWUXq-zK"/>
+<div class="absolute inset-0 bg-gradient-to-t from-inverse-surface/85 via-transparent to-transparent"></div>
+<div class="absolute bottom-2 left-2 right-2 flex items-center justify-between text-inverse-on-surface text-[11px] font-label-sm">
+<span class="flex items-center gap-1">
+<span class="material-symbols-outlined text-sm text-tertiary-fixed">location_on</span>
+              Larsemann Hills Glacial Flank (69°24'S)
+            </span>
+<span class="font-data-tabular bg-inverse-surface/80 px-1.5 py-0.5 rounded">Core ID: LH-2024-C2</span>
+</div>
+</div>
+<!-- Mission Leadership & Staffing Grid -->
+<div class="grid grid-cols-2 gap-space-xs bg-surface-container-low p-space-sm rounded-lg">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-wider">Mission Leader</span>
+<span class="font-label-md text-label-md text-on-surface font-semibold truncate">Dr. Arvind Saxena</span>
+<span class="text-[11px] text-secondary truncate">NCPOR Glaciology Group</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-wider">Station Base</span>
+<span class="font-label-md text-label-md text-primary font-semibold truncate">Bharati Station</span>
+<span class="text-[11px] text-secondary truncate">Overwintering Sector</span>
+</div>
+<div class="flex flex-col pt-1.5">
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-wider">Personnel Total</span>
+<span class="font-data-tabular text-body-md text-on-surface font-medium">42 Scientists &amp; Ops</span>
+<span class="text-[11px] text-secondary">28 Wintering • 14 Summer</span>
+</div>
+<div class="flex flex-col pt-1.5">
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-wider">Field Duration</span>
+<span class="font-data-tabular text-body-md text-on-surface font-medium">Dec 2023 – Mar 2025</span>
+<span class="text-[11px] text-secondary">15 Months Total Deploy</span>
+</div>
+</div>
+<!-- Real-Time Ground Meteorological Telemetry Card -->
+<div class="bg-surface-container-highest p-space-sm rounded-lg flex flex-col gap-space-xs">
+<div class="flex items-center justify-between font-label-sm text-label-sm">
+<span class="uppercase tracking-wider text-on-surface-variant font-semibold flex items-center gap-1">
+<span class="w-2 h-2 rounded-full bg-tertiary-container animate-pulse"></span>
+              Station Telemetry (Automatic Weather Station)
+            </span>
+<span class="font-data-tabular text-secondary">06:00 UTC SYNOP</span>
+</div>
+<div class="grid grid-cols-3 gap-2 text-center pt-1">
+<div class="bg-surface-container-lowest p-2 rounded">
+<span class="font-label-sm text-label-sm text-secondary block">TEMP</span>
+<span class="font-data-tabular text-headline-sm text-headline-sm font-serif text-on-surface font-semibold">-28.4<span class="text-xs font-sans text-secondary font-normal">°C</span></span>
+</div>
+<div class="bg-surface-container-lowest p-2 rounded">
+<span class="font-label-sm text-label-sm text-secondary block">WIND</span>
+<span class="font-data-tabular text-headline-sm text-headline-sm font-serif text-on-surface font-semibold">34<span class="text-xs font-sans text-secondary font-normal">kts</span></span>
+<span class="text-[10px] text-secondary block">SSE Gust 46</span>
+</div>
+<div class="bg-surface-container-lowest p-2 rounded">
+<span class="font-label-sm text-label-sm text-secondary block">BAROMETER</span>
+<span class="font-data-tabular text-headline-sm text-headline-sm font-serif text-on-surface font-semibold">984<span class="text-xs font-sans text-secondary font-normal">hPa</span></span>
+<span class="text-[10px] text-secondary block">Falling Rapid</span>
+</div>
+</div>
+</div>
+<!-- Primary Field Objectives List -->
+<div class="flex flex-col gap-1.5">
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-wider font-semibold">Priority Field Investigations</span>
+<div class="flex flex-col gap-2 font-body-sm text-body-sm text-on-surface">
+<div class="flex items-start gap-2">
+<span class="material-symbols-outlined text-[16px] text-tertiary mt-0.5">check_circle</span>
+<span><strong>Holocene Firn Core:</strong> Drilled to 284.6 m depth at Larsemann continental margin saddle.</span>
+</div>
+<div class="flex items-start gap-2">
+<span class="material-symbols-outlined text-[16px] text-primary mt-0.5">sync</span>
+<span><strong>Amery Fast-Ice Dynamics:</strong> Ground penetrating radar (GPR 400MHz) structural profile of rift propagation.</span>
+</div>
+<div class="flex items-start gap-2">
+<span class="material-symbols-outlined text-[16px] text-secondary mt-0.5">query_builder</span>
+<span><strong>Magnetosphere Observatory:</strong> Continuous recording of Schumann resonance &amp; aurora pulsations.</span>
+</div>
+</div>
+</div>
+<!-- Data & Artifact Inventory -->
+<div class="flex items-center justify-between text-label-sm font-label-sm text-secondary pt-1 border-none">
+<span class="flex items-center gap-1"><span class="font-semibold text-on-surface">14</span> Datasets Logged</span>
+<span>•</span>
+<span class="flex items-center gap-1"><span class="font-semibold text-on-surface">320</span> Field Dispatches</span>
+<span>•</span>
+<span class="flex items-center gap-1"><span class="font-semibold text-on-surface">1</span> Monograph Draft</span>
+</div>
+<!-- Action CTAs -->
+<div class="flex flex-col gap-2 pt-2">
+<!-- Primary Amber Action (institutional design system mandate) -->
+<a class="w-full py-2.5 px-4 rounded-lg bg-[#F5A524] text-[#0B1F33] font-label-lg text-label-lg font-semibold hover:bg-[#ffb038] transition-colors flex items-center justify-center gap-2 shadow-sm text-center" href="#">
+<span class="material-symbols-outlined text-[18px]">folder_open</span>
+<span>Open Full Mission Dossier &amp; Data Hub</span>
+</a>
+<div class="grid grid-cols-2 gap-2">
+<button class="py-2 px-3 rounded-lg bg-surface-container text-on-surface font-label-md text-label-md hover:bg-surface-container-high transition-colors flex items-center justify-center gap-1.5">
+<span class="material-symbols-outlined text-[16px]">sensors</span>
+<span>Field Radio Log</span>
+</button>
+<button class="py-2 px-3 rounded-lg bg-surface-container text-on-surface font-label-md text-label-md hover:bg-surface-container-high transition-colors flex items-center justify-center gap-1.5">
+<span class="material-symbols-outlined text-[16px]">download</span>
+<span>Traverse GeoJSON</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- SECONDARY VISUAL FEATURE: ACTIVE EXPEDITION HIGHLIGHT & SAMPLING BANNER -->
+<section class="w-full px-margin py-space-sm">
+<div class="max-w-[1440px] mx-auto rounded-xl bg-inverse-surface text-inverse-on-surface p-space-lg flex flex-col md:flex-row items-center justify-between gap-space-lg shadow-md relative overflow-hidden">
+<!-- Decorative background polar mesh effect -->
+<div class="absolute right-0 top-0 bottom-0 w-1/3 opacity-10 pointer-events-none bg-gradient-to-l from-primary via-tertiary to-transparent"></div>
+<div class="flex items-center gap-space-md z-10">
+<div class="w-12 h-12 rounded-xl bg-primary flex items-center justify-center text-on-primary shrink-0 shadow-sm">
+<span class="material-symbols-outlined text-2xl">science</span>
+</div>
+<div class="flex flex-col">
+<div class="flex items-center gap-2">
+<span class="text-tertiary-fixed font-label-sm text-label-sm font-semibold tracking-wider uppercase">Open Call for Principal Investigators</span>
+<span class="text-outline text-xs">•</span>
+<span class="font-data-tabular text-[12px] text-inverse-on-surface/70">Cycle 2025–2026</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-inverse-on-surface font-serif">
+            44th Indian Scientific Expedition to Antarctica (44-ISEA) Proposal Submission
+          </h3>
+<p class="font-body-sm text-body-sm text-inverse-on-surface/80 max-w-[75ch] mt-1">
+            NCPOR invites research and atmospheric monitoring project proposals from national laboratories, universities, and oceanographic research consortia for the upcoming 2024-2025 voyage.
+          </p>
+</div>
+</div>
+<div class="flex items-center gap-space-sm shrink-0 z-10 w-full md:w-auto">
+<a class="w-full md:w-auto px-4 py-2.5 rounded-lg bg-surface-container-lowest text-on-surface font-label-md text-label-md font-semibold hover:bg-surface-container-high transition-colors text-center" href="#">
+          Review Science Requirements
+        </a>
+<a class="w-full md:w-auto px-4 py-2.5 rounded-lg bg-primary text-on-primary font-label-md text-label-md font-semibold hover:bg-on-primary-container transition-colors text-center" href="#">
+          Submit Science Proposal
+        </a>
+</div>
+</div>
+</section>
+<!-- CHRONOLOGICAL ARCHIVE TIMELINE (1981 – 2024) -->
+<section class="w-full px-margin py-space-xl">
+<div class="max-w-[1440px] mx-auto flex flex-col gap-space-lg">
+<!-- Section Title & Filter Summary -->
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-space-sm pb-space-sm">
+<div class="flex flex-col">
+<div class="flex items-center gap-2 mb-1">
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-widest font-semibold">Institutional Retrospective</span>
+<span class="text-outline-variant">•</span>
+<span class="font-data-tabular text-label-sm text-label-sm text-secondary">86 Completed Field Catalogues</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface font-serif tracking-tight">
+            Historical Polar &amp; High-Altitude Campaign Timeline (1981 – 2024)
+          </h2>
+</div>
+<div class="flex items-center gap-space-xs font-label-md text-label-md">
+<span class="text-secondary">Sort order:</span>
+<button class="px-2.5 py-1 rounded bg-secondary-container text-on-secondary-fixed font-semibold">Chronological Descending</button>
+<button class="px-2.5 py-1 rounded text-on-surface-variant hover:text-on-surface">By Scientific Yield</button>
+</div>
+</div>
+<!-- Chronological Milestone Grid / Timeline Cards -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-space-md">
+<!-- CARD 1: 43-ISEA (Current 2023-2024) -->
+<article class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between group">
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center justify-between">
+<span class="font-data-tabular text-label-sm text-label-sm font-bold px-2 py-0.5 rounded bg-primary text-on-primary">
+                2023 – 2024
+              </span>
+<span class="inline-flex items-center gap-1 font-label-sm text-label-sm text-tertiary font-semibold">
+<span class="w-1.5 h-1.5 rounded-full bg-tertiary-container animate-pulse"></span>
+                ACTIVE
+              </span>
+</div>
+<div class="flex items-center gap-1.5 mt-2">
+<span class="w-2 h-2 rounded-full bg-primary-container"></span>
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-wider">Antarctica • Larsemann</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-serif group-hover:text-primary transition-colors leading-snug">
+              43rd Indian Scientific Expedition (43-ISEA)
+            </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-3">
+              Deep ice core extraction (284m) on the continental margin, Amery Ice Shelf radar fracture sounding, and sub-glacial bedrock geomagnetic anomaly mapping.
+            </p>
+<div class="flex flex-col gap-1 pt-2 font-data-tabular text-[12px] text-secondary">
+<div class="flex justify-between"><span>Lead Institute:</span> <span class="text-on-surface font-medium">NCPOR, Goa</span></div>
+<div class="flex justify-between"><span>Expedition Leader:</span> <span class="text-on-surface font-medium">Dr. Arvind Saxena</span></div>
+<div class="flex justify-between"><span>Core Recovery:</span> <span class="text-on-surface font-medium">284.6 m Ice</span></div>
+</div>
+</div>
+<div class="pt-space-md mt-space-sm flex items-center justify-between">
+<span class="font-data-tabular text-[11px] text-secondary">14 DATASETS</span>
+<a class="font-label-md text-label-md text-primary font-semibold flex items-center gap-1 hover:underline" href="#">
+              Inspect Data <span class="material-symbols-outlined text-[14px]">arrow_forward</span>
+</a>
+</div>
+</article>
+<!-- CARD 2: 17th Arctic Campaign (2023) -->
+<article class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between group">
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center justify-between">
+<span class="font-data-tabular text-label-sm text-label-sm font-bold px-2 py-0.5 rounded bg-surface-container-high text-on-surface">
+                2023 SUMMER
+              </span>
+<span class="font-label-sm text-label-sm text-secondary uppercase">RUN COMPLETE</span>
+</div>
+<div class="flex items-center gap-1.5 mt-2">
+<span class="w-2 h-2 rounded-full bg-tertiary-container"></span>
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-wider">Arctic • Ny-Ålesund</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-serif group-hover:text-primary transition-colors leading-snug">
+              17th Indian Arctic Expedition
+            </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-3">
+              Longitudinal profiling of atmospheric black carbon at Gruvebadet atmospheric lab, microbial diversity across melting glaciers, and IndARC mooring retrieval.
+            </p>
+<div class="flex flex-col gap-1 pt-2 font-data-tabular text-[12px] text-secondary">
+<div class="flex justify-between"><span>Base Facility:</span> <span class="text-on-surface font-medium">Himadri Station</span></div>
+<div class="flex justify-between"><span>Institutions:</span> <span class="text-on-surface font-medium">NCPOR, IIT-K, IISER</span></div>
+<div class="flex justify-between"><span>Water Samples:</span> <span class="text-on-surface font-medium">1,420 litres</span></div>
+</div>
+</div>
+<div class="pt-space-md mt-space-sm flex items-center justify-between">
+<span class="font-data-tabular text-[11px] text-secondary">22 REPOSITORIES</span>
+<a class="font-label-md text-label-md text-primary font-semibold flex items-center gap-1 hover:underline" href="#">
+              Inspect Data <span class="material-symbols-outlined text-[14px]">arrow_forward</span>
+</a>
+</div>
+</article>
+<!-- CARD 3: 42-ISEA (2022-2023) -->
+<article class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between group">
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center justify-between">
+<span class="font-data-tabular text-label-sm text-label-sm font-bold px-2 py-0.5 rounded bg-surface-container-high text-on-surface">
+                2022 – 2023
+              </span>
+<span class="font-label-sm text-label-sm text-secondary uppercase">ARCHIVED</span>
+</div>
+<div class="flex items-center gap-1.5 mt-2">
+<span class="w-2 h-2 rounded-full bg-primary-container"></span>
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-wider">Antarctica • Queen Maud Land</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-serif group-hover:text-primary transition-colors leading-snug">
+              42nd Indian Scientific Expedition
+            </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-3">
+              550km deep inland ice traverse from Maitri towards Dome C, deploying broadband seismological sensors for sub-ice lithospheric thickness inversion.
+            </p>
+<div class="flex flex-col gap-1 pt-2 font-data-tabular text-[12px] text-secondary">
+<div class="flex justify-between"><span>Lead Institute:</span> <span class="text-on-surface font-medium">NCPOR &amp; NGRI</span></div>
+<div class="flex justify-between"><span>Traverse Range:</span> <span class="text-on-surface font-medium">550 km Inland</span></div>
+<div class="flex justify-between"><span>Seismic Sensors:</span> <span class="text-on-surface font-medium">8 Stations</span></div>
+</div>
+</div>
+<div class="pt-space-md mt-space-sm flex items-center justify-between">
+<span class="font-data-tabular text-[11px] text-secondary">38 PAPERS / MONO</span>
+<a class="font-label-md text-label-md text-primary font-semibold flex items-center gap-1 hover:underline" href="#">
+              Inspect Data <span class="material-symbols-outlined text-[14px]">arrow_forward</span>
+</a>
+</div>
+</article>
+<!-- CARD 4: 11th Southern Ocean Expedition (2021-2022) -->
+<article class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between group">
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center justify-between">
+<span class="font-data-tabular text-label-sm text-label-sm font-bold px-2 py-0.5 rounded bg-surface-container-high text-on-surface">
+                2021 – 2022
+              </span>
+<span class="font-label-sm text-label-sm text-secondary uppercase">ANALYZED</span>
+</div>
+<div class="flex items-center gap-1.5 mt-2">
+<span class="w-2 h-2 rounded-full bg-primary"></span>
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-wider">Southern Ocean • Circumpolar</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-serif group-hover:text-primary transition-colors leading-snug">
+              11th Southern Ocean Cruise (SOE-11)
+            </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-3">
+              Biogeochemical cycling &amp; trace metal distributions across the Sub-Tropical Front (STF) to the Antarctic Polar Front (APF) onboard SA Agulhas.
+            </p>
+<div class="flex flex-col gap-1 pt-2 font-data-tabular text-[12px] text-secondary">
+<div class="flex justify-between"><span>Vessel:</span> <span class="text-on-surface font-medium">SA Agulhas</span></div>
+<div class="flex justify-between"><span>CTD Casts:</span> <span class="text-on-surface font-medium">64 Deep Stations</span></div>
+<div class="flex justify-between"><span>Depth Reached:</span> <span class="text-on-surface font-medium">5,200 m</span></div>
+</div>
+</div>
+<div class="pt-space-md mt-space-sm flex items-center justify-between">
+<span class="font-data-tabular text-[11px] text-secondary">19 CTD MATRICES</span>
+<a class="font-label-md text-label-md text-primary font-semibold flex items-center gap-1 hover:underline" href="#">
+              Inspect Data <span class="material-symbols-outlined text-[14px]">arrow_forward</span>
+</a>
+</div>
+</article>
+<!-- CARD 5: Himansh Himalayan Campaign (2018-2019) -->
+<article class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between group">
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center justify-between">
+<span class="font-data-tabular text-label-sm text-label-sm font-bold px-2 py-0.5 rounded bg-surface-container-high text-on-surface">
+                2018 – 2019
+              </span>
+<span class="font-label-sm text-label-sm text-secondary uppercase">ARCHIVED</span>
+</div>
+<div class="flex items-center gap-1.5 mt-2">
+<span class="w-2 h-2 rounded-full bg-secondary"></span>
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-wider">Himalaya • Chandra Basin</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-serif group-hover:text-primary transition-colors leading-snug">
+              Himansh Glaciological Survey
+            </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-3">
+              Glacier mass balance surveys and discharge hydrological modeling across Sutri Dhaka, Batal, and Samudra Tapu glaciers in the high Spiti Valley (4,080m).
+            </p>
+<div class="flex flex-col gap-1 pt-2 font-data-tabular text-[12px] text-secondary">
+<div class="flex justify-between"><span>Research Base:</span> <span class="text-on-surface font-medium">Himansh Station</span></div>
+<div class="flex justify-between"><span>Ablation Stakes:</span> <span class="text-on-surface font-medium">48 Monitored</span></div>
+<div class="flex justify-between"><span>Elevation Range:</span> <span class="text-on-surface font-medium">4,080m – 5,400m</span></div>
+</div>
+</div>
+<div class="pt-space-md mt-space-sm flex items-center justify-between">
+<span class="font-data-tabular text-[11px] text-secondary">16 GLACIER LOGS</span>
+<a class="font-label-md text-label-md text-primary font-semibold flex items-center gap-1 hover:underline" href="#">
+              Inspect Data <span class="material-symbols-outlined text-[14px]">arrow_forward</span>
+</a>
+</div>
+</article>
+<!-- CARD 6: Bharati Station Commissioning (31-ISEA, 2012) -->
+<article class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between group">
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center justify-between">
+<span class="font-data-tabular text-label-sm text-label-sm font-bold px-2 py-0.5 rounded bg-surface-container-high text-on-surface">
+                2011 – 2012
+              </span>
+<span class="font-label-sm text-label-sm text-secondary uppercase">HISTORIC MILESTONE</span>
+</div>
+<div class="flex items-center gap-1.5 mt-2">
+<span class="w-2 h-2 rounded-full bg-primary-container"></span>
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-wider">Antarctica • Larsemann</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-serif group-hover:text-primary transition-colors leading-snug">
+              31-ISEA: Commissioning of Bharati
+            </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-3">
+              Historical engineering and polar science milestone establishing India's 3rd permanent Antarctic base on promontory rock with state-of-the-art environmental thermal envelope.
+            </p>
+<div class="flex flex-col gap-1 pt-2 font-data-tabular text-[12px] text-secondary">
+<div class="flex justify-between"><span>Base Established:</span> <span class="text-on-surface font-medium">Bharati Research Base</span></div>
+<div class="flex justify-between"><span>Coordinates:</span> <span class="text-on-surface font-medium">69°24.41'S, 76°11.72'E</span></div>
+<div class="flex justify-between"><span>Capacity:</span> <span class="text-on-surface font-medium">47 Personnel</span></div>
+</div>
+</div>
+<div class="pt-space-md mt-space-sm flex items-center justify-between">
+<span class="font-data-tabular text-[11px] text-secondary">ARCHIVAL MONOGRAPH</span>
+<a class="font-label-md text-label-md text-primary font-semibold flex items-center gap-1 hover:underline" href="#">
+              Inspect Data <span class="material-symbols-outlined text-[14px]">arrow_forward</span>
+</a>
+</div>
+</article>
+<!-- CARD 7: Maitri Station Commissioning (8-ISEA, 1989) -->
+<article class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between group">
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center justify-between">
+<span class="font-data-tabular text-label-sm text-label-sm font-bold px-2 py-0.5 rounded bg-surface-container-high text-on-surface">
+                1988 – 1989
+              </span>
+<span class="font-label-sm text-label-sm text-secondary uppercase">HISTORIC MILESTONE</span>
+</div>
+<div class="flex items-center gap-1.5 mt-2">
+<span class="w-2 h-2 rounded-full bg-primary-container"></span>
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-wider">Antarctica • Oasis</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-serif group-hover:text-primary transition-colors leading-snug">
+              8-ISEA: Maitri Base Establishment
+            </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-3">
+              Commissioning of India's second permanent polar station in the ice-free Schirmacher Oasis rocky plateau, replacing the buried Dakshin Gangotri station.
+            </p>
+<div class="flex flex-col gap-1 pt-2 font-data-tabular text-[12px] text-secondary">
+<div class="flex justify-between"><span>Base Established:</span> <span class="text-on-surface font-medium">Maitri Station</span></div>
+<div class="flex justify-between"><span>Terrain:</span> <span class="text-on-surface font-medium">Schirmacher Oasis</span></div>
+<div class="flex justify-between"><span>Lake Priyadarshini:</span> <span class="text-on-surface font-medium">Freshwater Reservoir</span></div>
+</div>
+</div>
+<div class="pt-space-md mt-space-sm flex items-center justify-between">
+<span class="font-data-tabular text-[11px] text-secondary">HISTORIC LOG</span>
+<a class="font-label-md text-label-md text-primary font-semibold flex items-center gap-1 hover:underline" href="#">
+              Inspect Data <span class="material-symbols-outlined text-[14px]">arrow_forward</span>
+</a>
+</div>
+</article>
+<!-- CARD 8: Operation Gangotri - 1st ISEA (1981-1982) -->
+<article class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between group">
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center justify-between">
+<span class="font-data-tabular text-label-sm text-label-sm font-bold px-2 py-0.5 rounded bg-surface-container-high text-on-surface">
+                1981 – 1982
+              </span>
+<span class="font-label-sm text-label-sm text-secondary uppercase">MAIDEN EXPEDITION</span>
+</div>
+<div class="flex items-center gap-1.5 mt-2">
+<span class="w-2 h-2 rounded-full bg-primary-container"></span>
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-wider">Antarctica • Queen Maud Land</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-serif group-hover:text-primary transition-colors leading-snug">
+              1st ISEA: Operation Gangotri
+            </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-3">
+              India's inaugural Antarctic scientific campaign led by Dr. S.Z. Qasim aboard MV Polar Circle, marking India's entry as a consultative Antarctic Treaty member.
+            </p>
+<div class="flex flex-col gap-1 pt-2 font-data-tabular text-[12px] text-secondary">
+<div class="flex justify-between"><span>Expedition Leader:</span> <span class="text-on-surface font-medium">Dr. S.Z. Qasim</span></div>
+<div class="flex justify-between"><span>Vessel:</span> <span class="text-on-surface font-medium">MV Polar Circle</span></div>
+<div class="flex justify-between"><span>Landing Date:</span> <span class="text-on-surface font-medium">9 January 1982</span></div>
+</div>
+</div>
+<div class="pt-space-md mt-space-sm flex items-center justify-between">
+<span class="font-data-tabular text-[11px] text-secondary">FOUNDATIONAL REGISTRY</span>
+<a class="font-label-md text-label-md text-primary font-semibold flex items-center gap-1 hover:underline" href="#">
+              Inspect Data <span class="material-symbols-outlined text-[14px]">arrow_forward</span>
+</a>
+</div>
+</article>
+</div>
+<!-- Pagination / Load Full Historical Records -->
+<div class="w-full flex items-center justify-between pt-space-md text-label-md font-label-md text-secondary">
+<span>Showing 8 of 86 Scientific Expeditions across 4 Realms</span>
+<button class="px-5 py-2.5 rounded-lg bg-surface-container-low hover:bg-surface-container text-on-surface font-semibold flex items-center gap-2 transition-colors">
+<span>Load Complete NCPOR Archive (1981–2024)</span>
+<span class="material-symbols-outlined text-sm">expand_more</span>
+</button>
+</div>
+</div>
+</section>
+<!-- INTERACTION SCRIPT FOR POLAR CARTOGRAPHIC VIEWER -->
+<script>
+    function selectExpedition(code) {
+      const detailCard = document.getElementById('expedition-detail-card');
+      if (!detailCard) return;
+      
+      const expeditionData = {
+        'bharati': {
+          status: 'ACTIVE FIELDWORK',
+          statusClass: 'bg-inverse-surface text-tertiary-fixed',
+          dayText: 'DAY 118 / 420',
+          title: '43-ISEA: Larsemann Hills & Amery Margin',
+          subtitle: '43rd Indian Scientific Expedition to Antarctica',
+          loc: 'Larsemann Hills Glacial Flank (69°24\'S, 76°11\'E)',
+          leader: 'Dr. Arvind Saxena',
+          base: 'Bharati Station',
+          temp: '-28.4',
+          wind: '34',
+          baro: '984',
+          coreDepth: 'LH-2024-C2 (284.6m)'
+        },
+        'maitri': {
+          status: 'WINTERING OVER',
+          statusClass: 'bg-primary text-on-primary',
+          dayText: 'DAY 210 / 365',
+          title: '43-ISEA Maitri Wintering Contingent',
+          subtitle: 'Schirmacher Oasis Geomagnetic & Met Observatory',
+          loc: 'Schirmacher Oasis (70°46\'S, 11°50\'E)',
+          leader: 'Dr. R.K. Mishra',
+          base: 'Maitri Station',
+          temp: '-31.2',
+          wind: '22',
+          baro: '992',
+          coreDepth: 'Lake Priyadarshini Core 14m'
+        },
+        'himadri': {
+          status: 'SUMMER ARCHIVE',
+          statusClass: 'bg-tertiary text-on-tertiary',
+          dayText: 'SEASON COMPLETED',
+          title: '17th Indian Arctic Expedition',
+          subtitle: 'Ny-Ålesund High-Latitude Atmospheric Observatory',
+          loc: 'Svalbard, Norway (78°55\'N, 11°56\'E)',
+          leader: 'Dr. K.P. Krishnan',
+          base: 'Himadri Station',
+          temp: '-5.8',
+          wind: '14',
+          baro: '1008',
+          coreDepth: 'Kongsfjorden Sediment 4.2m'
+        },
+        'indarc': {
+          status: 'CONTINUOUS TELEMETRY',
+          statusClass: 'bg-surface-container-high text-on-surface',
+          dayText: 'DAY 3,410 REAL-TIME',
+          title: 'IndARC Underwater Mooring Array',
+          subtitle: 'Sub-Surface Kongsfjorden Multi-Sensor Float',
+          loc: 'Fjord Water Column (192m Depth, Svalbard)',
+          leader: 'Dr. Archana Singh',
+          base: 'Ny-Ålesund Support Base',
+          temp: '+1.4',
+          wind: 'Calm',
+          baro: '1012',
+          coreDepth: 'Salinity: 34.8 PSU'
+        },
+        'dg': {
+          status: 'HISTORICAL MONUMENT',
+          statusClass: 'bg-surface-container-highest text-secondary',
+          dayText: 'HISTORICAL VAULT',
+          title: 'Dakshin Gangotri Station (Sub-Ice Archive)',
+          subtitle: 'First Permanent Indian Antarctic Station (1983-1990)',
+          loc: 'Ice Shelf (70°05\'S, 12°00\'E)',
+          leader: 'Dr. Harsh Gupta (Founder)',
+          base: 'Decommissioned Vault',
+          temp: '-34.0',
+          wind: '40',
+          baro: '980',
+          coreDepth: 'Submerged under 14m Firn'
+        }
+      };
+
+      const exp = expeditionData[code] || expeditionData['bharati'];
+      
+      detailCard.innerHTML = `
+        <div class="flex items-start justify-between gap-space-sm">
+          <div class="flex flex-col">
+            <div class="flex items-center gap-2 mb-1">
+              <span class="px-2 py-0.5 rounded font-label-sm text-label-sm font-semibold tracking-wider uppercase ${exp.statusClass}">
+                ${exp.status}
+              </span>
+              <span class="font-data-tabular text-label-sm text-label-sm text-secondary">${exp.dayText}</span>
+            </div>
+            <h2 class="font-headline-md text-headline-md text-on-surface font-serif leading-tight">
+              ${exp.title}
+            </h2>
+            <span class="font-label-sm text-label-sm text-secondary uppercase tracking-wider mt-0.5">
+              ${exp.subtitle}
+            </span>
+          </div>
+          <button class="p-1.5 rounded hover:bg-surface-container text-secondary" title="Bookmark Expedition">
+            <span class="material-symbols-outlined text-[20px]">bookmark_border</span>
+          </button>
+        </div>
+
+        <div class="relative w-full h-44 rounded-lg overflow-hidden group shadow-inner">
+          <img src="placeholder" 
+               data-alt="Scientific expedition operations and polar field observation at an isolated research post with antennas and scientific apparatus set against snow and polar light." 
+               class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+          <div class="absolute inset-0 bg-gradient-to-t from-inverse-surface/85 via-transparent to-transparent"></div>
+          <div class="absolute bottom-2 left-2 right-2 flex items-center justify-between text-inverse-on-surface text-[11px] font-label-sm">
+            <span class="flex items-center gap-1">
+              <span class="material-symbols-outlined text-sm text-tertiary-fixed">location_on</span>
+              ${exp.loc}
+            </span>
+            <span class="font-data-tabular bg-inverse-surface/80 px-1.5 py-0.5 rounded">${exp.coreDepth}</span>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-2 gap-space-xs bg-surface-container-low p-space-sm rounded-lg">
+          <div class="flex flex-col">
+            <span class="font-label-sm text-label-sm text-secondary uppercase tracking-wider">Mission Lead</span>
+            <span class="font-label-md text-label-md text-on-surface font-semibold truncate">${exp.leader}</span>
+            <span class="text-[11px] text-secondary">NCPOR Scientific Division</span>
+          </div>
+          <div class="flex flex-col">
+            <span class="font-label-sm text-label-sm text-secondary uppercase tracking-wider">Operating Base</span>
+            <span class="font-label-md text-label-md text-primary font-semibold truncate">${exp.base}</span>
+            <span class="text-[11px] text-secondary">Primary Telemetry Point</span>
+          </div>
+        </div>
+
+        <div class="bg-surface-container-highest p-space-sm rounded-lg flex flex-col gap-space-xs">
+          <div class="flex items-center justify-between font-label-sm text-label-sm">
+            <span class="uppercase tracking-wider text-on-surface-variant font-semibold flex items-center gap-1">
+              <span class="w-2 h-2 rounded-full bg-tertiary-container animate-pulse"></span>
+              Synchronized Meteorological Readings
+            </span>
+            <span class="font-data-tabular text-secondary">LIVE UTC</span>
+          </div>
+          <div class="grid grid-cols-3 gap-2 text-center pt-1">
+            <div class="bg-surface-container-lowest p-2 rounded">
+              <span class="font-label-sm text-label-sm text-secondary block">TEMP</span>
+              <span class="font-data-tabular text-headline-sm font-serif text-on-surface font-semibold">${exp.temp}<span class="text-xs font-sans text-secondary font-normal">°C</span></span>
+            </div>
+            <div class="bg-surface-container-lowest p-2 rounded">
+              <span class="font-label-sm text-label-sm text-secondary block">WIND</span>
+              <span class="font-data-tabular text-headline-sm font-serif text-on-surface font-semibold">${exp.wind}<span class="text-xs font-sans text-secondary font-normal">kts</span></span>
+            </div>
+            <div class="bg-surface-container-lowest p-2 rounded">
+              <span class="font-label-sm text-label-sm text-secondary block">BAROMETER</span>
+              <span class="font-data-tabular text-headline-sm font-serif text-on-surface font-semibold">${exp.baro}<span class="text-xs font-sans text-secondary font-normal">hPa</span></span>
+            </div>
+          </div>
+        </div>
+
+        <div class="flex flex-col gap-2 pt-2">
+          <a href="#" class="w-full py-2.5 px-4 rounded-lg bg-[#F5A524] text-[#0B1F33] font-label-lg text-label-lg font-semibold hover:bg-[#ffb038] transition-colors flex items-center justify-center gap-2 shadow-sm text-center">
+            <span class="material-symbols-outlined text-[18px]">folder_open</span>
+            <span>Open Mission Dossier &amp; Data Hub</span>
+          </a>
+          <button class="w-full py-2 px-3 rounded-lg bg-surface-container text-on-surface font-label-md text-label-md hover:bg-surface-container-high transition-colors flex items-center justify-center gap-1.5">
+            <span class="material-symbols-outlined text-[16px]">download</span>
+            <span>Download Stratigraphic Log (CSV)</span>
+          </button>
+        </div>
+      `;
+    }
+
+    // Toggle button active states on filter clicks
+    document.querySelectorAll('#realm-filter-group button').forEach(btn => {
+      btn.addEventListener('click', function() {
+        document.querySelectorAll('#realm-filter-group button').forEach(b => {
+          b.className = 'px-3 py-1.5 rounded text-label-md font-label-md bg-surface-container-lowest text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-all flex items-center gap-1.5';
+        });
+        this.className = 'px-3 py-1.5 rounded text-label-md font-label-md bg-inverse-surface text-inverse-on-surface transition-all flex items-center gap-1.5';
+      });
+    });
+  </script>
+</div></main><footer class="w-full bg-surface-container-lowest shadow-[0_1px_8px_rgba(0,0,0,0.04)] mt-margin"><div class="max-w-[1440px] mx-auto px-margin py-space-xl"><div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-space-xl mb-space-xl"><div class="lg:col-span-2 flex flex-col gap-space-md"><div class="flex items-center gap-space-sm"><div class="w-9 h-9 rounded-xl bg-primary flex items-center justify-center text-on-primary"><span class="material-symbols-outlined text-xl">explore</span></div><div><span class="font-headline-sm text-headline-sm text-on-surface font-serif">AntherXH</span><p class="text-label-sm font-label-sm text-on-surface-variant">NCPOR POLAR KNOWLEDGE INITIATIVE</p></div></div><p class="text-body-sm font-body-sm text-on-surface-variant max-w-[48ch]">National Centre for Polar and Ocean Research (NCPOR), an autonomous research and development institution under the Ministry of Earth Sciences, Government of India, leading scientific expeditionary programmes across the Arctic, Antarctic, and Southern Ocean realms.</p><div class="flex items-center gap-space-md text-label-sm font-label-sm text-secondary"><span class="flex items-center gap-1"><span class="material-symbols-outlined text-sm text-tertiary">verified</span>FAIR Data Compliant</span><span class="flex items-center gap-1"><span class="material-symbols-outlined text-sm text-primary">public</span>CC-BY 4.0 Open Access</span></div></div><div class="flex flex-col gap-space-sm"><span class="font-label-lg text-label-lg text-on-surface uppercase tracking-wider">Scientific Core</span><div class="flex flex-col gap-space-xs text-body-sm font-body-sm"><a class="text-on-surface-variant hover:text-primary transition-colors" data-path="repository" href="#">Cryo Archives</a><a class="text-on-surface-variant hover:text-primary transition-colors" data-path="expeditions" href="#">Expedition Logs</a><a class="text-on-surface-variant hover:text-primary transition-colors" data-path="stations" href="#">Station Telemetry</a><a class="text-on-surface-variant hover:text-primary transition-colors" data-path="cryo-data-hub" href="#">Ice Core Strata</a><a class="text-on-surface-variant hover:text-primary transition-colors" data-path="researcher-portal" href="#">Sample Access Requests</a></div></div><div class="flex flex-col gap-space-sm"><span class="font-label-lg text-label-lg text-on-surface uppercase tracking-wider">Governance &amp; Ethics</span><div class="flex flex-col gap-space-xs text-body-sm font-body-sm"><a class="text-on-surface-variant hover:text-primary transition-colors" data-path="governance-ethics" href="#">Scientific Code of Conduct</a><a class="text-on-surface-variant hover:text-primary transition-colors" data-path="governance-ethics" href="#">Antarctic Treaty Compliance</a><a class="text-on-surface-variant hover:text-primary transition-colors" data-path="governance-ethics" href="#">Data Governance Policy</a><a class="text-on-surface-variant hover:text-primary transition-colors" data-path="governance-ethics" href="#">Institutional Oversight</a><a class="text-on-surface-variant hover:text-primary transition-colors" data-path="governance-ethics" href="#">Environmental Protocol</a></div></div><div class="flex flex-col gap-space-sm"><span class="font-label-lg text-label-lg text-on-surface uppercase tracking-wider">Polar Dispatches</span><p class="text-body-sm font-body-sm text-on-surface-variant">Subscribe to seasonal expedition updates, ice shelf telemetry bulletins, and sample releases.</p><form class="flex flex-col gap-space-xs"><div class="flex items-center gap-space-xs"><input aria-label="Institutional Email" class="flex-1 bg-surface-container-low px-3 py-2 rounded-lg text-body-sm font-body-sm text-on-surface placeholder:text-outline focus:outline-none focus:ring-1 focus:ring-primary" placeholder="institutional.email@inst.res.in" type="email"/><button class="px-3.5 py-2 rounded-lg bg-primary text-on-primary text-label-md font-label-md hover:bg-on-primary-container transition-colors" type="button">Join</button></div><span class="text-[11px] text-on-surface-variant/70">Weekly digests strictly for academic &amp; field researchers.</span></form></div></div><div class="pt-space-lg flex flex-col md:flex-row items-center justify-between gap-space-md text-label-sm font-label-sm text-on-surface-variant"><div class="flex flex-wrap items-center gap-space-md"><span>© 2025 National Centre for Polar and Ocean Research (NCPOR), Ministry of Earth Sciences, Govt. of India.</span></div><div class="flex items-center gap-space-lg"><span>Open Science Initiative</span><span>•</span><span>Antarctic Treaty System</span><span>•</span><span>Svalbard Integrated Observing System</span></div></div></div></footer></body></html>

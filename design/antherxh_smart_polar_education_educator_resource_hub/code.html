@@ -1,0 +1,739 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><title>AntherXH - Polar Science Knowledge Portal</title><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{"colors":{"secondary":"#4e6077","on-error":"#ffffff","inverse-surface":"#2d3133","on-surface":"#191c1e","on-secondary-fixed-variant":"#36485e","surface-container-lowest":"#ffffff","secondary-container":"#cee1fc","surface-container-low":"#f2f4f6","surface-variant":"#e0e3e5","tertiary-container":"#00bca8","secondary-fixed-dim":"#b5c8e3","on-error-container":"#93000a","primary-fixed-dim":"#72d2fa","on-tertiary-fixed":"#00201c","tertiary-fixed-dim":"#3cddc7","on-primary-fixed":"#001f29","surface-dim":"#d8dadc","secondary-fixed":"#d1e4ff","on-background":"#191c1e","on-tertiary-container":"#00453d","surface-container-highest":"#e0e3e5","tertiary":"#006b5f","on-primary-fixed-variant":"#004d63","primary":"#006783","tertiary-fixed":"#62fae3","on-primary-container":"#004256","on-tertiary-fixed-variant":"#005047","on-tertiary":"#ffffff","error-container":"#ffdad6","surface":"#f8f9fb","primary-fixed":"#bce9ff","inverse-on-surface":"#eff1f3","surface-bright":"#f8f9fb","background":"#f8f9fb","outline-variant":"#bec8ce","error":"#ba1a1a","on-surface-variant":"#3e484d","on-primary":"#ffffff","surface-container-high":"#e6e8ea","surface-container":"#eceef0","primary-container":"#4fb3d9","on-secondary":"#ffffff","surface-tint":"#006783","inverse-primary":"#72d2fa","outline":"#6e797e","on-secondary-container":"#52647b","on-secondary-fixed":"#081d30"},"borderRadius":{"DEFAULT":"0.125rem","lg":"0.25rem","xl":"0.5rem","full":"0.75rem"},"spacing":{"space-lg":"1.5rem","space-sm":"0.5rem","margin":"3rem","gutter-mobile":"1rem","gutter":"1.5rem","space-xl":"2.5rem","space-xs":"0.25rem","margin-tablet":"2rem","space-md":"1rem","margin-mobile":"1rem"},"fontFamily":{"body-sm":["Inter"],"display-xl":["Newsreader"],"label-lg":["Inter"],"display-xl-mobile":["Newsreader"],"headline-lg":["Newsreader"],"data-tabular":["Inter"],"body-md":["Inter"],"label-md":["Inter"],"body-lg":["Inter"],"label-sm":["Inter"],"headline-lg-mobile":["Newsreader"],"headline-md":["Newsreader"],"headline-sm":["Newsreader"]},"fontSize":{"body-sm":["13px",{"lineHeight":"20px","fontWeight":"400"}],"display-xl":["56px",{"lineHeight":"64px","letterSpacing":"-0.02em","fontWeight":"400"}],"label-lg":["14px",{"lineHeight":"20px","letterSpacing":"0.01em","fontWeight":"600"}],"display-xl-mobile":["38px",{"lineHeight":"46px","letterSpacing":"-0.01em","fontWeight":"400"}],"headline-lg":["40px",{"lineHeight":"48px","letterSpacing":"-0.015em","fontWeight":"500"}],"data-tabular":["13px",{"lineHeight":"18px","letterSpacing":"-0.005em","fontWeight":"500"}],"body-md":["15px",{"lineHeight":"24px","fontWeight":"400"}],"label-md":["12px",{"lineHeight":"16px","letterSpacing":"0.04em","fontWeight":"500"}],"body-lg":["18px",{"lineHeight":"28px","fontWeight":"400"}],"label-sm":["10px",{"lineHeight":"14px","letterSpacing":"0.08em","fontWeight":"600"}],"headline-lg-mobile":["30px",{"lineHeight":"38px","letterSpacing":"-0.01em","fontWeight":"500"}],"headline-md":["28px",{"lineHeight":"36px","letterSpacing":"-0.01em","fontWeight":"500"}],"headline-sm":["22px",{"lineHeight":"30px","fontWeight":"600"}]}}};</script></head><body class="bg-surface font-body-md text-on-surface antialiased"><header class="fixed top-0 left-0 right-0 z-50 bg-surface/90 backdrop-blur-md shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="w-full bg-inverse-surface text-inverse-on-surface"><div class="max-w-7xl mx-auto px-6 h-8 flex items-center justify-between font-data-tabular text-data-tabular"><div class="flex items-center gap-space-lg overflow-x-auto py-1"><div class="flex items-center gap-space-xs text-primary-fixed-dim"><span class="w-1.5 h-1.5 rounded-full bg-tertiary-fixed animate-pulse"></span><span class="font-label-sm text-label-sm uppercase tracking-wider text-surface-container-high">Live Telemetry</span></div><div class="flex items-center gap-space-xs"><span class="font-label-sm text-label-sm text-surface-dim uppercase">Bharati [69°24′S]</span><span class="text-surface-container-lowest font-medium">-14.2°C</span><span class="text-outline-variant font-body-sm text-body-sm">24kt ENE</span></div><div class="flex items-center gap-space-xs"><span class="font-label-sm text-label-sm text-surface-dim uppercase">Maitri [70°46′S]</span><span class="text-surface-container-lowest font-medium">-18.6°C</span><span class="text-outline-variant font-body-sm text-body-sm">18kt SE</span></div><div class="flex items-center gap-space-xs"><span class="font-label-sm text-label-sm text-surface-dim uppercase">Himadri [78°55′N]</span><span class="text-surface-container-lowest font-medium">-3.4°C</span><span class="text-outline-variant font-body-sm text-body-sm">12kt WNW</span></div><div class="flex items-center gap-space-xs hidden xl:flex"><span class="font-label-sm text-label-sm text-surface-dim uppercase">IndARC Mooring</span><span class="text-surface-container-lowest font-medium">192m Obs</span><span class="text-tertiary-fixed font-body-sm text-body-sm">Nominal</span></div></div><div class="hidden md:flex items-center gap-space-sm font-label-sm text-label-sm text-surface-dim uppercase"><span class="w-1 h-1 rounded-full bg-outline-variant"></span><span>NCPOR Polar Network Node 04</span><span class="w-1 h-1 rounded-full bg-outline-variant"></span><span>UTC 08:44:12</span></div></div></div><div class="h-16 max-w-7xl mx-auto px-6 flex items-center justify-between gap-space-md"><div class="flex items-center gap-space-md shrink-0"><div class="flex flex-col"><div class="flex items-baseline gap-space-xs"><span class="font-headline-sm text-headline-sm tracking-tight text-primary font-bold">Anther<span class="text-secondary">XH</span></span><span class="font-label-sm text-label-sm uppercase px-1.5 py-0.5 rounded bg-surface-container-highest text-on-surface-variant font-semibold tracking-wider">NCPOR</span></div><span class="font-label-sm text-label-sm text-on-surface-variant tracking-normal hidden sm:block">Ministry of Earth Sciences · Govt. of India</span></div></div><nav class="hidden lg:flex items-center gap-1 font-label-lg text-label-lg" data-active-classes="bg-primary-container text-on-primary-container font-semibold rounded-lg"><a class="px-3 py-1.5 text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors" data-path="explore" href="#">Explore</a><a class="px-3 py-1.5 text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors" data-path="repository" href="#">Repository</a><a class="px-3 py-1.5 text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors" data-path="expeditions" href="#">Expeditions</a><a class="px-3 py-1.5 text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors" data-path="stations" href="#">Stations</a><a class="px-3 py-1.5 text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors" data-path="cryo-data-hub" href="#">Cryo Data Hub</a><a aria-current="page" class="px-3 py-1.5 transition-colors bg-primary-container text-on-primary-container font-semibold rounded-lg" data-path="learn" href="#">Learn</a><a class="px-3 py-1.5 text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors" data-path="ask-antherxh-ai" href="#">Ask AntherXH AI</a></nav><div class="flex items-center gap-space-sm shrink-0"><button aria-label="Search Scientific Archive" class="p-2 text-on-surface-variant hover:text-on-surface hover:bg-surface-container rounded-lg transition-colors flex items-center justify-center" type="button"><span class="material-symbols-outlined text-[20px]">search</span></button><button aria-label="Telemetry Notifications" class="p-2 text-on-surface-variant hover:text-on-surface hover:bg-surface-container rounded-lg transition-colors relative flex items-center justify-center" type="button"><span class="material-symbols-outlined text-[20px]">notifications</span><span class="absolute top-1.5 right-1.5 w-2 h-2 rounded-full bg-tertiary"></span></button><a class="hidden sm:inline-flex items-center gap-space-xs px-3 py-1.5 rounded-lg bg-surface-container-high hover:bg-surface-variant text-on-surface font-label-md text-label-md transition-colors" data-path="researcher-portal-login" href="#"><span class="material-symbols-outlined text-[16px]">lock_open</span><span>Researcher Portal</span></a><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="w-full pt-24 bg-surface min-h-[calc(100vh-24rem)]"><div class="flex flex-col w-full">
+<!-- Editorial Breadcrumb & Hero Masthead -->
+<section class="relative w-full bg-surface-container-low px-6 py-12 md:py-16">
+<div class="max-w-7xl mx-auto flex flex-col gap-8">
+<!-- Breadcrumb Bar & Identity Tag -->
+<div class="flex flex-wrap items-center justify-between gap-4">
+<nav aria-label="Breadcrumbs" class="flex items-center gap-2 font-label-md text-label-md text-secondary">
+<a class="hover:text-primary transition-colors" data-path="explore" href="#">Home</a>
+<span class="material-symbols-outlined text-[14px] text-outline-variant">chevron_right</span>
+<a class="hover:text-primary transition-colors" data-path="learn" href="#">Learn</a>
+<span class="material-symbols-outlined text-[14px] text-outline-variant">chevron_right</span>
+<span class="text-on-surface font-semibold">Smart Polar Education Hub</span>
+</nav>
+<div class="flex items-center gap-2 bg-surface-container-lowest px-3 py-1 rounded-full shadow-sm text-secondary font-label-sm text-label-sm uppercase tracking-wider">
+<span class="w-2 h-2 rounded-full bg-tertiary"></span>
+<span>NCPOR Academic Outreach Directorate • 2025 Cycle</span>
+</div>
+</div>
+<!-- Masthead Split Layout -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-end">
+<div class="lg:col-span-8 flex flex-col gap-5">
+<span class="font-label-md text-label-md uppercase tracking-widest text-primary font-bold">Academic Open Access Initiative</span>
+<h1 class="font-display-xl text-display-xl text-on-surface font-normal leading-[1.08] tracking-tight">
+            Deciphering the Cryosphere: Polar Science Curriculum &amp; Educator Hub
+          </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-3xl leading-relaxed">
+            The National Centre for Polar and Ocean Research (NCPOR) delivers primary-source empirical datasets, field telemetry simulators, and structured classroom curricula. Aligned with CBSE, ICSE, and international Earth System Science standards for educators and secondary-to-undergraduate investigators.
+          </p>
+<div class="flex flex-wrap items-center gap-3 pt-2 font-label-sm text-label-sm text-on-surface-variant">
+<span class="px-2.5 py-1 rounded bg-surface-container-high font-medium">CBSE XII Environmental Geosciences</span>
+<span class="px-2.5 py-1 rounded bg-surface-container-high font-medium">ICSE Earth Systems Module</span>
+<span class="px-2.5 py-1 rounded bg-surface-container-high font-medium">WCRP Polar Climate Model Standards</span>
+</div>
+</div>
+<!-- Atmospheric Micro Imagery Callout -->
+<div class="lg:col-span-4 flex flex-col justify-end">
+<div class="relative overflow-hidden rounded-xl shadow-md bg-inverse-surface text-inverse-on-surface p-5">
+<div class="absolute inset-0 opacity-25 bg-cover bg-center" data-alt="High-contrast aerial photograph of an Antarctic ice sheet deep drilling camp with snowmobiles, drilling rigs, and meteorological sensors at sunset under sharp polar twilight illumination." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAR_6e1qe7M1tt6jDm9nnNMAVUSo5CY0jNeg5VmdvACWKKpZmrqu9rFr7M2GkIs1CA7kX6o52wzBk_JMtJ5ibSqdVF6cbG9nVzI1c8tQkPFQmizR7M5S74IT9cZ_TEwCNAmoxxjKoQMrDUVujowMho5mQTZX7ijHcyUIbvjOnDe2hLIHJFVmeg_lsdVbep16rtVgHsU0IoCwaIA6NyrsZjkcsQyNjajb5CTqzgi-ulmudHqP7BPjXEY')"></div>
+<div class="relative z-10 flex flex-col gap-3">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-primary-fixed-dim">Field Observation Drill Log</span>
+<span class="material-symbols-outlined text-tertiary-fixed text-[18px]">satellite_alt</span>
+</div>
+<p class="font-headline-sm text-headline-sm font-light text-surface-container-lowest">Borehole IND-24 • 70°46′S</p>
+<p class="font-body-sm text-body-sm text-surface-variant">Continuous core extraction active at 412m depth. Ice layering reveals mid-Holocene atmospheric particulate shifts.</p>
+<div class="pt-2 flex items-center gap-2 font-data-tabular text-data-tabular text-tertiary-fixed">
+<span class="w-1.5 h-1.5 rounded-full bg-tertiary-fixed animate-ping"></span>
+<span>Active Core Lab Streaming to Node 04</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Institutional Metrics Bar -->
+<div class="grid grid-cols-2 lg:grid-cols-4 gap-4 pt-4">
+<div class="bg-surface-container-lowest p-5 rounded-xl shadow-sm flex flex-col gap-1">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary">Instructional Modules</span>
+<span class="material-symbols-outlined text-primary text-[20px]">account_tree</span>
+</div>
+<span class="font-headline-lg text-headline-lg font-bold text-on-surface">18</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Structured Learning Pathways</span>
+</div>
+<div class="bg-surface-container-lowest p-5 rounded-xl shadow-sm flex flex-col gap-1">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary">Practicum Material</span>
+<span class="material-symbols-outlined text-primary text-[20px]">assignment</span>
+</div>
+<span class="font-headline-lg text-headline-lg font-bold text-on-surface">64</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Downloadable Classroom Lab Sheets</span>
+</div>
+<div class="bg-surface-container-lowest p-5 rounded-xl shadow-sm flex flex-col gap-1">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary">Lexical Database</span>
+<span class="material-symbols-outlined text-primary text-[20px]">menu_book</span>
+</div>
+<span class="font-headline-lg text-headline-lg font-bold text-on-surface">420</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Illustrated Peer-Reviewed Terms</span>
+</div>
+<div class="bg-surface-container-lowest p-5 rounded-xl shadow-sm flex flex-col gap-1">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary">Direct Research Grants</span>
+<span class="material-symbols-outlined text-tertiary text-[20px]">school</span>
+</div>
+<span class="font-headline-lg text-headline-lg font-bold text-primary">03</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Active Student Fellowships Open</span>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 1: Interactive Learning-Path Cards for Students -->
+<section class="w-full max-w-7xl mx-auto px-6 py-16 flex flex-col gap-10">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+<div class="flex flex-col gap-2">
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-primary font-bold">Primary Knowledge Pipelines</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface font-medium">Curated Student Investigation Tracks</h2>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-2xl">
+          Modular self-guided coursework combining authentic polar expedition fieldwork logs, telemetry readings, and numerical models.
+        </p>
+</div>
+<div class="flex items-center gap-2">
+<span class="font-label-sm text-label-sm text-secondary uppercase font-semibold">Track Tier:</span>
+<button class="px-3 py-1.5 rounded-lg bg-surface-container-high text-on-surface font-label-sm text-label-sm font-semibold hover:bg-surface-variant transition-colors" type="button">All Levels</button>
+<button class="px-3 py-1.5 rounded-lg bg-surface-container text-secondary font-label-sm text-label-sm hover:text-on-surface hover:bg-surface-container-high transition-colors" type="button">Undergrad</button>
+<button class="px-3 py-1.5 rounded-lg bg-surface-container text-secondary font-label-sm text-label-sm hover:text-on-surface hover:bg-surface-container-high transition-colors" type="button">Advanced</button>
+</div>
+</div>
+<!-- 4 Rich Path Cards -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<!-- Card 1 -->
+<article class="bg-surface-container-lowest rounded-xl shadow-sm hover:shadow-md transition-shadow flex flex-col overflow-hidden">
+<div class="relative h-48 w-full bg-cover bg-center overflow-hidden" data-alt="Close-up cross section of a pristine cylindrical polar ice core sample with illuminated micro-bubbles and alternating pale-blue stratigraphic layers on an inspection tray." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuB2J7RYdkAILwKG2G1lf-Cx3uwVr6srp9uDZtKFc_df48tdeozyAOlYI70c550vTnzHkF-htLPFBQp624MX0o-AVT05POXDjsoZLlLWdgRSx7WrZDJV-b2tfC6iULB-J___iwv1VoI88erBsSCVytK3t-oHGUExkAXVy4tNnf19ULbiRhoNWvKLCTCihaomtqQDSAWry56CS575Y8LEnlBHJjvO81xNHnEb3K_g91wq67veA_ZmqnVD')">
+<div class="absolute inset-0 bg-gradient-to-t from-inverse-surface via-inverse-surface/40 to-transparent"></div>
+<div class="absolute top-4 left-4 flex gap-2">
+<span class="px-2.5 py-1 rounded bg-inverse-surface/90 text-primary-fixed-dim font-label-sm text-label-sm font-semibold uppercase tracking-wider backdrop-blur-sm">
+              Intermediate • UG Year 1-2
+            </span>
+</div>
+<div class="absolute bottom-4 left-4 right-4 flex justify-between items-end text-inverse-on-surface">
+<span class="font-label-sm text-label-sm text-surface-container-high flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px] text-tertiary-fixed">view_in_ar</span> 3D Borehole Simulator Included
+            </span>
+<span class="font-data-tabular text-data-tabular text-surface-variant font-medium">6 Modules • ~14 Hrs</span>
+</div>
+</div>
+<div class="p-6 flex flex-col flex-1 justify-between gap-6">
+<div class="flex flex-col gap-3">
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-semibold hover:text-primary transition-colors">
+              Ice Core Paleoclimatology: Reading Earth’s 800,000-Year Climate Memory
+            </h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+              Investigate greenhouse gas entrapment inside deep Antarctic firn strata. Decode δ18O isotopic proxies, volcanic ash horizons, and Milankovitch cycles directly via the National Ice Core Laboratory database.
+            </p>
+<div class="flex flex-wrap gap-2 pt-1 font-label-sm text-label-sm text-secondary">
+<span class="px-2 py-0.5 rounded bg-surface-container">Deuterium Excess (δD)</span>
+<span class="px-2 py-0.5 rounded bg-surface-container">CFA Spectroscopy</span>
+<span class="px-2 py-0.5 rounded bg-surface-container">Dome C Correlation</span>
+</div>
+</div>
+<div class="flex flex-col gap-4">
+<div class="flex flex-col gap-1.5">
+<div class="flex justify-between items-center font-label-sm text-label-sm">
+<span class="text-secondary font-medium">Cohort Completion Rate</span>
+<span class="text-on-surface font-semibold">78% Enrolled</span>
+</div>
+<div class="w-full bg-surface-container-high rounded-full h-2 overflow-hidden">
+<div class="bg-primary h-full rounded-full" style="width: 78%;"></div>
+</div>
+</div>
+<div class="flex items-center justify-between pt-2">
+<a class="font-label-md text-label-md text-primary hover:text-surface-tint font-semibold flex items-center gap-1" data-path="repository" href="#">
+                View Syllabus Outline <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+<button class="px-4 py-2.5 rounded-lg bg-primary hover:bg-surface-tint text-on-primary font-label-md text-label-md font-semibold transition-colors flex items-center gap-1.5 shadow-sm" type="button">
+<span>Start Pathway</span>
+<span class="material-symbols-outlined text-[16px]">play_arrow</span>
+</button>
+</div>
+</div>
+</div>
+</article>
+<!-- Card 2 -->
+<article class="bg-surface-container-lowest rounded-xl shadow-sm hover:shadow-md transition-shadow flex flex-col overflow-hidden">
+<div class="relative h-48 w-full bg-cover bg-center overflow-hidden" data-alt="High Arctic research outpost in Ny-Alesund Svalbard under pale morning light with atmospheric LIDAR laser beam firing vertical emerald ray into the stratospheric sky." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDQmCWM13Ja76pWddrQ7A9nuShL6eLOgHZJZt9HzTCC5tcgabJFsKYdkH6UHe4AV3W_zZeLWZ9CSkBwVuxtvqqttU-QfPekLU80Oey8gGc_6MSYvsrcqIwAAJ3FLECFVTMe0I2K6-XaojTWbtFfTcmtKtK1vk-nlqUBBWQyd36BBCI7qy90o6Uyzm2YmLF5WJJAQtBOZSWntM5b7IGiIirGaCwmux2lc75OIGmSvfh0vfJfkT04N3P_')">
+<div class="absolute inset-0 bg-gradient-to-t from-inverse-surface via-inverse-surface/40 to-transparent"></div>
+<div class="absolute top-4 left-4 flex gap-2">
+<span class="px-2.5 py-1 rounded bg-inverse-surface/90 text-primary-fixed-dim font-label-sm text-label-sm font-semibold uppercase tracking-wider backdrop-blur-sm">
+              Beginner • Senior Secondary (Grades 10-12)
+            </span>
+</div>
+<div class="absolute bottom-4 left-4 right-4 flex justify-between items-end text-inverse-on-surface">
+<span class="font-label-sm text-label-sm text-surface-container-high flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px] text-tertiary-fixed">lab_profile</span> Himadri Station Field Logs
+            </span>
+<span class="font-data-tabular text-data-tabular text-surface-variant font-medium">4 Modules • ~8 Hrs</span>
+</div>
+</div>
+<div class="p-6 flex flex-col flex-1 justify-between gap-6">
+<div class="flex flex-col gap-3">
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-semibold hover:text-primary transition-colors">
+              Polar Atmospheric Chemistry &amp; The Antarctic Ozone Hole Recovery
+            </h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+              Study the catalytic destruction of stratospheric ozone over Queen Maud Land. Compare historical Dobson Spectrophotometer telemetry with ongoing Montreal Protocol recovery metrics.
+            </p>
+<div class="flex flex-wrap gap-2 pt-1 font-label-sm text-label-sm text-secondary">
+<span class="px-2 py-0.5 rounded bg-surface-container">Polar Stratospheric Clouds (PSCs)</span>
+<span class="px-2 py-0.5 rounded bg-surface-container">Dobson Units</span>
+<span class="px-2 py-0.5 rounded bg-surface-container">Vortex Isolation</span>
+</div>
+</div>
+<div class="flex flex-col gap-4">
+<div class="flex flex-col gap-1.5">
+<div class="flex justify-between items-center font-label-sm text-label-sm">
+<span class="text-secondary font-medium">Cohort Completion Rate</span>
+<span class="text-on-surface font-semibold">92% Enrolled</span>
+</div>
+<div class="w-full bg-surface-container-high rounded-full h-2 overflow-hidden">
+<div class="bg-primary h-full rounded-full" style="width: 92%;"></div>
+</div>
+</div>
+<div class="flex items-center justify-between pt-2">
+<a class="font-label-md text-label-md text-primary hover:text-surface-tint font-semibold flex items-center gap-1" data-path="repository" href="#">
+                View Syllabus Outline <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+<button class="px-4 py-2.5 rounded-lg bg-primary hover:bg-surface-tint text-on-primary font-label-md text-label-md font-semibold transition-colors flex items-center gap-1.5 shadow-sm" type="button">
+<span>Start Pathway</span>
+<span class="material-symbols-outlined text-[16px]">play_arrow</span>
+</button>
+</div>
+</div>
+</div>
+</article>
+<!-- Card 3 -->
+<article class="bg-surface-container-lowest rounded-xl shadow-sm hover:shadow-md transition-shadow flex flex-col overflow-hidden">
+<div class="relative h-48 w-full bg-cover bg-center overflow-hidden" data-alt="Dramatic tabular iceberg wall fracturing from the edge of the Amery ice shelf into the deep navy Southern Ocean with massive crevasses and blue meltwater pools." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuARAG0QKsnlu566w0K6iarvUfIUQZKey8qpESSPXgBYikXLQGAm9m1yjKnNghHp32iZOkfkbvMnJKFgr6-PF83FoyYgB4rsPaMElnuC7BbrvYb-hXIsJF8uJskq930hfoUjVxTTXrH2CX-RypG2EfQr__NslImoIdbQl6ShC8p5S6DjhFKKEQ-gOt0LY7fo_7YIcJSmoKERUYW9BTS0jEj-e8w3_DRv5iYTau0WxlwQ-r0YTU5UqjMs')">
+<div class="absolute inset-0 bg-gradient-to-t from-inverse-surface via-inverse-surface/40 to-transparent"></div>
+<div class="absolute top-4 left-4 flex gap-2">
+<span class="px-2.5 py-1 rounded bg-inverse-surface/90 text-primary-fixed-dim font-label-sm text-label-sm font-semibold uppercase tracking-wider backdrop-blur-sm">
+              Advanced Research • UG / Postgrad
+            </span>
+</div>
+<div class="absolute bottom-4 left-4 right-4 flex justify-between items-end text-inverse-on-surface">
+<span class="font-label-sm text-label-sm text-surface-container-high flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px] text-tertiary-fixed">radar</span> Amery Ice Shelf Radar Datasets
+            </span>
+<span class="font-data-tabular text-data-tabular text-surface-variant font-medium">8 Modules • ~22 Hrs</span>
+</div>
+</div>
+<div class="p-6 flex flex-col flex-1 justify-between gap-6">
+<div class="flex flex-col gap-3">
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-semibold hover:text-primary transition-colors">
+              Glacier Dynamics &amp; Ice Shelf Calving: Physics of the Cryosphere
+            </h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+              Examine Glen’s Flow Law, basal sliding friction coefficients, and grounding line retreat models using Sentinel-1 InSAR interferometry and field GPS ground-truthing lines from Bharati Base.
+            </p>
+<div class="flex flex-wrap gap-2 pt-1 font-label-sm text-label-sm text-secondary">
+<span class="px-2 py-0.5 rounded bg-surface-container">Grounding Line Migration</span>
+<span class="px-2 py-0.5 rounded bg-surface-container">Hydrofracture Mechanics</span>
+<span class="px-2 py-0.5 rounded bg-surface-container">InSAR Strain Maps</span>
+</div>
+</div>
+<div class="flex flex-col gap-4">
+<div class="flex flex-col gap-1.5">
+<div class="flex justify-between items-center font-label-sm text-label-sm">
+<span class="text-secondary font-medium">Cohort Completion Rate</span>
+<span class="text-on-surface font-semibold">64% Enrolled</span>
+</div>
+<div class="w-full bg-surface-container-high rounded-full h-2 overflow-hidden">
+<div class="bg-primary h-full rounded-full" style="width: 64%;"></div>
+</div>
+</div>
+<div class="flex items-center justify-between pt-2">
+<a class="font-label-md text-label-md text-primary hover:text-surface-tint font-semibold flex items-center gap-1" data-path="repository" href="#">
+                View Syllabus Outline <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+<button class="px-4 py-2.5 rounded-lg bg-primary hover:bg-surface-tint text-on-primary font-label-md text-label-md font-semibold transition-colors flex items-center gap-1.5 shadow-sm" type="button">
+<span>Start Pathway</span>
+<span class="material-symbols-outlined text-[16px]">play_arrow</span>
+</button>
+</div>
+</div>
+</div>
+</article>
+<!-- Card 4 -->
+<article class="bg-surface-container-lowest rounded-xl shadow-sm hover:shadow-md transition-shadow flex flex-col overflow-hidden">
+<div class="relative h-48 w-full bg-cover bg-center overflow-hidden" data-alt="Fluorescence microscopy of vibrant cyanobacteria and psychrophilic microbial mats under subzero saline water isolated from an Antarctic oasis freshwater lakebed." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDte1PQdNmwtLACkkW7cWSPM_CKKD833E-GGzrUedkk9GHFpbHKD84jJdKsnyx4ZogoRBkeANfJ__rbgHmnpksYBxL-oafQI-Bk6PMKupcQHiJfmwg7LhYC6W78h5aKV5rCR0fvt4xOdsuk1hsNc1MuSqVEIgD195nkl3mcuGTHGGHTkL4VrPj6w_KCYAPRqC6CFdQF_cEHfiOgvGHAPaFlZVJssUO7KOq7IOBs154sb9knoFPkh1JM')">
+<div class="absolute inset-0 bg-gradient-to-t from-inverse-surface via-inverse-surface/40 to-transparent"></div>
+<div class="absolute top-4 left-4 flex gap-2">
+<span class="px-2.5 py-1 rounded bg-inverse-surface/90 text-primary-fixed-dim font-label-sm text-label-sm font-semibold uppercase tracking-wider backdrop-blur-sm">
+              Intermediate • UG Life Sciences
+            </span>
+</div>
+<div class="absolute bottom-4 left-4 right-4 flex justify-between items-end text-inverse-on-surface">
+<span class="font-label-sm text-label-sm text-surface-container-high flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px] text-tertiary-fixed">water_drop</span> Lake Priyadarshini Telemetry
+            </span>
+<span class="font-data-tabular text-data-tabular text-surface-variant font-medium">5 Modules • ~10 Hrs</span>
+</div>
+</div>
+<div class="p-6 flex flex-col flex-1 justify-between gap-6">
+<div class="flex flex-col gap-3">
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-semibold hover:text-primary transition-colors">
+              High-Latitude Extremophile Biology &amp; Subglacial Lake Ecosystems
+            </h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+              Unpack metabolic survival adaptations of psychrophilic bacteria and tardigrades in the Schirmacher Oasis. Model astrobiological analogs for Europa and Enceladus oceans using real bio-probe telemetry.
+            </p>
+<div class="flex flex-wrap gap-2 pt-1 font-label-sm text-label-sm text-secondary">
+<span class="px-2 py-0.5 rounded bg-surface-container">Cold-Active Enzymes</span>
+<span class="px-2 py-0.5 rounded bg-surface-container">Endolith Communities</span>
+<span class="px-2 py-0.5 rounded bg-surface-container">Astrobiology Analog</span>
+</div>
+</div>
+<div class="flex flex-col gap-4">
+<div class="flex flex-col gap-1.5">
+<div class="flex justify-between items-center font-label-sm text-label-sm">
+<span class="text-secondary font-medium">Cohort Completion Rate</span>
+<span class="text-on-surface font-semibold">84% Enrolled</span>
+</div>
+<div class="w-full bg-surface-container-high rounded-full h-2 overflow-hidden">
+<div class="bg-primary h-full rounded-full" style="width: 84%;"></div>
+</div>
+</div>
+<div class="flex items-center justify-between pt-2">
+<a class="font-label-md text-label-md text-primary hover:text-surface-tint font-semibold flex items-center gap-1" data-path="repository" href="#">
+                View Syllabus Outline <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+<button class="px-4 py-2.5 rounded-lg bg-primary hover:bg-surface-tint text-on-primary font-label-md text-label-md font-semibold transition-colors flex items-center gap-1.5 shadow-sm" type="button">
+<span>Start Pathway</span>
+<span class="material-symbols-outlined text-[16px]">play_arrow</span>
+</button>
+</div>
+</div>
+</div>
+</article>
+</div>
+</section>
+<!-- SECTION 2: Teacher Resources & Classroom Lab Sheets (Downloadable) -->
+<section class="w-full bg-surface-container py-16">
+<div class="max-w-7xl mx-auto px-6 flex flex-col gap-10">
+<!-- Section Header & Filter Controls -->
+<div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6">
+<div class="flex flex-col gap-2">
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-primary font-bold">Classroom Practicum Registry</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface font-medium">Teacher Resources &amp; Downloadable Lab Kits</h2>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-2xl">
+            Complete empirical laboratory packs including student measurement protocols, teacher answer rubrics, and authentic CSV polar instrument outputs.
+          </p>
+</div>
+<!-- Grade Tier and Subject Selectors -->
+<div class="flex flex-wrap items-center gap-2">
+<div class="flex items-center bg-surface-container-lowest p-1 rounded-lg shadow-sm">
+<button class="px-3 py-1.5 rounded bg-primary text-on-primary font-label-sm text-label-sm font-semibold" type="button">All Tiers</button>
+<button class="px-3 py-1.5 rounded text-on-surface-variant hover:text-on-surface font-label-sm text-label-sm" type="button">Middle School</button>
+<button class="px-3 py-1.5 rounded text-on-surface-variant hover:text-on-surface font-label-sm text-label-sm" type="button">High School (9-12)</button>
+<button class="px-3 py-1.5 rounded text-on-surface-variant hover:text-on-surface font-label-sm text-label-sm" type="button">College / Univ</button>
+</div>
+</div>
+</div>
+<!-- Resource Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<!-- Resource 1 -->
+<div class="bg-surface-container-lowest p-6 rounded-xl shadow-sm flex flex-col justify-between gap-5">
+<div class="flex flex-col gap-3">
+<div class="flex items-center justify-between">
+<span class="px-2.5 py-1 rounded bg-secondary-container text-on-secondary-container font-label-sm text-label-sm font-semibold uppercase">
+                CBSE Grade 11-12 Physics &amp; Geog
+              </span>
+<span class="font-data-tabular text-data-tabular text-secondary flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">picture_as_pdf</span> PDF + CSV • 4.8 MB
+              </span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-semibold">
+              Borehole Firn Density &amp; Core Layering Lab Activity Pack
+            </h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+              Students graph hydrostatic pressure versus snow-to-ice densification using raw measurements from Maitri’s 2023 borehole expedition. Includes mathematical derivation of bubble close-off depth.
+            </p>
+<div class="bg-surface-container-low p-3 rounded-lg flex items-center justify-between font-label-sm text-label-sm text-on-surface-variant">
+<span>Kit includes: Teacher Rubric, 4-Page Student Protocol, 120-Row Density Dataset</span>
+<span class="text-tertiary font-semibold">SCAR-Accredited</span>
+</div>
+</div>
+<div class="flex items-center justify-between pt-2">
+<button class="px-3 py-2 rounded-lg text-primary hover:bg-surface-container-low font-label-md text-label-md font-semibold transition-colors flex items-center gap-1" type="button">
+<span class="material-symbols-outlined text-[18px]">visibility</span>
+<span>Preview Sheet</span>
+</button>
+<button class="px-4 py-2 rounded-lg bg-surface-container-high hover:bg-surface-variant text-on-surface font-label-md text-label-md font-semibold transition-colors flex items-center gap-1.5 shadow-sm" type="button">
+<span class="material-symbols-outlined text-[18px]">download</span>
+<span>Download Lab Pack</span>
+</button>
+</div>
+</div>
+<!-- Resource 2 -->
+<div class="bg-surface-container-lowest p-6 rounded-xl shadow-sm flex flex-col justify-between gap-5">
+<div class="flex flex-col gap-3">
+<div class="flex items-center justify-between">
+<span class="px-2.5 py-1 rounded bg-secondary-container text-on-secondary-container font-label-sm text-label-sm font-semibold uppercase">
+                ICSE Grade 10-12 Meteorology
+              </span>
+<span class="font-data-tabular text-data-tabular text-secondary flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">picture_as_pdf</span> PDF + XLS • 3.2 MB
+              </span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-semibold">
+              Antarctic Automatic Weather Station (AWS) Telemetry Calculation Worksheet
+            </h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+              Provides raw hourly solar irradiance, relative humidity, and katabatic wind data from Bharati Base during winter transition. Teaches adiabatic cooling and wind-chill indices.
+            </p>
+<div class="bg-surface-container-low p-3 rounded-lg flex items-center justify-between font-label-sm text-label-sm text-on-surface-variant">
+<span>Kit includes: Sensor Calibration Notes, Hourly Data Stream, Vector Graphing Key</span>
+<span class="text-tertiary font-semibold">WMO Compliant</span>
+</div>
+</div>
+<div class="flex items-center justify-between pt-2">
+<button class="px-3 py-2 rounded-lg text-primary hover:bg-surface-container-low font-label-md text-label-md font-semibold transition-colors flex items-center gap-1" type="button">
+<span class="material-symbols-outlined text-[18px]">visibility</span>
+<span>Preview Sheet</span>
+</button>
+<button class="px-4 py-2 rounded-lg bg-surface-container-high hover:bg-surface-variant text-on-surface font-label-md text-label-md font-semibold transition-colors flex items-center gap-1.5 shadow-sm" type="button">
+<span class="material-symbols-outlined text-[18px]">download</span>
+<span>Download Lab Pack</span>
+</button>
+</div>
+</div>
+<!-- Resource 3 -->
+<div class="bg-surface-container-lowest p-6 rounded-xl shadow-sm flex flex-col justify-between gap-5">
+<div class="flex flex-col gap-3">
+<div class="flex items-center justify-between">
+<span class="px-2.5 py-1 rounded bg-secondary-container text-on-secondary-container font-label-sm text-label-sm font-semibold uppercase">
+                College / Undergraduate Research
+              </span>
+<span class="font-data-tabular text-data-tabular text-secondary flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">picture_as_pdf</span> PDF Guide • 7.1 MB
+              </span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-semibold">
+              Microplastics in Svalbard Fjord Snow: Hands-on Filter Protocol Guide
+            </h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+              Standard operating procedure for vacuum filtration of surface snow samples collected around Kongsfjorden near Himadri Station. Details Raman spectroscopy spectral comparison tables.
+            </p>
+<div class="bg-surface-container-low p-3 rounded-lg flex items-center justify-between font-label-sm text-label-sm text-on-surface-variant">
+<span>Kit includes: Contamination Control Checklist, Polymer Library, Statistical R-Script</span>
+<span class="text-tertiary font-semibold">Arctic Council Node</span>
+</div>
+</div>
+<div class="flex items-center justify-between pt-2">
+<button class="px-3 py-2 rounded-lg text-primary hover:bg-surface-container-low font-label-md text-label-md font-semibold transition-colors flex items-center gap-1" type="button">
+<span class="material-symbols-outlined text-[18px]">visibility</span>
+<span>Preview Sheet</span>
+</button>
+<button class="px-4 py-2 rounded-lg bg-surface-container-high hover:bg-surface-variant text-on-surface font-label-md text-label-md font-semibold transition-colors flex items-center gap-1.5 shadow-sm" type="button">
+<span class="material-symbols-outlined text-[18px]">download</span>
+<span>Download Lab Pack</span>
+</button>
+</div>
+</div>
+<!-- Resource 4 -->
+<div class="bg-surface-container-lowest p-6 rounded-xl shadow-sm flex flex-col justify-between gap-5">
+<div class="flex flex-col gap-3">
+<div class="flex items-center justify-between">
+<span class="px-2.5 py-1 rounded bg-secondary-container text-on-secondary-container font-label-sm text-label-sm font-semibold uppercase">
+                Grade 11 – Undergrad Oceanography
+              </span>
+<span class="font-data-tabular text-data-tabular text-secondary flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">picture_as_pdf</span> PDF + NetCDF • 5.4 MB
+              </span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-semibold">
+              Prydz Bay Ocean Circulation &amp; Salinity Density Mapping Exercise
+            </h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+              Calculate Antarctic Bottom Water (AABW) formation rates through CTD rosette profiler logs in coastal polynyas. Illustrates thermohaline conveyor dynamics for advanced students.
+            </p>
+<div class="bg-surface-container-low p-3 rounded-lg flex items-center justify-between font-label-sm text-label-sm text-on-surface-variant">
+<span>Kit includes: T-S Diagram Grid, Bathymetry Basemap, Sagar Kanya Cruise Logs</span>
+<span class="text-tertiary font-semibold">MoES Primary Data</span>
+</div>
+</div>
+<div class="flex items-center justify-between pt-2">
+<button class="px-3 py-2 rounded-lg text-primary hover:bg-surface-container-low font-label-md text-label-md font-semibold transition-colors flex items-center gap-1" type="button">
+<span class="material-symbols-outlined text-[18px]">visibility</span>
+<span>Preview Sheet</span>
+</button>
+<button class="px-4 py-2 rounded-lg bg-surface-container-high hover:bg-surface-variant text-on-surface font-label-md text-label-md font-semibold transition-colors flex items-center gap-1.5 shadow-sm" type="button">
+<span class="material-symbols-outlined text-[18px]">download</span>
+<span>Download Lab Pack</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Educator Grant Banner -->
+<div class="bg-surface-container-lowest p-6 rounded-xl shadow-sm flex flex-col md:flex-row items-center justify-between gap-6">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-xl bg-secondary-container flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-primary text-[28px]">biotech</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-lg text-label-lg font-semibold text-on-surface">Need Certified Ice Core Thin-Section Replicas for Your School?</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">NCPOR provides calibrated resin core cast sets to registered Indian educational institutions without charge.</span>
+</div>
+</div>
+<button class="px-5 py-2.5 rounded-lg bg-primary hover:bg-surface-tint text-on-primary font-label-md text-label-md font-semibold transition-colors shrink-0 shadow-sm" type="button">
+          Apply for Specimen Loan
+        </button>
+</div>
+</div>
+</section>
+<!-- SECTION 3: Searchable Polar Science Glossary -->
+<section class="w-full max-w-7xl mx-auto px-6 py-16 flex flex-col gap-10">
+<div class="flex flex-col gap-3">
+<div class="flex items-center gap-2">
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-primary font-bold">Lexicon of High Latitudes</span>
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+<span class="font-label-sm text-label-sm text-secondary font-medium">Standard SCAR &amp; WMO Terminology</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface font-medium">Searchable Polar Science Glossary</h2>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-3xl">
+        Empirical definitions, glaciological contexts, and observational methodologies curated directly by polar researchers at Bharati, Maitri, and Himadri stations.
+      </p>
+</div>
+<!-- Live Search & Alphabet Selector -->
+<div class="flex flex-col gap-4">
+<div class="relative w-full">
+<div class="absolute inset-y-0 left-0 pl-4 flex items-center pointer-events-none text-outline">
+<span class="material-symbols-outlined text-[22px]">search</span>
+</div>
+<input class="w-full pl-12 pr-4 py-3.5 rounded-xl bg-surface-container-lowest text-on-surface shadow-sm font-body-md text-body-md placeholder:text-outline focus:outline-none focus:ring-2 focus:ring-primary-container" id="glossary-search" placeholder="Search 420+ polar scientific definitions, e.g. Firn, Albedo, Katabatic, Sastrugi, Cryoconite..." type="text"/>
+<div class="absolute inset-y-0 right-0 pr-4 flex items-center">
+<span class="font-data-tabular text-data-tabular text-secondary bg-surface-container-low px-2 py-1 rounded">420 indexed</span>
+</div>
+</div>
+<!-- Alphabetical Index Selector -->
+<div class="flex flex-wrap items-center justify-between gap-1 bg-surface-container-low p-2 rounded-xl">
+<button class="letter-filter active-filter px-2.5 py-1 rounded font-label-sm text-label-sm font-semibold bg-primary text-on-primary" type="button">ALL</button>
+<button class="letter-filter px-2 py-1 rounded font-label-sm text-label-sm font-medium text-secondary hover:text-on-surface hover:bg-surface-container-high transition-colors" type="button">A</button>
+<button class="letter-filter px-2 py-1 rounded font-label-sm text-label-sm font-medium text-secondary hover:text-on-surface hover:bg-surface-container-high transition-colors" type="button">B</button>
+<button class="letter-filter px-2 py-1 rounded font-label-sm text-label-sm font-medium text-secondary hover:text-on-surface hover:bg-surface-container-high transition-colors" type="button">C</button>
+<button class="letter-filter px-2 py-1 rounded font-label-sm text-label-sm font-medium text-secondary hover:text-on-surface hover:bg-surface-container-high transition-colors" type="button">D</button>
+<button class="letter-filter px-2 py-1 rounded font-label-sm text-label-sm font-medium text-secondary hover:text-on-surface hover:bg-surface-container-high transition-colors" type="button">E</button>
+<button class="letter-filter px-2 py-1 rounded font-label-sm text-label-sm font-semibold text-primary hover:bg-surface-container-high transition-colors" type="button">F</button>
+<button class="letter-filter px-2 py-1 rounded font-label-sm text-label-sm font-medium text-secondary hover:text-on-surface hover:bg-surface-container-high transition-colors" type="button">G</button>
+<button class="letter-filter px-2 py-1 rounded font-label-sm text-label-sm font-medium text-secondary hover:text-on-surface hover:bg-surface-container-high transition-colors" type="button">H</button>
+<button class="letter-filter px-2 py-1 rounded font-label-sm text-label-sm font-medium text-secondary hover:text-on-surface hover:bg-surface-container-high transition-colors" type="button">I</button>
+<button class="letter-filter px-2 py-1 rounded font-label-sm text-label-sm font-medium text-secondary hover:text-on-surface hover:bg-surface-container-high transition-colors" type="button">J</button>
+<button class="letter-filter px-2 py-1 rounded font-label-sm text-label-sm font-semibold text-primary hover:bg-surface-container-high transition-colors" type="button">K</button>
+<button class="letter-filter px-2 py-1 rounded font-label-sm text-label-sm font-medium text-secondary hover:text-on-surface hover:bg-surface-container-high transition-colors" type="button">L</button>
+<button class="letter-filter px-2 py-1 rounded font-label-sm text-label-sm font-medium text-secondary hover:text-on-surface hover:bg-surface-container-high transition-colors" type="button">M</button>
+<button class="letter-filter px-2 py-1 rounded font-label-sm text-label-sm font-medium text-secondary hover:text-on-surface hover:bg-surface-container-high transition-colors" type="button">N</button>
+<button class="letter-filter px-2 py-1 rounded font-label-sm text-label-sm font-medium text-secondary hover:text-on-surface hover:bg-surface-container-high transition-colors" type="button">O</button>
+<button class="letter-filter px-2 py-1 rounded font-label-sm text-label-sm font-medium text-secondary hover:text-on-surface hover:bg-surface-container-high transition-colors" type="button">P</button>
+<button class="letter-filter px-2 py-1 rounded font-label-sm text-label-sm font-medium text-secondary hover:text-on-surface hover:bg-surface-container-high transition-colors" type="button">Q</button>
+<button class="letter-filter px-2 py-1 rounded font-label-sm text-label-sm font-medium text-secondary hover:text-on-surface hover:bg-surface-container-high transition-colors" type="button">R</button>
+<button class="letter-filter px-2 py-1 rounded font-label-sm text-label-sm font-semibold text-primary hover:bg-surface-container-high transition-colors" type="button">S</button>
+<button class="letter-filter px-2 py-1 rounded font-label-sm text-label-sm font-medium text-secondary hover:text-on-surface hover:bg-surface-container-high transition-colors" type="button">T</button>
+<button class="letter-filter px-2 py-1 rounded font-label-sm text-label-sm font-medium text-secondary hover:text-on-surface hover:bg-surface-container-high transition-colors" type="button">U</button>
+<button class="letter-filter px-2 py-1 rounded font-label-sm text-label-sm font-medium text-secondary hover:text-on-surface hover:bg-surface-container-high transition-colors" type="button">V</button>
+<button class="letter-filter px-2 py-1 rounded font-label-sm text-label-sm font-medium text-secondary hover:text-on-surface hover:bg-surface-container-high transition-colors" type="button">W</button>
+<button class="letter-filter px-2 py-1 rounded font-label-sm text-label-sm font-medium text-secondary hover:text-on-surface hover:bg-surface-container-high transition-colors" type="button">X</button>
+<button class="letter-filter px-2 py-1 rounded font-label-sm text-label-sm font-medium text-secondary hover:text-on-surface hover:bg-surface-container-high transition-colors" type="button">Y</button>
+<button class="letter-filter px-2 py-1 rounded font-label-sm text-label-sm font-medium text-secondary hover:text-on-surface hover:bg-surface-container-high transition-colors" type="button">Z</button>
+</div>
+</div>
+<!-- Rich Glossary Cards Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6" id="glossary-grid">
+<!-- Entry 1 -->
+<article class="glossary-item bg-surface-container-lowest p-6 rounded-xl shadow-sm flex flex-col justify-between gap-4" data-term="Albedo Feedback">
+<div class="flex flex-col gap-2">
+<div class="flex items-baseline justify-between">
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-semibold">Albedo Feedback</h3>
+<span class="font-data-tabular text-data-tabular text-secondary">/æl‘bi:do/</span>
+</div>
+<span class="font-label-sm text-label-sm text-primary uppercase font-bold tracking-wider">Radiative Forcing • Cryosphere Physics</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+            The positive feedback loop in which a reduction in high-reflectivity polar ice coverage (α ∼ 0.85-0.90) exposes darker open sea water (α ∼ 0.06), which absorbs significantly more solar radiation, accelerating further melt.
+          </p>
+<div class="bg-surface-container-low p-2.5 rounded-lg flex flex-col gap-1 font-body-sm text-body-sm">
+<span class="text-secondary font-medium font-label-sm text-label-sm uppercase">NCPOR Field Context</span>
+<span class="text-on-surface">Measured at Himadri (Svalbard) using upward- and downward-looking Kipp &amp; Zonen CM21 pyranometers.</span>
+</div>
+</div>
+<div class="pt-2 flex items-center justify-between">
+<a class="font-label-sm text-label-sm text-primary hover:text-surface-tint font-semibold flex items-center gap-1" data-path="cryo-data-hub" href="#">
+            Linked NCPOR Datasets (14) <span class="material-symbols-outlined text-[14px]">arrow_outward</span>
+</a>
+<span class="font-label-sm text-label-sm text-outline">Ref: IPCC AR6</span>
+</div>
+</article>
+<!-- Entry 2 -->
+<article class="glossary-item bg-surface-container-lowest p-6 rounded-xl shadow-sm flex flex-col justify-between gap-4" data-term="Katabatic Wind">
+<div class="flex flex-col gap-2">
+<div class="flex items-baseline justify-between">
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-semibold">Katabatic Wind</h3>
+<span class="font-data-tabular text-data-tabular text-secondary">/„kætÉ‘bæt.ɪk/</span>
+</div>
+<span class="font-label-sm text-label-sm text-primary uppercase font-bold tracking-wider">Dynamic Boundary Layer Meteorology</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+            High-density drainage airflow generated by radiational surface cooling over elevated polar plateaus, forced downslope along topographic gradients under the influence of gravity and Coriolis deflection, regularly exceeding 100 knots.
+          </p>
+<div class="bg-surface-container-low p-2.5 rounded-lg flex flex-col gap-1 font-body-sm text-body-sm">
+<span class="text-secondary font-medium font-label-sm text-label-sm uppercase">NCPOR Field Context</span>
+<span class="text-on-surface">Continuous ultrasonic anemometer monitoring at Maitri Station on the Queen Maud Land margin.</span>
+</div>
+</div>
+<div class="pt-2 flex items-center justify-between">
+<a class="font-label-sm text-label-sm text-primary hover:text-surface-tint font-semibold flex items-center gap-1" data-path="cryo-data-hub" href="#">
+            Linked NCPOR Datasets (28) <span class="material-symbols-outlined text-[14px]">arrow_outward</span>
+</a>
+<span class="font-label-sm text-label-sm text-outline">Ref: WMO-No. 558</span>
+</div>
+</article>
+<!-- Entry 3 -->
+<article class="glossary-item bg-surface-container-lowest p-6 rounded-xl shadow-sm flex flex-col justify-between gap-4" data-term="Firnification">
+<div class="flex flex-col gap-2">
+<div class="flex items-baseline justify-between">
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-semibold">Firnification</h3>
+<span class="font-data-tabular text-data-tabular text-secondary">/fɪÉrnɪfɪ‘keɪÉ™n/</span>
+</div>
+<span class="font-label-sm text-label-sm text-primary uppercase font-bold tracking-wider">Glaciological Diagenesis</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+            The metamorphic process whereby newly fallen snow (density ∼ 50-200 kg/m³) sinters under overburden pressure into firn (400-820 kg/m³), and ultimately seals into impermeable glacial ice (density 830-917 kg/m³) entrapping fossil atmospheric air.
+          </p>
+<div class="bg-surface-container-low p-2.5 rounded-lg flex flex-col gap-1 font-body-sm text-body-sm">
+<span class="text-secondary font-medium font-label-sm text-label-sm uppercase">NCPOR Field Context</span>
+<span class="text-on-surface">Analyzed via automated X-ray micro-tomography at the National Ice Core Laboratory in Vasco da Gama, Goa.</span>
+</div>
+</div>
+<div class="pt-2 flex items-center justify-between">
+<a class="font-label-sm text-label-sm text-primary hover:text-surface-tint font-semibold flex items-center gap-1" data-path="cryo-data-hub" href="#">
+            Linked NCPOR Datasets (9) <span class="material-symbols-outlined text-[14px]">arrow_outward</span>
+</a>
+<span class="font-label-sm text-label-sm text-outline">Ref: IACS Standards</span>
+</div>
+</article>
+<!-- Entry 4 -->
+<article class="glossary-item bg-surface-container-lowest p-6 rounded-xl shadow-sm flex flex-col justify-between gap-4" data-term="Continuous Flow Analysis CFA">
+<div class="flex flex-col gap-2">
+<div class="flex items-baseline justify-between">
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-semibold">CFA (Continuous Flow Analysis)</h3>
+<span class="font-data-tabular text-data-tabular text-secondary">/si:•εf•eɪ/</span>
+</div>
+<span class="font-label-sm text-label-sm text-primary uppercase font-bold tracking-wider">Analytical Geochemistry</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+            High-resolution technique where ice core sticks are continuously melted down an isolated ceramic head, separating the uncontaminated inner core meltwater directly into mass spectrometers, conductivity cells, and laser absorption spectrometers.
+          </p>
+<div class="bg-surface-container-low p-2.5 rounded-lg flex flex-col gap-1 font-body-sm text-body-sm">
+<span class="text-secondary font-medium font-label-sm text-label-sm uppercase">NCPOR Field Context</span>
+<span class="text-on-surface">Primary instrumentation setup for Indian Antarctic Research Program core strata profiling.</span>
+</div>
+</div>
+<div class="pt-2 flex items-center justify-between">
+<a class="font-label-sm text-label-sm text-primary hover:text-surface-tint font-semibold flex items-center gap-1" data-path="cryo-data-hub" href="#">
+            Linked NCPOR Datasets (31) <span class="material-symbols-outlined text-[14px]">arrow_outward</span>
+</a>
+<span class="font-label-sm text-label-sm text-outline">Ref: J. Glaciology</span>
+</div>
+</article>
+<!-- Entry 5 -->
+<article class="glossary-item bg-surface-container-lowest p-6 rounded-xl shadow-sm flex flex-col justify-between gap-4" data-term="Sastrugi">
+<div class="flex flex-col gap-2">
+<div class="flex items-baseline justify-between">
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-semibold">Sastrugi</h3>
+<span class="font-data-tabular text-data-tabular text-secondary">/sæs‘tru:•γi:/</span>
+</div>
+<span class="font-label-sm text-label-sm text-primary uppercase font-bold tracking-wider">Cryo-Geomorphology</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+            Sharp, irregular longitudinal ridges formed on a snow surface by wind erosion and saltation deposition, oriented parallel to the prevailing wind vector. Severe sastrugi can exceed two metres in vertical relief.
+          </p>
+<div class="bg-surface-container-low p-2.5 rounded-lg flex flex-col gap-1 font-body-sm text-body-sm">
+<span class="text-secondary font-medium font-label-sm text-label-sm uppercase">NCPOR Field Context</span>
+<span class="text-on-surface">LiDAR terrain mapping conducted along Maitri–South Pole overland scientific traverse corridors.</span>
+</div>
+</div>
+<div class="pt-2 flex items-center justify-between">
+<a class="font-label-sm text-label-sm text-primary hover:text-surface-tint font-semibold flex items-center gap-1" data-path="cryo-data-hub" href="#">
+            Linked NCPOR Datasets (17) <span class="material-symbols-outlined text-[14px]">arrow_outward</span>
+</a>
+<span class="font-label-sm text-label-sm text-outline">Ref: Polar Traverse Log</span>
+</div>
+</article>
+<!-- Entry 6 -->
+<article class="glossary-item bg-surface-container-lowest p-6 rounded-xl shadow-sm flex flex-col justify-between gap-4" data-term="Cryoconite Holes">
+<div class="flex flex-col gap-2">
+<div class="flex items-baseline justify-between">
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-semibold">Cryoconite Holes</h3>
+<span class="font-data-tabular text-data-tabular text-secondary">/kraɪ‘ɒ•kÉ™•naɪt/</span>
+</div>
+<span class="font-label-sm text-label-sm text-primary uppercase font-bold tracking-wider">Microbial Cryo-Ecology</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+            Cylindrical melt-depressions formed on glacier ablation surfaces when windblown airborne dust, soot, and biogenic sediment darken the ice, lowering local albedo and melting downward into an isolated micro-aquatic habitat.
+          </p>
+<div class="bg-surface-container-low p-2.5 rounded-lg flex flex-col gap-1 font-body-sm text-body-sm">
+<span class="text-secondary font-medium font-label-sm text-label-sm uppercase">NCPOR Field Context</span>
+<span class="text-on-surface">Sampled on the Midtre Lovénbreen glacier during Himadri summer bio-geochemistry field sessions.</span>
+</div>
+</div>
+<div class="pt-2 flex items-center justify-between">
+<a class="font-label-sm text-label-sm text-primary hover:text-surface-tint font-semibold flex items-center gap-1" data-path="cryo-data-hub" href="#">
+            Linked NCPOR Datasets (22) <span class="material-symbols-outlined text-[14px]">arrow_outward</span>
+</a>
+<span class="font-label-sm text-label-sm text-outline">Ref: FEMS Micro Ecol</span>
+</div>
+</article>
+</div>
+</section>
+<!-- Interactive JavaScript for Live Glossary Search & Filter -->
+<script>
+    (function initGlossaryFilter() {
+      const searchInput = document.getElementById('glossary-search');
+      const items = document.querySelectorAll('.glossary-item');
+      const letterButtons = document.querySelectorAll('.letter-filter');
+
+      if (!searchInput || !items.length) return;
+
+      function filterGlossary() {
+        const query = searchInput.value.toLowerCase().trim();
+        items.forEach(card => {
+          const term = card.getAttribute('data-term') || '';
+          const text = card.textContent.toLowerCase();
+          const matches = text.includes(query) || term.toLowerCase().includes(query);
+          card.style.display = matches ? 'flex' : 'none';
+        });
+      }
+
+      searchInput.addEventListener('input', filterGlossary);
+
+      letterButtons.forEach(btn => {
+        btn.addEventListener('click', () => {
+          letterButtons.forEach(b => {
+            b.classList.remove('bg-primary', 'text-on-primary', 'font-semibold');
+            b.classList.add('text-secondary', 'font-medium');
+          });
+          btn.classList.add('bg-primary', 'text-on-primary', 'font-semibold');
+          btn.classList.remove('text-secondary', 'font-medium');
+
+          const letter = btn.textContent.trim().toUpperCase();
+          if (letter === 'ALL') {
+            searchInput.value = '';
+            filterGlossary();
+          } else {
+            searchInput.value = '';
+            items.forEach(card => {
+              const term = (card.getAttribute('data-term') || '').trim().toUpperCase();
+              card.style.display = term.startsWith(letter) ? 'flex' : 'none';
+            });
+          }
+        });
+      });
+    })();
+  </script>
+</div></main><footer class="w-full bg-surface-container-low text-on-surface"><div class="max-w-7xl mx-auto px-6 py-space-xl"><div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-space-xl"><div class="lg:col-span-2 flex flex-col gap-space-md"><div class="flex items-center gap-space-sm"><span class="font-headline-md text-headline-md font-bold text-primary">Anther<span class="text-secondary">XH</span></span><span class="font-label-sm text-label-sm uppercase px-2 py-0.5 rounded bg-surface-container-high text-on-surface-variant font-semibold">National Portal</span></div><p class="font-body-md text-body-md text-on-surface-variant max-w-md">National Centre for Polar and Ocean Research (NCPOR), an autonomous research institution under the Ministry of Earth Sciences (MoES), Government of India. Custodian of Indian Antarctic, Arctic, Southern Ocean, and Himalayan cryosphere investigations.</p><div class="flex flex-wrap gap-space-sm pt-space-xs font-label-sm text-label-sm text-secondary"><span class="px-2 py-1 bg-surface-container rounded">MoES Earth System Science Organization</span><span class="px-2 py-1 bg-surface-container rounded">WDC Paleoclimatology Node</span></div></div><div class="flex flex-col gap-space-sm"><h3 class="font-label-lg text-label-lg uppercase tracking-wider text-on-surface font-semibold">Research Hubs</h3><ul class="flex flex-col gap-space-xs font-body-sm text-body-sm text-on-surface-variant"><li><a class="hover:text-primary transition-colors" data-path="stations" href="#">Antarctic Bases (Bharati &amp; Maitri)</a></li><li><a class="hover:text-primary transition-colors" data-path="stations" href="#">Arctic Station (Himadri, Ny-Ålesund)</a></li><li><a class="hover:text-primary transition-colors" data-path="stations" href="#">Himansh Himalayan Observatory</a></li><li><a class="hover:text-primary transition-colors" data-path="expeditions" href="#">Indian Antarctic Expeditions</a></li><li><a class="hover:text-primary transition-colors" data-path="cryo-data-hub" href="#">National Ice Core Facility</a></li></ul></div><div class="flex flex-col gap-space-sm"><h3 class="font-label-lg text-label-lg uppercase tracking-wider text-on-surface font-semibold">Data Protocols</h3><ul class="flex flex-col gap-space-xs font-body-sm text-body-sm text-on-surface-variant"><li><a class="hover:text-primary transition-colors" data-path="repository" href="#">Open Oceanographic Data Policy</a></li><li><a class="hover:text-primary transition-colors" data-path="cryo-data-hub" href="#">Cryo Strata Digital Archiving</a></li><li><a class="hover:text-primary transition-colors" data-path="learn" href="#">SCAR Data Management Registry</a></li><li><a class="hover:text-primary transition-colors" data-path="explore" href="#">Satellite Telemetry APIs</a></li><li><a class="hover:text-primary transition-colors" data-path="repository" href="#">Specimen Request Protocols</a></li></ul></div><div class="flex flex-col gap-space-sm"><h3 class="font-label-lg text-label-lg uppercase tracking-wider text-on-surface font-semibold">Polar Dispatch</h3><p class="font-body-sm text-body-sm text-on-surface-variant">Receive bi-weekly peer-reviewed telemetry digests, expedition dispatches, and open dataset notifications.</p><div class="flex flex-col gap-space-xs pt-space-xs"><div class="flex items-center rounded-lg bg-surface-container-lowest p-1 shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><input class="w-full px-3 py-2 font-body-sm text-body-sm text-on-surface bg-transparent focus:outline-none placeholder:text-outline" placeholder="scientist@institution.res.in" type="email"/><button class="px-4 py-2 rounded-lg bg-primary hover:bg-surface-tint text-on-primary font-label-md text-label-md transition-colors font-medium shrink-0" type="button">Subscribe</button></div><span class="font-label-sm text-label-sm text-outline">Adhering to Indian National Cyber Security Guidelines.</span></div></div></div><div class="mt-space-xl pt-space-md flex flex-col md:flex-row items-center justify-between gap-space-md font-body-sm text-body-sm text-on-surface-variant"><div class="flex items-center gap-space-sm text-center md:text-left"><span>© 2025 National Centre for Polar and Ocean Research, Ministry of Earth Sciences. All Rights Reserved.</span></div><div class="flex items-center gap-space-md font-label-md text-label-md"><a class="hover:text-primary transition-colors" href="#">Terms of Data Use</a><span class="text-outline-variant">·</span><a class="hover:text-primary transition-colors" href="#">Hyperlinking Policy</a><span class="text-outline-variant">·</span><a class="hover:text-primary transition-colors" href="#">RTI &amp; Compliance</a><span class="text-outline-variant">·</span><a class="hover:text-primary transition-colors" href="#">Security Protocols</a></div></div></div></footer></body></html>

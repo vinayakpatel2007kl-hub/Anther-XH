@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_tab" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&amp;family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{width:100vw;margin:0;padding:0;}body{overscroll-behavior:none;-webkit-tap-highlight-color:transparent;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: 'class', theme: { extend: { colors: { 'on-primary-container': '#004256', 'on-surface-variant': '#3e484d', 'on-secondary-fixed-variant': '#36485e', 'surface-container-high': '#e6e8ea', 'on-secondary-container': '#52647b', 'surface-dim': '#d8dadc', 'on-background': '#191c1e', 'tertiary-fixed-dim': '#3cddc7', 'surface-variant': '#e0e3e5', 'secondary-fixed': '#d1e4ff', 'background': '#f8f9fb', 'error': '#ba1a1a', 'on-secondary-fixed': '#081d30', 'on-tertiary-container': '#00453d', 'outline': '#6e797e', 'surface-container': '#eceef0', 'on-error': '#ffffff', 'outline-variant': '#bec8ce', 'tertiary-container': '#00bca8', 'surface-container-highest': '#e0e3e5', 'surface-bright': '#f8f9fb', 'primary': '#006783', 'on-tertiary-fixed': '#00201c', 'on-surface': '#191c1e', 'surface': '#f8f9fb', 'on-secondary': '#ffffff', 'tertiary': '#006b5f', 'inverse-primary': '#72d2fa', 'tertiary-fixed': '#62fae3', 'on-primary-fixed-variant': '#004d63', 'surface-container-low': '#f2f4f6', 'surface-tint': '#006783', 'primary-fixed': '#bce9ff', 'on-tertiary': '#ffffff', 'secondary': '#4e6077', 'primary-fixed-dim': '#72d2fa', 'inverse-surface': '#2d3133', 'on-tertiary-fixed-variant': '#005047', 'secondary-container': '#cee1fc', 'surface-container-lowest': '#ffffff', 'secondary-fixed-dim': '#b5c8e3', 'inverse-on-surface': '#eff1f3', 'on-primary-fixed': '#001f29', 'error-container': '#ffdad6', 'on-error-container': '#93000a', 'on-primary': '#ffffff', 'primary-container': '#4fb3d9' }, borderRadius: { 'DEFAULT': '0.125rem', 'lg': '0.25rem', 'xl': '0.5rem', 'full': '0.75rem' }, spacing: { 'gutter': '1.5rem', 'space-xs': '0.25rem', 'margin': '3rem', 'gutter-mobile': '1rem', 'margin-mobile': '1rem', 'space-lg': '1.5rem', 'margin-tablet': '2rem', 'space-md': '1rem', 'space-sm': '0.5rem', 'space-xl': '2.5rem' }, fontFamily: { 'headline-lg-mobile': ['Newsreader'], 'headline-sm': ['Newsreader'], 'label-lg': ['Inter'], 'body-md': ['Inter'], 'body-sm': ['Inter'], 'body-lg': ['Inter'], 'headline-lg': ['Newsreader'], 'label-md': ['Inter'], 'data-tabular': ['Inter'], 'display-xl': ['Newsreader'], 'headline-md': ['Newsreader'], 'display-xl-mobile': ['Newsreader'], 'label-sm': ['Inter'] }, fontSize: { 'headline-lg-mobile': ['30px', { lineHeight: '38px', letterSpacing: '-0.01em', fontWeight: '500' }], 'headline-sm': ['22px', { lineHeight: '30px', fontWeight: '600' }], 'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.01em', fontWeight: '600' }], 'body-md': ['15px', { lineHeight: '24px', fontWeight: '400' }], 'body-sm': ['13px', { lineHeight: '20px', fontWeight: '400' }], 'body-lg': ['18px', { lineHeight: '28px', fontWeight: '400' }], 'headline-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.015em', fontWeight: '500' }], 'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.04em', fontWeight: '500' }], 'data-tabular': ['13px', { lineHeight: '18px', letterSpacing: '-0.005em', fontWeight: '500' }], 'display-xl': ['56px', { lineHeight: '64px', letterSpacing: '-0.02em', fontWeight: '400' }], 'headline-md': ['28px', { lineHeight: '36px', letterSpacing: '-0.01em', fontWeight: '500' }], 'display-xl-mobile': ['38px', { lineHeight: '46px', letterSpacing: '-0.01em', fontWeight: '400' }], 'label-sm': ['10px', { lineHeight: '14px', letterSpacing: '0.08em', fontWeight: '600' }] } } } };</script><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface text-on-surface font-body-md text-body-md min-h-screen flex flex-col antialiased selection:bg-primary-container selection:text-on-primary-container"><header class="fixed top-0 w-full z-50 pt-safe bg-surface/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-20 px-gutter-mobile flex flex-col justify-center"><div class="flex items-center justify-between gap-space-sm"><div class="flex items-center gap-space-sm min-w-0"><div class="flex flex-col min-w-0"><div class="flex items-center gap-space-xs"><span class="font-label-sm text-label-sm uppercase tracking-widest text-primary font-bold">NCPOR • MoES</span><span class="inline-block w-1 h-1 rounded-full bg-tertiary-container"></span><span class="font-label-sm text-label-sm text-on-surface-variant font-medium">AntherXH</span></div><h1 class="font-headline-sm text-headline-sm text-on-surface truncate tracking-tight">Dispatch</h1></div></div><div class="flex items-center gap-space-xs shrink-0"><button aria-label="Telemetry Notifications" class="w-11 h-11 flex items-center justify-center rounded-xl text-on-surface-variant hover:text-on-surface active:bg-surface-container transition-colors"><span class="material-symbols-outlined text-[22px]">notifications</span></button><img alt="Profile" class="w-8 h-8 rounded-full object-cover shrink-0" src="https://lh3.googleusercontent.com/aida/AEtjO1W8BKoQP4gckIReVEn7MKn4KwFFk0Y_RrEB6gP1xj_DTduO_zMt7_Jo4JizRSHhmaP1g9AJBGx7mNr9iIGM6PIZQ0YvOLD9OzPoBLdLHOsYNGB5UReq9YuOlosOa5NvoyXdijc7J0e3L62RNbJ7HhSWOogB4N-PIKUe_DGM-ojFHggFz8iPb94tdERKm6oDYkZkBFTawb3C5scQq7BK_GfMQyRilUfyRgy_kLBIF4hwr50Ua2Ge7b7cXfo"/></div></div><div class="flex items-center gap-space-xs mt-0.5 overflow-hidden text-ellipsis whitespace-nowrap"><span class="inline-flex items-center gap-1 px-1.5 py-0.5 rounded-DEFAULT bg-surface-container-high font-data-tabular text-data-tabular text-on-surface-variant"><span class="w-1.5 h-1.5 rounded-full bg-tertiary-container animate-pulse"></span>BHARATI 69°24'S</span><span class="text-outline-variant font-label-sm text-label-sm">•</span><span class="inline-flex items-center gap-1 px-1.5 py-0.5 rounded-DEFAULT bg-surface-container-high font-data-tabular text-data-tabular text-on-surface-variant"><span class="w-1.5 h-1.5 rounded-full bg-primary-container"></span>MAITRI 70°46'S</span></div></div></header><main class="flex flex-col relative w-full pt-20 pb-24 bg-surface min-h-screen"><div class="flex flex-col w-full">
+<!-- Pinned Telemetry Strip -->
+<div class="px-gutter-mobile pt-space-sm pb-space-sm bg-on-background text-surface-bright shadow-sm">
+<div class="flex items-center justify-between gap-space-xs mb-space-xs">
+<div class="flex items-center gap-1.5">
+<span class="w-2 h-2 rounded-full bg-tertiary-fixed animate-ping"></span>
+<span class="font-label-sm text-label-sm tracking-wider uppercase text-tertiary-fixed">Active Telemetry Stream</span>
+</div>
+<span class="font-data-tabular text-label-sm text-surface-container-high opacity-80">UTC 05:42:19</span>
+</div>
+<div class="grid grid-cols-2 gap-space-xs">
+<!-- Bharati Station Station -->
+<div class="p-2.5 rounded-lg bg-inverse-surface/80 shadow-inner flex flex-col justify-between">
+<div class="flex items-start justify-between">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm font-semibold tracking-wider text-surface-bright flex items-center gap-1">
+              BHARATI
+              <span class="w-1.5 h-1.5 rounded-full bg-primary-container"></span>
+</span>
+<span class="font-data-tabular text-label-sm text-surface-variant/70">69°24'S, 76°11'E</span>
+</div>
+<span class="font-headline-sm text-headline-sm font-medium text-surface-bright tabular-nums leading-none">-18.4°</span>
+</div>
+<div class="flex items-center justify-between mt-2 pt-1.5 border-t border-surface-variant/10 text-surface-variant/90">
+<span class="font-data-tabular text-label-sm flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px] text-tertiary-fixed">air</span>
+            32kt Kata.
+          </span>
+<span class="font-data-tabular text-label-sm">76% RH</span>
+</div>
+</div>
+<!-- Himadri Station -->
+<div class="p-2.5 rounded-lg bg-inverse-surface/80 shadow-inner flex flex-col justify-between">
+<div class="flex items-start justify-between">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm font-semibold tracking-wider text-surface-bright flex items-center gap-1">
+              HIMADRI
+              <span class="w-1.5 h-1.5 rounded-full bg-tertiary-fixed"></span>
+</span>
+<span class="font-data-tabular text-label-sm text-surface-variant/70">Ny-Ålesund, 78°N</span>
+</div>
+<span class="font-headline-sm text-headline-sm font-medium text-surface-bright tabular-nums leading-none">-4.2°</span>
+</div>
+<div class="flex items-center justify-between mt-2 pt-1.5 border-t border-surface-variant/10 text-surface-variant/90">
+<span class="font-data-tabular text-label-sm flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px] text-primary-container">thermostat</span>
+            Calm Var.
+          </span>
+<span class="font-data-tabular text-label-sm">82% RH</span>
+</div>
+</div>
+</div>
+</div>
+<div class="px-gutter-mobile py-space-md space-y-space-lg">
+<!-- Editorial Monograph Showcase -->
+<article class="relative flex flex-col rounded-xl bg-surface-container-lowest shadow-md overflow-hidden">
+<!-- Media Header -->
+<div class="relative w-full h-52 bg-surface-container-high overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="High-contrast glaciological expedition photography of an Antarctic deep ice core extraction rig at Dome C. Glaciologists in insulated scientific outerwear examining a pristine translucent cylindrical ice core against endless sub-zero continental plateau snowdrifts under pale polar sunlight with atmospheric blue-gray tones." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBzJfoQxofU-k39_mnJc4xlUt2L9lsf-uZoMe0nx31izX7N7E7rXlUsliMZ46ikUFgLOlxLB7xkzTlpxngI0VnIEYnLW2tngq0qA9bEqOjFnoa1vEMDxS-UooPehTpTFza401nckBTeWhJqs7rJyWbNJbXf4NY2UYVeLI9GT5H-cjSHfnxYif9fZn94A86rTFnBUtQd1bOUbXsH70kg5auBHwc73VGHhtMTBFTeKBco7zPqvhuJgY7T"/>
+<div class="absolute inset-0 bg-gradient-to-t from-on-background via-on-background/40 to-transparent"></div>
+<div class="absolute top-3 left-3 flex items-center gap-1.5">
+<span class="px-2 py-0.5 rounded-lg bg-on-background/90 backdrop-blur-md text-tertiary-fixed font-label-sm text-label-sm font-bold uppercase tracking-widest shadow-sm">
+            Monograph No. 841
+          </span>
+<span class="px-2 py-0.5 rounded-lg bg-surface-container-lowest/90 backdrop-blur-md text-on-surface font-label-sm text-label-sm font-medium">
+            8 min read
+          </span>
+</div>
+<div class="absolute bottom-3 left-3 right-3 flex items-end justify-between">
+<div class="flex items-center gap-2">
+<div class="w-7 h-7 rounded-full bg-primary-container text-on-primary flex items-center justify-center font-headline-sm text-[13px] font-bold">
+              VS
+            </div>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md font-medium text-surface-bright leading-tight">Dr. Vikramaditya Sen</span>
+<span class="font-label-sm text-label-sm text-surface-variant/80">Senior Glaciologist, NCPOR</span>
+</div>
+</div>
+<span class="font-data-tabular text-label-sm text-primary-fixed bg-on-primary-container/80 px-2 py-0.5 rounded-lg backdrop-blur-sm">
+            doi:10.5065/ncpor-7489
+          </span>
+</div>
+</div>
+<!-- Editorial Body Details -->
+<div class="p-4 flex flex-col gap-space-sm bg-surface-container-lowest">
+<div class="flex items-center gap-2">
+<span class="w-1.5 h-3.5 rounded-DEFAULT bg-primary"></span>
+<span class="font-label-sm text-label-sm tracking-wider uppercase text-primary font-semibold">Paleoclimatology &amp; Cryo-Dynamics</span>
+</div>
+<h2 class="font-headline-md text-headline-md text-on-surface leading-tight tracking-tight">
+          Deep Continental Drilling at Dome C &amp; Schirmacher Oasis: What 120,000-Year-Old Ice Reveals About the Mid-Pleistocene Transition
+        </h2>
+<p class="font-body-md text-body-md text-on-surface-variant line-clamp-3">
+          High-resolution isotopic oxygen (δ¹⁸O) and methane clathrate profiles extracted along the central Antarctic plateau establish an anomalous atmospheric carbon shift pre-dating Marine Isotope Stage 5e, fundamentally reshaping current sub-glacial thermal flow models.
+        </p>
+<!-- Stratigraphy Micro-Viewer Preview -->
+<div class="p-3 rounded-lg bg-surface-container-low flex flex-col gap-2 shadow-inner">
+<div class="flex items-center justify-between text-on-surface-variant">
+<span class="font-label-sm text-label-sm uppercase font-semibold">Core Stratum Horizon (1,840m - 2,100m)</span>
+<span class="font-data-tabular text-label-sm font-medium text-primary">MIS-5d Interface</span>
+</div>
+<div class="h-2 w-full rounded-DEFAULT bg-surface-container-highest overflow-hidden flex">
+<div class="h-full w-[28%] bg-primary-container"></div>
+<div class="h-full w-[34%] bg-tertiary-container"></div>
+<div class="h-full w-[18%] bg-primary"></div>
+<div class="h-full w-[20%] bg-secondary"></div>
+</div>
+<div class="flex justify-between font-data-tabular text-label-sm text-outline">
+<span>Holocene firn</span>
+<span>Eemian interglacial</span>
+<span>Basal shear zone</span>
+</div>
+</div>
+<!-- Call to Action Button in Amber -->
+<div class="pt-space-xs flex items-center justify-between gap-3">
+<button class="flex-1 py-3 px-4 rounded-xl bg-[#F5A524] text-on-background font-label-lg text-label-lg font-bold flex items-center justify-center gap-2 shadow-sm hover:brightness-105 active:scale-[0.98] transition-all" onclick="this.classList.toggle('ring-2')">
+<span>Read Monograph</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</button>
+<button aria-label="Bookmark Monograph" class="w-11 h-11 rounded-xl bg-surface-container flex items-center justify-center text-on-surface-variant hover:text-on-surface transition-colors shadow-sm">
+<span class="material-symbols-outlined text-[20px]">bookmark_add</span>
+</button>
+</div>
+</div>
+</article>
+<!-- Quick Scientific Tools Drawer Strip -->
+<section class="flex flex-col gap-space-xs">
+<div class="flex items-center justify-between px-1">
+<h3 class="font-label-lg text-label-lg uppercase tracking-wider text-on-surface-variant font-bold flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px] text-primary">science</span>
+          Tactical Scientific Instruments
+        </h3>
+<span class="font-label-sm text-label-sm text-primary font-medium">Access Tier 1</span>
+</div>
+<div class="grid grid-cols-3 gap-2">
+<!-- Tool 1 -->
+<div class="p-3 rounded-xl bg-surface-container-lowest shadow-sm flex flex-col justify-between h-28 active:bg-surface-container-low transition-colors cursor-pointer group">
+<div class="w-8 h-8 rounded-lg bg-surface-container-high text-primary flex items-center justify-center group-hover:bg-primary-container group-hover:text-on-primary-container transition-colors">
+<span class="material-symbols-outlined text-[18px]">line_weight</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md font-semibold text-on-surface leading-snug">Stratigraphy Catalog</span>
+<span class="font-data-tabular text-label-sm text-on-surface-variant mt-0.5">3,240 Samples</span>
+</div>
+</div>
+<!-- Tool 2 -->
+<div class="p-3 rounded-xl bg-surface-container-lowest shadow-sm flex flex-col justify-between h-28 active:bg-surface-container-low transition-colors cursor-pointer group">
+<div class="w-8 h-8 rounded-lg bg-secondary-container text-on-secondary-container flex items-center justify-center group-hover:bg-primary-container group-hover:text-on-primary-container transition-colors">
+<span class="material-symbols-outlined text-[18px]">satellite_alt</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md font-semibold text-on-surface leading-snug">Satellite Albedo Feed</span>
+<span class="font-data-tabular text-label-sm text-tertiary mt-0.5">MODIS 250m</span>
+</div>
+</div>
+<!-- Tool 3 -->
+<div class="p-3 rounded-xl bg-surface-container-lowest shadow-sm flex flex-col justify-between h-28 active:bg-surface-container-low transition-colors cursor-pointer group">
+<div class="w-8 h-8 rounded-lg bg-surface-container-high text-on-surface-variant flex items-center justify-center group-hover:bg-primary-container group-hover:text-on-primary-container transition-colors">
+<span class="material-symbols-outlined text-[18px]">inventory_2</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md font-semibold text-on-surface leading-snug">Specimen Loan Portal</span>
+<span class="font-data-tabular text-label-sm text-on-surface-variant mt-0.5">NCPOR Vault</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Field Bulletin Feed -->
+<section class="flex flex-col gap-space-sm pt-space-xs">
+<div class="flex items-center justify-between px-1">
+<div class="flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-primary-container"></span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-semibold">Field Bulletins &amp; Logs</h3>
+</div>
+<span class="font-data-tabular text-label-sm text-outline">Real-Time Sync</span>
+</div>
+<div class="flex flex-col gap-space-sm">
+<!-- Bulletin 1 -->
+<div class="p-3.5 rounded-xl bg-surface-container-lowest shadow-sm flex flex-col gap-2 transition-all">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-1.5">
+<span class="px-2 py-0.5 rounded-DEFAULT bg-on-background text-surface-bright font-label-sm text-label-sm font-semibold tracking-wider uppercase border-l-2 border-primary-container">
+                43RD IAE ANTARCTIC
+              </span>
+<span class="font-data-tabular text-label-sm text-on-surface-variant">02:15 UTC</span>
+</div>
+<span class="material-symbols-outlined text-[16px] text-tertiary">check_circle</span>
+</div>
+<h4 class="font-body-md text-body-md font-semibold text-on-surface leading-snug">
+            Polar RV Bharati deploys acoustic Doppler current profiler along Prydz Bay shelf
+          </h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Instrument package moored successfully at 68°51'S depth 710m to record abyssal outflow circulation beneath the Amery Ice Shelf front.
+          </p>
+<div class="flex items-center justify-between pt-1 font-data-tabular text-label-sm text-secondary">
+<span class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">sensors</span>
+              Sensor Array: ADCP-75k
+            </span>
+<span class="text-primary font-medium flex items-center gap-0.5">
+              Telemetry Packet #402 <span class="material-symbols-outlined text-[14px]">chevron_right</span>
+</span>
+</div>
+</div>
+<!-- Bulletin 2 -->
+<div class="p-3.5 rounded-xl bg-surface-container-lowest shadow-sm flex flex-col gap-2 transition-all">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-1.5">
+<span class="px-2 py-0.5 rounded-DEFAULT bg-on-background text-surface-bright font-label-sm text-label-sm font-semibold tracking-wider uppercase border-l-2 border-tertiary-fixed">
+                SVALBARD ARCTIC
+              </span>
+<span class="font-data-tabular text-label-sm text-on-surface-variant">Yesterday</span>
+</div>
+<span class="material-symbols-outlined text-[16px] text-primary">sync</span>
+</div>
+<h4 class="font-body-md text-body-md font-semibold text-on-surface leading-snug">
+            Microplastic deposition quantified across Kongsfjorden fjord snowpack
+          </h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Spectrophotometric mass analysis from the Himadri station laboratory confirms airborne synthetic microfiber concentrations at 48.2 particles/L water equivalent.
+          </p>
+<div class="flex items-center justify-between pt-1 font-data-tabular text-label-sm text-secondary">
+<span class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">biotech</span>
+              FTIR Spectroscopy
+            </span>
+<span class="text-primary font-medium flex items-center gap-0.5">
+              Station Log #89 <span class="material-symbols-outlined text-[14px]">chevron_right</span>
+</span>
+</div>
+</div>
+<!-- Bulletin 3 -->
+<div class="p-3.5 rounded-xl bg-surface-container-lowest shadow-sm flex flex-col gap-2 transition-all">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-1.5">
+<span class="px-2 py-0.5 rounded-DEFAULT bg-on-background text-surface-bright font-label-sm text-label-sm font-semibold tracking-wider uppercase border-l-2 border-primary">
+                HIMALAYAN CRYOSPHERE
+              </span>
+<span class="font-data-tabular text-label-sm text-on-surface-variant">18 Nov</span>
+</div>
+<span class="material-symbols-outlined text-[16px] text-outline">archive</span>
+</div>
+<h4 class="font-body-md text-body-md font-semibold text-on-surface leading-snug">
+            Chandra Basin glacier mass melt balance report Q3 published
+          </h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Automated weather stations installed at Batal and Sutri Dhaka document negative net accumulation index (-0.68 m w.e.) following late summer albedo reductions.
+          </p>
+<div class="flex items-center justify-between pt-1 font-data-tabular text-label-sm text-secondary">
+<span class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">show_chart</span>
+              Glaciological Model v4.2
+            </span>
+<span class="text-primary font-medium flex items-center gap-0.5">
+              Dataset Released <span class="material-symbols-outlined text-[14px]">chevron_right</span>
+</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Visual Polar Cryosphere Dispatch Banner -->
+<div class="relative w-full rounded-xl overflow-hidden shadow-sm bg-inverse-surface text-surface-bright">
+<div class="h-32 w-full overflow-hidden relative">
+<img class="w-full h-full object-cover opacity-60" data-alt="Expeditionary satellite radar SAR interferometry overlay showing sea ice velocity vectors and glacial calving fronts of the Lambert Glacier in Antarctica with glowing teal and cyan telemetry lines on dark polar ocean waters." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBBdy5VPqgy6vXXiJNPQdDvBbE5LOEZHLsEvhrlpUv_GN7XrJprcnKG1KKy5DoyDHGpTdjHLxF9z8EhdNyZVUaE2rqNZ5OnYT6sagFKmEWTqhUI97GkbanMr2RHNzfVcnaffmg-xsAj_cf_hBD7Rq5tbUt72MkgAjQH-pwav6xcEx4-Ynk1yQWhoyjS9TRcPzITlTsaBejaKm-JfQ4GNfl-aOVRlv7_YtTsPzcJ7MEKKTfwpw66oQmO"/>
+<div class="absolute inset-0 bg-gradient-to-r from-on-background via-on-background/70 to-transparent"></div>
+<div class="absolute inset-0 p-4 flex flex-col justify-between">
+<div class="flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-tertiary-fixed"></span>
+<span class="font-label-sm text-label-sm tracking-widest uppercase text-tertiary-fixed font-bold">RADARSAT-2 Constellation</span>
+</div>
+<div>
+<h4 class="font-headline-sm text-headline-sm text-surface-bright leading-tight">Fast-Ice Breakup Warning</h4>
+<p class="font-body-sm text-body-sm text-surface-variant/80 mt-0.5">Prydz Bay Sector 4: Shear fracture propagating 1.8km/day.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<script>
+  // Simple micro-interaction for quick tool drawer & interactive buttons
+  document.querySelectorAll('button').forEach(btn => {
+    btn.addEventListener('touchstart', function() {
+      this.style.opacity = '0.9';
+    }, {passive: true});
+    btn.addEventListener('touchend', function() {
+      this.style.opacity = '1';
+    }, {passive: true});
+  });
+</script></main><nav class="fixed bottom-0 w-full z-50 pb-safe bg-surface-container-lowest/90 backdrop-blur-xl shadow-[0_-2px_12px_rgba(0,0,0,0.05)]" data-active-classes="text-primary font-semibold"><div class="h-16 px-gutter-mobile grid grid-cols-4 items-center"><a aria-current="page" class="flex flex-col items-center justify-center h-full min-h-[44px] gap-0.5 transition-colors text-primary font-semibold" data-path="dispatch" href="#"><span class="material-symbols-outlined text-[22px]">newspaper</span><span class="font-label-sm text-label-sm">Dispatch</span></a><a class="flex flex-col items-center justify-center h-full min-h-[44px] gap-0.5 text-on-surface-variant hover:text-on-surface transition-colors" data-path="expeditions" href="#"><span class="material-symbols-outlined text-[22px]">explore</span><span class="font-label-sm text-label-sm">Expeditions</span></a><a class="flex flex-col items-center justify-center h-full min-h-[44px] gap-0.5 text-on-surface-variant hover:text-on-surface transition-colors" data-path="data-hub" href="#"><span class="material-symbols-outlined text-[22px]">monitoring</span><span class="font-label-sm text-label-sm">Data Hub</span></a><a class="flex flex-col items-center justify-center h-full min-h-[44px] gap-0.5 text-on-surface-variant hover:text-on-surface transition-colors" data-path="archive" href="#"><span class="material-symbols-outlined text-[22px]">inventory_2</span><span class="font-label-sm text-label-sm">Archive</span></a></div></nav></body></html>
